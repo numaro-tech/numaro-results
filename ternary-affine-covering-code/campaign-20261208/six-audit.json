@@ -1,0 +1,1 @@
+{"types": 30, "subsets_per_plane": 84, "cases": 360, "counting_only": 195, "recursive_nodes": 16298113, "positive_controls": [{"fixed": 7, "found": 12}, {"fixed": 8, "found": 12}, {"fixed": 10, "found": 12}]}

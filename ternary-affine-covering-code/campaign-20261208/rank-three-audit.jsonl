@@ -1,0 +1,70 @@
+{"case": 0, "orbit": 234, "section_size": 0, "coset_representative": "2222222"}
+{"case": 1, "orbit": 702, "section_size": 0, "coset_representative": "2222122"}
+{"case": 2, "orbit": 468, "section_size": 0, "coset_representative": "2222222"}
+{"case": 3, "orbit": 234, "section_size": 0, "coset_representative": "2222222"}
+{"case": 4, "orbit": 702, "section_size": 0, "coset_representative": "2221022"}
+{"case": 5, "orbit": 702, "section_size": 0, "coset_representative": "2221212"}
+{"case": 6, "orbit": 1404, "section_size": 0, "coset_representative": "2221222"}
+{"case": 7, "orbit": 468, "section_size": 0, "coset_representative": "2221222"}
+{"case": 8, "orbit": 936, "section_size": 0, "coset_representative": "2221221"}
+{"case": 9, "orbit": 117, "section_size": 1, "coset_representative": "2220000"}
+{"case": 10, "orbit": 702, "section_size": 0, "coset_representative": "2222220"}
+{"case": 11, "orbit": 468, "section_size": 1, "coset_representative": "2220000"}
+{"case": 12, "orbit": 702, "section_size": 1, "coset_representative": "2210000"}
+{"case": 13, "orbit": 1404, "section_size": 0, "coset_representative": "2210212"}
+{"case": 14, "orbit": 1404, "section_size": 1, "coset_representative": "2210000"}
+{"case": 15, "orbit": 468, "section_size": 0, "coset_representative": "2210222"}
+{"case": 16, "orbit": 936, "section_size": 1, "coset_representative": "2210000"}
+{"case": 17, "orbit": 1404, "section_size": 1, "coset_representative": "2202000"}
+{"case": 18, "orbit": 234, "section_size": 0, "coset_representative": "2212121"}
+{"case": 19, "orbit": 1404, "section_size": 0, "coset_representative": "2212122"}
+{"case": 20, "orbit": 1404, "section_size": 1, "coset_representative": "2202000"}
+{"case": 21, "orbit": 468, "section_size": 1, "coset_representative": "2100210"}
+{"case": 22, "orbit": 702, "section_size": 1, "coset_representative": "2210000"}
+{"case": 23, "orbit": 2808, "section_size": 1, "coset_representative": "2212201"}
+{"case": 24, "orbit": 1404, "section_size": 1, "coset_representative": "2210000"}
+{"case": 25, "orbit": 117, "section_size": 2, "coset_representative": "2102000"}
+{"case": 26, "orbit": 936, "section_size": 1, "coset_representative": "2000000"}
+{"case": 27, "orbit": 468, "section_size": 1, "coset_representative": "2201201"}
+{"case": 28, "orbit": 936, "section_size": 1, "coset_representative": "2000000"}
+{"case": 29, "orbit": 234, "section_size": 1, "coset_representative": "2000000"}
+{"case": 30, "orbit": 78, "section_size": 1, "coset_representative": "2000000"}
+{"case": 31, "orbit": 702, "section_size": 2, "coset_representative": "2110000"}
+{"case": 32, "orbit": 1404, "section_size": 2, "coset_representative": "2100100"}
+{"case": 33, "orbit": 1404, "section_size": 3, "clauses": 620, "cnf_sha256": "fe3da0d240c271127908b87f87d267520460298a8c07dc2e60c151cc2718cc53", "proof_sha256": "fdd1230167f7d3f25bbbfd61a20d2d63f45a9d421232b704b6894ee9781f098a", "status": "verified"}
+{"case": 34, "orbit": 468, "section_size": 2, "coset_representative": "1100000"}
+{"case": 35, "orbit": 936, "section_size": 1, "coset_representative": "2100000"}
+{"case": 36, "orbit": 702, "section_size": 0, "coset_representative": "2102102"}
+{"case": 37, "orbit": 2808, "section_size": 2, "coset_representative": "2101000"}
+{"case": 38, "orbit": 702, "section_size": 0, "coset_representative": "2102121"}
+{"case": 39, "orbit": 1404, "section_size": 2, "coset_representative": "2101000"}
+{"case": 40, "orbit": 1404, "section_size": 0, "coset_representative": "2102122"}
+{"case": 41, "orbit": 2808, "section_size": 2, "coset_representative": "2101000"}
+{"case": 42, "orbit": 468, "section_size": 3, "clauses": 968, "cnf_sha256": "b55c15a0eb9e9fdf4a2e33378d9a7eb6893126f9acdc158ab8c594b0d591ff8c", "proof_sha256": "58ef3763725c1323e375858bae82c2e7a0bf287310db09a08a7c5f2d163cb3db", "status": "verified"}
+{"case": 43, "orbit": 702, "section_size": 1, "coset_representative": "2100000"}
+{"case": 44, "orbit": 2808, "section_size": 3, "clauses": 1103, "cnf_sha256": "9a48400afaea860f60f85a8d6e4a370530755461841dc6895100c73b878c7d08", "proof_sha256": "787b5ce0a85d155b5a5e690f9c17b07df8d899a56800bbfccf1a1aa5b3266f05", "status": "verified"}
+{"case": 45, "orbit": 1404, "section_size": 1, "coset_representative": "2100000"}
+{"case": 46, "orbit": 117, "section_size": 3, "clauses": 941, "cnf_sha256": "9db24a9307f96968d56a3233c1df7d6a72a0ab5fa43e5a722be2f68dd08a7ff5", "proof_sha256": "c190089d070bce8253f58b8c97a33a0fefdac50b361ab7b1e2a357a4ddca7b44", "status": "verified"}
+{"case": 47, "orbit": 936, "section_size": 2, "coset_representative": "1100001"}
+{"case": 48, "orbit": 468, "section_size": 2, "coset_representative": "1010200"}
+{"case": 49, "orbit": 702, "section_size": 3, "clauses": 1229, "cnf_sha256": "79973af530c2081f32abff74ec02a783cbb1944ccfbadc1545bbf5ce9c8e2068", "proof_sha256": "cde83e8ceb9c16033a8d01e5a7e2e1812160e3915cde831f7fc38f8e54d85998", "status": "verified"}
+{"case": 50, "orbit": 1404, "section_size": 2, "coset_representative": "2020010"}
+{"case": 51, "orbit": 2808, "section_size": 2, "coset_representative": "2010100"}
+{"case": 52, "orbit": 1404, "section_size": 2, "coset_representative": "1010101"}
+{"case": 53, "orbit": 1404, "section_size": 2, "coset_representative": "1010200"}
+{"case": 54, "orbit": 936, "section_size": 2, "coset_representative": "1010100"}
+{"case": 55, "orbit": 468, "section_size": 2, "coset_representative": "1010021"}
+{"case": 56, "orbit": 2808, "section_size": 2, "coset_representative": "1010022"}
+{"case": 57, "orbit": 2808, "section_size": 3, "clauses": 1283, "cnf_sha256": "a9f45e4015162bcd0268b225f4dfea88847f23bdbcff26245a6d2aae62987433", "proof_sha256": "ea8fe8fd5c1ffea76a945a5b66b82bdb6764832ba6ec2757054594db2eac7da9", "status": "verified"}
+{"case": 58, "orbit": 468, "section_size": 2, "coset_representative": "1010012"}
+{"case": 59, "orbit": 468, "section_size": 1, "coset_representative": "1002102"}
+{"case": 60, "orbit": 1404, "section_size": 2, "coset_representative": "1001000"}
+{"case": 61, "orbit": 2808, "section_size": 2, "coset_representative": "1001010"}
+{"case": 62, "orbit": 1404, "section_size": 3, "clauses": 1634, "cnf_sha256": "132782b218a52298d5bda53bf112e77ee7644f731183d192c6c93ca19d10a531", "proof_sha256": "7d157fbc4d51e1f892bb3b077de553c20cef4f2cc4cc9f12311574411998c6e9", "status": "verified"}
+{"case": 63, "orbit": 936, "section_size": 2, "coset_representative": "1021012"}
+{"case": 64, "orbit": 2808, "section_size": 3, "clauses": 1670, "cnf_sha256": "2de00fd5d020ebae78eb4385477c0fcc9357d2cfdad359abf5dd65210bdd4900", "proof_sha256": "2cf793fb0942efa2a419fc5dcc32e0ec0ddd290c56423ce769e66a8cee338c31", "status": "verified"}
+{"case": 65, "orbit": 468, "section_size": 2, "coset_representative": "1012000"}
+{"case": 66, "orbit": 78, "section_size": 1, "coset_representative": "2012012"}
+{"case": 67, "orbit": 936, "section_size": 3, "clauses": 2372, "cnf_sha256": "a6de868a1c058e5de858cb8ae81636775c95ee7023d8f2fda8b830bfdd938bbd", "proof_sha256": "daf94be10f5e913f7119975e88e85c69463e16829a5808ccfdff38a468c88ec7", "status": "verified"}
+{"case": 68, "orbit": 234, "section_size": 1, "coset_representative": "0000000"}
+{"case": 69, "orbit": 468, "section_size": 1, "coset_representative": "0000000"}

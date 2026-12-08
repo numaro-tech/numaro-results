@@ -4,6 +4,7 @@ Code, witnesses and checks for the [Numaro research reports](https://numaro.tech
 
 | Report | Materials | Start here |
 |---|---|---|
+| Four affine dimensions for a 12-word ternary cover | [ternary-affine-covering-code](ternary-affine-covering-code/) | [Proof and reproduction](ternary-affine-covering-code/AFFINE-RESULT.md) |
 | Length-four ternary subnormal covering code | [ternary-subnormal-covering-code](ternary-subnormal-covering-code/) | `python3 verify_subnormal.py campaign-20261208/subnormal-diagonal-12.txt` |
 | [Ternary single-edit code](https://numaro.tech/research/ternary-single-edit-code-2026/) | [ternary-single-edit-code](ternary-single-edit-code/) | `python3 verify.py code35.txt` |
 | [Antimicrobial peptide design](https://numaro.tech/research/antimicrobial-peptide-library-2026/) | [antimicrobial-peptide-library](antimicrobial-peptide-library/) | [Source notes](antimicrobial-peptide-library/README.md) |

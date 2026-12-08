@@ -1,0 +1,70 @@
+{"case": 0, "budget": 11, "min_ball_section": 1, "status": "counting exclusion"}
+{"case": 1, "budget": 11, "min_ball_section": 2, "status": "counting exclusion"}
+{"case": 2, "budget": 11, "min_ball_section": 3, "status": "counting exclusion"}
+{"case": 3, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 4, "budget": 11, "min_ball_section": 3, "status": "counting exclusion"}
+{"case": 5, "budget": 11, "min_ball_section": 4, "status": "counting exclusion"}
+{"case": 6, "budget": 11, "min_ball_section": 5, "status": "counting exclusion"}
+{"case": 7, "budget": 11, "min_ball_section": 6, "status": "counting exclusion"}
+{"case": 8, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 9, "budget": 11, "min_ball_section": 8, "status": "undecided"}
+{"case": 10, "budget": 11, "min_ball_section": 10, "status": "undecided"}
+{"case": 11, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 12, "budget": 11, "min_ball_section": 3, "status": "counting exclusion"}
+{"case": 13, "budget": 11, "min_ball_section": 6, "status": "counting exclusion"}
+{"case": 14, "budget": 11, "min_ball_section": 6, "status": "counting exclusion"}
+{"case": 15, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 16, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 17, "budget": 11, "min_ball_section": 7, "status": "counting exclusion"}
+{"case": 18, "budget": 11, "min_ball_section": 8, "clauses": 2194, "cnf_sha256": "279b5aea038b5d0b091dd5bf82ac492216b35cdfa576276b0a2cf2c46175ad09", "proof_sha256": "c495a3beef1432fe264759e0d5a37527437c25a1f858e90677240f7c3e452d82", "status": "verified"}
+{"case": 19, "budget": 11, "min_ball_section": 10, "clauses": 2572, "cnf_sha256": "4ad2ce349f668770c813d929fe1c78f738884f496062ffd3c722ea948d09db89", "proof_sha256": "e0d326e08249019f28e802b5ddc4dbaa7321cd1da63748bc99a3ce28eb605a7c", "status": "verified"}
+{"case": 20, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 21, "budget": 11, "min_ball_section": 5, "status": "counting exclusion"}
+{"case": 22, "budget": 11, "min_ball_section": 10, "status": "undecided"}
+{"case": 23, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 24, "budget": 11, "min_ball_section": 10, "status": "undecided"}
+{"case": 25, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 26, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 27, "budget": 11, "min_ball_section": 10, "status": "undecided"}
+{"case": 28, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 29, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 30, "budget": 11, "min_ball_section": 7, "status": "counting exclusion"}
+{"case": 31, "budget": 11, "min_ball_section": 1, "status": "counting exclusion"}
+{"case": 32, "budget": 11, "min_ball_section": 3, "status": "counting exclusion"}
+{"case": 33, "budget": 11, "min_ball_section": 5, "status": "counting exclusion"}
+{"case": 34, "budget": 11, "min_ball_section": 3, "status": "counting exclusion"}
+{"case": 35, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 36, "budget": 11, "min_ball_section": 6, "status": "counting exclusion"}
+{"case": 37, "budget": 11, "min_ball_section": 6, "status": "counting exclusion"}
+{"case": 38, "budget": 11, "min_ball_section": 8, "clauses": 2572, "cnf_sha256": "5192d0b92620a7b7677caabad5f0d3069adbe201f42a8f326badd74986843266", "proof_sha256": "26e6ab6d9664177a6a36cb85c87a4b8a9e3a91ae75481c9f0995a2af07e8cafa", "status": "verified"}
+{"case": 39, "budget": 11, "min_ball_section": 9, "clauses": 2572, "cnf_sha256": "8634fa62caff5c1b6338f8c25d78916266e9741461af3c11d909d32942733637", "proof_sha256": "6ec781bbc4e3536dfa12290ed96af607b61e412b71064d2ed975b2627e98cf2f", "status": "verified"}
+{"case": 40, "budget": 11, "min_ball_section": 7, "status": "counting exclusion"}
+{"case": 41, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 42, "budget": 11, "min_ball_section": 7, "status": "counting exclusion"}
+{"case": 43, "budget": 11, "min_ball_section": 8, "status": "undecided"}
+{"case": 44, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 45, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 46, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 47, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 48, "budget": 11, "min_ball_section": 7, "status": "counting exclusion"}
+{"case": 49, "budget": 11, "min_ball_section": 5, "status": "counting exclusion"}
+{"case": 50, "budget": 11, "min_ball_section": 11, "clauses": 3058, "cnf_sha256": "a1e220467329feac76c76334a639a7ab0406da2e1acb690836c8b47b8ed805a2", "proof_sha256": "e0d8718755f935f067f8de6786b7c35ac6600de8208b52f10ff4e5597b13b80a", "status": "verified"}
+{"case": 51, "budget": 11, "min_ball_section": 10, "status": "undecided"}
+{"case": 52, "budget": 11, "min_ball_section": 10, "status": "undecided"}
+{"case": 53, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 54, "budget": 11, "min_ball_section": 7, "status": "counting exclusion"}
+{"case": 55, "budget": 11, "min_ball_section": 7, "status": "counting exclusion"}
+{"case": 56, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 57, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 58, "budget": 11, "min_ball_section": 7, "status": "counting exclusion"}
+{"case": 59, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 60, "budget": 11, "min_ball_section": 10, "status": "undecided"}
+{"case": 61, "budget": 11, "min_ball_section": 12, "status": "undecided"}
+{"case": 62, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 63, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 64, "budget": 11, "min_ball_section": 11, "status": "undecided"}
+{"case": 65, "budget": 11, "min_ball_section": 9, "status": "undecided"}
+{"case": 66, "budget": 11, "min_ball_section": 13, "status": "undecided"}
+{"case": 67, "budget": 11, "min_ball_section": 12, "status": "undecided"}
+{"case": 68, "budget": 11, "min_ball_section": 12, "status": "undecided"}
+{"case": 69, "budget": 11, "min_ball_section": 11, "status": "undecided"}
