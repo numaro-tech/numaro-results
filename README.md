@@ -1,5 +1,8 @@
 # Numaro Results
 
+<img width="2172" height="724" alt="Numaro - Forest Logo" src="https://github.com/user-attachments/assets/6dc4aa1c-4283-4af2-98ec-45c64ecaa255" />
+
+
 Code, witnesses and checks for the [Numaro research reports](https://numaro.tech/research/). Each folder corresponds to one report. Run its commands from that folder. Comparisons refer to the baselines and dates in the linked report.
 
 | Report | Materials | Start here |
