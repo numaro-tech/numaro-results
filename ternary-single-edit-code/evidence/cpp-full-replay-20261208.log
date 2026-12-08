@@ -1,0 +1,16 @@
+729 words; 265356 pairs; 33834 conflicts
+All 265356 pair decisions agree; common-prefix distances independently checked.
+Words 35 pairwise distances [(3, 277), (4, 221), (5, 73), (6, 24)] received lengths [(5, 152), (6, 455), (7, 525)]
+length 5 target 16 exists False nodes 3203794
+length 5 target 15 exists True nodes 10454
+exhausted r=15 shard 0/1 canonical=39 checked=39 paired rows=3142 nodes=2009887,30861,3142
+exhausted r=14 shard 0/1 canonical=2814 checked=2814 paired rows=78892 nodes=6286480,2075292,78968
+exhausted r=13 shard 0/1 canonical=410768 checked=410768 paired rows=642279 nodes=26732245,329937369,642977
+exhausted r=12 shard 0/4 canonical=22662864 checked=5665716 paired rows=12225602 nodes=224361388,4080324293,12249617
+exhausted r=12 shard 1/4 canonical=22662864 checked=5665716 paired rows=12196129 nodes=224361388,4080629918,12219593
+exhausted r=12 shard 2/4 canonical=22662864 checked=5665716 paired rows=12216227 nodes=224361388,4080562508,12239873
+exhausted r=12 shard 3/4 canonical=22662864 checked=5665716 paired rows=12245976 nodes=224361388,4081937508,12269540
+Exhaustive decision: no 36-word code. Verified 35-word code; optimum 35.
+real 976.64
+user 3603.80
+sys 5.01

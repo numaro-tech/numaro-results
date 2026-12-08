@@ -1,0 +1,30 @@
+{
+  "catalogueFiles": 17376,
+  "replayJobs": 15,
+  "singleFormulaExample": {
+    "name": "standard Strassen",
+    "rowSums": [
+      12,
+      4,
+      4,
+      12
+    ],
+    "maxTerm": 4,
+    "base": 8
+  },
+  "dyadic": {
+    "index": 9537,
+    "mean": "319/18",
+    "maxTerm": "8",
+    "stationaryE": "61/2",
+    "base": "319/18"
+  },
+  "continuous": {
+    "index": 9538,
+    "verifiedOpenInterval": [
+      "17.10683506248932",
+      "17.10683506248934"
+    ],
+    "maxTerm": 7.946338954182279
+  }
+}

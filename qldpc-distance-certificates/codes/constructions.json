@@ -1,0 +1,966 @@
+{
+ "_README": "Construction data (parity-check polynomials) with provenance for every qLDPC code examined in this deliverable. BB = bivariate bicycle over F2[x,y]/(x^l-1,y^m-1): HX=[A|B], HZ=[B^T|A^T], A/B = sum of monomials x^i y^j given as [i,j] lists, n=2lm. GB = generalized bicycle over F2[x]/(x^L-1): HX=[A|B], HZ=[B^T|A^T], A=circ(a), B=circ(b), a/b = exponent lists, n=2L. d_pub = the distance as PUBLISHED, d_pub_method = how the paper computed it.",
+ "sources": {
+  "coprime_2408.10001": "Wang & Mueller, 'Coprime Bivariate Bicycle Codes and their Properties', arXiv:2408.10001 (2024), Quantum (2026). ALL distances = BP-OSD estimates (1000 iters, early-skip). Convention: pi-form codes are GB with circulant size L=l*m.",
+  "PK_1904.02703": "Panteleev & Kalachev, 'Degenerate Quantum LDPC Codes With Good Finite Length Performance', Quantum 5, 585 (2021), arXiv:1904.02703. GB distances via Dumer-Kovalev-Pryadko / GLPK-MILP; ranges where not pinned.",
+  "Bravyi_2308.07915": "Bravyi, Cross, Gambetta, Maslov, Rall, Yoder, 'High-threshold and low-overhead fault-tolerant quantum memory', Nature 627, 778 (2024), arXiv:2308.07915. BB distances proven EXACT by MIP; '<=' entries are upper bounds only.",
+  "IBM_2606.02418": "Cruz-Benito, Cross, Kremer, Faro, 'Evolutionary Discovery of Bivariate Bicycle Codes with LLM-Guided Search', arXiv:2606.02418 (2026). MILP ground truth; documents BP-OSD overestimation. Used here only as CALIBRATION (their corrections are already published).",
+  "univariate_2605.14173": "Univariate bicycle codes, arXiv:2605.14173 (2026). GB with b(x)=a(x)^(2^f) mod x^L-1. Distances from codeDistance/codeDistancePYPI libraries.",
+  "symons_2511.13560": "Symons, Rajput, Browne, Sequences of BB codes from covering graphs, arXiv:2511.13560 (2025). d<=14 MILP-exact; d>14 = BP-OSD 16k-shot UPPER BOUND."
+ },
+ "coprime_BB": {
+  "note": "arXiv:2408.10001. Every d_pub is a BP-OSD estimate. Table refs are the paper's tables.",
+  "codes": [
+   {
+    "name": "CP[[54,8,6]]",
+    "family": "BB",
+    "l": 3,
+    "m": 9,
+    "A": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "B": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "n": 54,
+    "k": 8,
+    "d_pub": 6,
+    "table": 1
+   },
+   {
+    "name": "CP[[98,6,12]]",
+    "family": "BB",
+    "l": 7,
+    "m": 7,
+    "A": [
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "B": [
+     [
+      0,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "n": 98,
+    "k": 6,
+    "d_pub": 12,
+    "table": 1
+   },
+   {
+    "name": "CP[[126,8,10]]",
+    "family": "BB",
+    "l": 3,
+    "m": 21,
+    "A": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "B": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "n": 126,
+    "k": 8,
+    "d_pub": 10,
+    "table": 1
+   },
+   {
+    "name": "CP[[150,16,8]]",
+    "family": "BB",
+    "l": 5,
+    "m": 15,
+    "A": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      8
+     ]
+    ],
+    "B": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "n": 150,
+    "k": 16,
+    "d_pub": 8,
+    "table": 1,
+    "note": "IBM independently MILP-confirmed d=8"
+   },
+   {
+    "name": "CP[[162,8,14]]",
+    "family": "BB",
+    "l": 3,
+    "m": 27,
+    "A": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      14
+     ]
+    ],
+    "B": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "n": 162,
+    "k": 8,
+    "d_pub": 14,
+    "table": 1
+   },
+   {
+    "name": "CP[[180,8,16]]",
+    "family": "BB",
+    "l": 6,
+    "m": 15,
+    "A": [
+     [
+      3,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "B": [
+     [
+      0,
+      6
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "n": 180,
+    "k": 8,
+    "d_pub": 16,
+    "table": 1
+   },
+   {
+    "name": "CP[[30,4,6]]",
+    "family": "GB",
+    "L": 15,
+    "a": [
+     0,
+     1,
+     2
+    ],
+    "b": [
+     1,
+     3,
+     8
+    ],
+    "n": 30,
+    "k": 4,
+    "d_pub": 6,
+    "table": 2
+   },
+   {
+    "name": "CP[[42,6,6]]",
+    "family": "GB",
+    "L": 21,
+    "a": [
+     0,
+     2,
+     3
+    ],
+    "b": [
+     1,
+     3,
+     11
+    ],
+    "n": 42,
+    "k": 6,
+    "d_pub": 6,
+    "table": 2
+   },
+   {
+    "name": "CP[[70,6,8]]",
+    "family": "GB",
+    "L": 35,
+    "a": [
+     0,
+     1,
+     5
+    ],
+    "b": [
+     0,
+     1,
+     12
+    ],
+    "n": 70,
+    "k": 6,
+    "d_pub": 8,
+    "table": 2
+   },
+   {
+    "name": "CP[[108,12,6]]",
+    "family": "GB",
+    "L": 54,
+    "a": [
+     2,
+     5,
+     44
+    ],
+    "b": [
+     8,
+     14,
+     47
+    ],
+    "n": 108,
+    "k": 12,
+    "d_pub": 6,
+    "table": 2
+   },
+   {
+    "name": "CP[[126,12,10]]",
+    "family": "GB",
+    "L": 63,
+    "a": [
+     0,
+     1,
+     58
+    ],
+    "b": [
+     3,
+     16,
+     44
+    ],
+    "n": 126,
+    "k": 12,
+    "d_pub": 10,
+    "table": 2
+   },
+   {
+    "name": "CP[[18,4,4]]",
+    "family": "BB",
+    "l": 3,
+    "m": 3,
+    "A": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "B": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "n": 18,
+    "k": 4,
+    "d_pub": 4,
+    "table": 3
+   },
+   {
+    "name": "CP[[36,4,6]]",
+    "family": "BB",
+    "l": 3,
+    "m": 6,
+    "A": [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "B": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "n": 36,
+    "k": 4,
+    "d_pub": 6,
+    "table": 3
+   },
+   {
+    "name": "CP[[54,4,8]]",
+    "family": "BB",
+    "l": 3,
+    "m": 9,
+    "A": [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "B": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "n": 54,
+    "k": 4,
+    "d_pub": 8,
+    "table": 3
+   },
+   {
+    "name": "CP[[196,18,8]]",
+    "family": "BB",
+    "l": 7,
+    "m": 14,
+    "A": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "B": [
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "n": 196,
+    "k": 18,
+    "d_pub": 8,
+    "table": 3
+   },
+   {
+    "name": "CP[[28,6,4]]",
+    "family": "GB",
+    "L": 14,
+    "a": [
+     0,
+     1,
+     3
+    ],
+    "b": [
+     0,
+     1,
+     10
+    ],
+    "n": 28,
+    "k": 6,
+    "d_pub": 4,
+    "table": 4
+   },
+   {
+    "name": "CP[[36,8,4]]",
+    "family": "GB",
+    "L": 18,
+    "a": [
+     0,
+     2,
+     10
+    ],
+    "b": [
+     0,
+     4,
+     8
+    ],
+    "n": 36,
+    "k": 8,
+    "d_pub": 4,
+    "table": 4
+   },
+   {
+    "name": "CP[[42,10,4]]",
+    "family": "GB",
+    "L": 21,
+    "a": [
+     0,
+     1,
+     5
+    ],
+    "b": [
+     0,
+     2,
+     10
+    ],
+    "n": 42,
+    "k": 10,
+    "d_pub": 4,
+    "table": 4
+   },
+   {
+    "name": "CP[[48,4,8]]",
+    "family": "GB",
+    "L": 24,
+    "a": [
+     0,
+     1,
+     2
+    ],
+    "b": [
+     0,
+     2,
+     10
+    ],
+    "n": 48,
+    "k": 4,
+    "d_pub": 8,
+    "table": 4
+   },
+   {
+    "name": "CP[[60,16,4]]",
+    "family": "GB",
+    "L": 30,
+    "a": [
+     0,
+     2,
+     8
+    ],
+    "b": [
+     0,
+     4,
+     16
+    ],
+    "n": 60,
+    "k": 16,
+    "d_pub": 4,
+    "table": 4
+   },
+   {
+    "name": "CP[[66,4,10]]",
+    "family": "GB",
+    "L": 33,
+    "a": [
+     0,
+     1,
+     5
+    ],
+    "b": [
+     0,
+     1,
+     23
+    ],
+    "n": 66,
+    "k": 4,
+    "d_pub": 10,
+    "table": 4
+   },
+   {
+    "name": "CP[[56,6,8]]",
+    "family": "GB",
+    "L": 28,
+    "a": [
+     0,
+     1,
+     3
+    ],
+    "b": [
+     0,
+     5,
+     11
+    ],
+    "n": 56,
+    "k": 6,
+    "d_pub": 8,
+    "table": 4
+   },
+   {
+    "name": "CP[[90,8,8]]",
+    "family": "GB",
+    "L": 45,
+    "a": [
+     0,
+     1,
+     12
+    ],
+    "b": [
+     0,
+     2,
+     9
+    ],
+    "n": 90,
+    "k": 8,
+    "d_pub": 8,
+    "table": 4
+   },
+   {
+    "name": "CP[[84,6,10]]",
+    "family": "GB",
+    "L": 42,
+    "a": [
+     0,
+     1,
+     3
+    ],
+    "b": [
+     0,
+     8,
+     31
+    ],
+    "n": 84,
+    "k": 6,
+    "d_pub": 10,
+    "table": 4
+   },
+   {
+    "name": "CP[[132,4,14]]",
+    "family": "GB",
+    "L": 66,
+    "a": [
+     0,
+     1,
+     2
+    ],
+    "b": [
+     0,
+     11,
+     28
+    ],
+    "n": 132,
+    "k": 4,
+    "d_pub": 14,
+    "table": 4
+   },
+   {
+    "name": "CP[[112,6,12]]",
+    "family": "GB",
+    "L": 56,
+    "a": [
+     0,
+     1,
+     3
+    ],
+    "b": [
+     0,
+     5,
+     25
+    ],
+    "n": 112,
+    "k": 6,
+    "d_pub": 12,
+    "table": 4
+   },
+   {
+    "name": "CP[[126,6,14]]",
+    "family": "GB",
+    "L": 63,
+    "a": [
+     0,
+     4,
+     19
+    ],
+    "b": [
+     0,
+     6,
+     16
+    ],
+    "n": 126,
+    "k": 6,
+    "d_pub": 14,
+    "table": 4
+   },
+   {
+    "name": "CP[[180b,8,16]]",
+    "family": "GB",
+    "L": 90,
+    "a": [
+     0,
+     1,
+     4
+    ],
+    "b": [
+     0,
+     23,
+     62
+    ],
+    "n": 180,
+    "k": 8,
+    "d_pub": 16,
+    "table": 4
+   }
+  ]
+ },
+ "PK_GB": {
+  "note": "arXiv:1904.02703 Appendix B. GB codes. Single-value distances GLPK/DKP-derived; ranges bracketed.",
+  "codes": [
+   {
+    "name": "PK[[46,2,9]]",
+    "family": "GB",
+    "L": 23,
+    "a": [
+     0,
+     5,
+     8,
+     12
+    ],
+    "b": [
+     0,
+     1,
+     5,
+     7
+    ],
+    "n": 46,
+    "k": 2,
+    "d_pub": 9
+   },
+   {
+    "name": "PK[[48,6,8]]",
+    "family": "GB",
+    "L": 24,
+    "a": [
+     0,
+     2,
+     8,
+     15
+    ],
+    "b": [
+     0,
+     2,
+     12,
+     17
+    ],
+    "n": 48,
+    "k": 6,
+    "d_pub": 8
+   },
+   {
+    "name": "PK[[126,28,8]]",
+    "family": "GB",
+    "L": 63,
+    "a": [
+     0,
+     1,
+     14,
+     16,
+     22
+    ],
+    "b": [
+     0,
+     3,
+     13,
+     20,
+     42
+    ],
+    "n": 126,
+    "k": 28,
+    "d_pub": 8
+   },
+   {
+    "name": "PK[[254,28,14-20]]",
+    "family": "GB",
+    "L": 127,
+    "a": [
+     0,
+     15,
+     20,
+     28,
+     66
+    ],
+    "b": [
+     0,
+     58,
+     59,
+     100,
+     121
+    ],
+    "n": 254,
+    "k": 28,
+    "d_pub": "14..20"
+   },
+   {
+    "name": "PK[[180,10,15-18]]",
+    "family": "GB",
+    "L": 90,
+    "a": [
+     0,
+     28,
+     80,
+     89
+    ],
+    "b": [
+     0,
+     2,
+     21,
+     25
+    ],
+    "n": 180,
+    "k": 10,
+    "d_pub": "15..18"
+   },
+   {
+    "name": "PK[[900,50,15]]",
+    "family": "GB",
+    "L": 450,
+    "a": [
+     0,
+     97,
+     372,
+     425
+    ],
+    "b": [
+     0,
+     50,
+     265,
+     390
+    ],
+    "n": 900,
+    "k": 50,
+    "d_pub": 15
+   }
+  ]
+ },
+ "univariate_bicycle": {
+  "note": "arXiv:2605.14173. GB codes b=Frobenius(a). Distances from distance libraries.",
+  "codes": [
+   {
+    "name": "UB[[204,36,8]]",
+    "family": "GB",
+    "L": 102,
+    "a": [
+     0,
+     4,
+     8,
+     18
+    ],
+    "b": [
+     0,
+     2,
+     30,
+     52
+    ],
+    "frobenius_exp": 6,
+    "n": 204,
+    "k": 36,
+    "d_pub": 8
+   },
+   {
+    "name": "UB[[146,20,8]]",
+    "family": "GB",
+    "L": 73,
+    "a": [
+     0,
+     2,
+     9,
+     10
+    ],
+    "b": [
+     0,
+     14,
+     32,
+     71
+    ],
+    "frobenius_exp": 4,
+    "n": 146,
+    "k": 20,
+    "d_pub": 8
+   }
+  ]
+ },
+ "symons_BB": {
+  "note": "arXiv:2511.13560. BB codes; d>14 are BP-OSD 16k-shot upper bounds.",
+  "codes": [
+   {
+    "name": "SY[[144,10,<=16]]",
+    "family": "BB",
+    "l": 6,
+    "m": 12,
+    "A": [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "B": [
+     [
+      0,
+      5
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      5,
+      11
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "n": 144,
+    "k": 10,
+    "d_pub": "<=16",
+    "d_pub_method": "BP-OSD 16k-shot upper bound"
+   }
+  ]
+ }
+}

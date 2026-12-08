@@ -1,0 +1,28 @@
+{
+ "n": 10,
+ "d": 8,
+ "w": 5,
+ "nl": true,
+ "rc": false,
+ "M": 16,
+ "best_known_prev": 10,
+ "beats_band_too": true,
+ "words": [
+  "ACGAGTGTCA",
+  "ACTGCGTATC",
+  "AGACTGACGA",
+  "AGCTATCGAC",
+  "CAGATGTGAG",
+  "CATGATGCGT",
+  "CTACGTCATG",
+  "CTCTCGATCT",
+  "GAGTCACAGA",
+  "GATCGCATAC",
+  "GTAGACTGCA",
+  "GTCATAGCTC",
+  "TCGTACACTG",
+  "TCTCTACGCT",
+  "TGAGCAGTAG",
+  "TGCAGCTAGT"
+ ]
+}

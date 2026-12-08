@@ -1,0 +1,1157 @@
+{
+  "n": 64,
+  "seeds": [
+    9824971,
+    2057861,
+    3789731,
+    7851043,
+    4511321,
+    2971387
+  ],
+  "sampled_entries_per_pair": 48,
+  "rows": [
+    {
+      "panel": "normal",
+      "seed": 9824971,
+      "route": "000",
+      "bits": {
+        "000": 2074.7631022219475,
+        "001": 2119.990449905737,
+        "010": 2215.241265382103,
+        "011": 2170.013917698314,
+        "100": 2170.013917698314,
+        "101": 2215.241265382103,
+        "110": 2119.990449905737,
+        "111": 2074.7631022219475
+      },
+      "peaks": {
+        "000": 0.033203125,
+        "001": 0.046875,
+        "010": 0.033203125,
+        "011": 0.0390625,
+        "100": 0.03125,
+        "101": 0.033935546875,
+        "110": 0.03125,
+        "111": 0.033203125,
+        "native": 0.001953125
+      },
+      "counts": {
+        "clip_improved": 13,
+        "clip_worsened": 0,
+        "clip_wrong": 23,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 17,
+        "midpoint_fixed": 12,
+        "midpoint_regressed": 3,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 24,
+        "previously_correct_damaged": 0,
+        "ambiguous": 44,
+        "standard_wrong_ambiguous": 24,
+        "unique": 4,
+        "standard_wrong_unique": 2
+      }
+    },
+    {
+      "panel": "normal",
+      "seed": 2057861,
+      "route": "000",
+      "bits": {
+        "000": 2070.53187404085,
+        "001": 2164.9657826814027,
+        "010": 2168.962436556874,
+        "011": 2074.528527916321,
+        "100": 2074.528527916321,
+        "101": 2168.962436556874,
+        "110": 2164.9657826814027,
+        "111": 2070.53187404085
+      },
+      "peaks": {
+        "000": 0.03515625,
+        "001": 0.03125,
+        "010": 0.0390625,
+        "011": 0.03125,
+        "100": 0.03125,
+        "101": 0.03125,
+        "110": 0.03125,
+        "111": 0.03125,
+        "native": 0.0009765625
+      },
+      "counts": {
+        "clip_improved": 14,
+        "clip_worsened": 0,
+        "clip_wrong": 28,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 11,
+        "midpoint_fixed": 23,
+        "midpoint_regressed": 2,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 28,
+        "previously_correct_damaged": 0,
+        "ambiguous": 39,
+        "standard_wrong_ambiguous": 28,
+        "unique": 9,
+        "standard_wrong_unique": 4
+      }
+    },
+    {
+      "panel": "normal",
+      "seed": 3789731,
+      "route": "011",
+      "bits": {
+        "000": 2103.7357812344335,
+        "001": 2107.4609134289963,
+        "010": 2083.9716222301536,
+        "011": 2080.246490035591,
+        "100": 2080.246490035591,
+        "101": 2083.9716222301536,
+        "110": 2107.4609134289963,
+        "111": 2103.7357812344335
+      },
+      "peaks": {
+        "000": 0.046875,
+        "001": 0.046875,
+        "010": 0.03564453125,
+        "011": 0.0390625,
+        "100": 0.0390625,
+        "101": 0.03515625,
+        "110": 0.046875,
+        "111": 0.046875,
+        "native": 0.0078125
+      },
+      "counts": {
+        "clip_improved": 12,
+        "clip_worsened": 0,
+        "clip_wrong": 26,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 11,
+        "midpoint_fixed": 22,
+        "midpoint_regressed": 3,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 29,
+        "previously_correct_damaged": 0,
+        "ambiguous": 44,
+        "standard_wrong_ambiguous": 29,
+        "unique": 4,
+        "standard_wrong_unique": 1
+      }
+    },
+    {
+      "panel": "normal",
+      "seed": 7851043,
+      "route": "001",
+      "bits": {
+        "000": 2074.2968738341474,
+        "001": 1992.7406758396655,
+        "010": 2071.0626384946363,
+        "011": 2152.6188364891177,
+        "100": 2152.6188364891177,
+        "101": 2071.0626384946363,
+        "110": 1992.7406758396655,
+        "111": 2074.2968738341474
+      },
+      "peaks": {
+        "000": 0.04296875,
+        "001": 0.0390625,
+        "010": 0.046875,
+        "011": 0.0380859375,
+        "100": 0.0390625,
+        "101": 0.046875,
+        "110": 0.0390625,
+        "111": 0.0390625,
+        "native": 0.0009765625
+      },
+      "counts": {
+        "clip_improved": 13,
+        "clip_worsened": 0,
+        "clip_wrong": 24,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 14,
+        "midpoint_fixed": 17,
+        "midpoint_regressed": 3,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 27,
+        "previously_correct_damaged": 0,
+        "unique": 6,
+        "standard_wrong_unique": 1,
+        "ambiguous": 42,
+        "standard_wrong_ambiguous": 27
+      }
+    },
+    {
+      "panel": "normal",
+      "seed": 4511321,
+      "route": "001",
+      "bits": {
+        "000": 2034.5296946200856,
+        "001": 2031.1500746196207,
+        "010": 2135.1442166616457,
+        "011": 2138.5238366621106,
+        "100": 2138.5238366621106,
+        "101": 2135.1442166616457,
+        "110": 2031.1500746196207,
+        "111": 2034.5296946200856
+      },
+      "peaks": {
+        "000": 0.0390625,
+        "001": 0.046875,
+        "010": 0.03125,
+        "011": 0.03125,
+        "100": 0.03515625,
+        "101": 0.03125,
+        "110": 0.0390625,
+        "111": 0.0390625,
+        "native": 0.0009765625
+      },
+      "counts": {
+        "clip_improved": 14,
+        "clip_worsened": 0,
+        "clip_wrong": 26,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 12,
+        "midpoint_fixed": 21,
+        "midpoint_regressed": 2,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 29,
+        "previously_correct_damaged": 0,
+        "ambiguous": 42,
+        "standard_wrong_ambiguous": 29,
+        "unique": 6,
+        "standard_wrong_unique": 2
+      }
+    },
+    {
+      "panel": "normal",
+      "seed": 2971387,
+      "route": "000",
+      "bits": {
+        "000": 2105.640755727476,
+        "001": 2128.8780179826144,
+        "010": 2149.9953562948363,
+        "011": 2126.7580940396983,
+        "100": 2126.7580940396983,
+        "101": 2149.9953562948363,
+        "110": 2128.8780179826144,
+        "111": 2105.640755727476
+      },
+      "peaks": {
+        "000": 0.0390625,
+        "001": 0.03125,
+        "010": 0.03125,
+        "011": 0.03125,
+        "100": 0.03125,
+        "101": 0.03125,
+        "110": 0.03125,
+        "111": 0.03125,
+        "native": 1.1920928955078125e-06
+      },
+      "counts": {
+        "clip_improved": 15,
+        "clip_worsened": 0,
+        "clip_wrong": 23,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 16,
+        "midpoint_fixed": 17,
+        "midpoint_regressed": 4,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 26,
+        "previously_correct_damaged": 0,
+        "ambiguous": 41,
+        "standard_wrong_ambiguous": 26,
+        "unique": 7,
+        "standard_wrong_unique": 3
+      }
+    },
+    {
+      "panel": "positive",
+      "seed": 9824971,
+      "route": "000",
+      "bits": {
+        "000": 1650.959243174722,
+        "001": 1669.224556146841,
+        "010": 1751.343191356068,
+        "011": 1733.0778783839487,
+        "100": 1733.0778783839487,
+        "101": 1751.343191356068,
+        "110": 1669.224556146841,
+        "111": 1650.959243174722
+      },
+      "peaks": {
+        "000": 0.03125,
+        "001": 0.03125,
+        "010": 0.03125,
+        "011": 0.03125,
+        "100": 0.03125,
+        "101": 0.03125,
+        "110": 0.03125,
+        "111": 0.03125,
+        "native": 0.0078125
+      },
+      "counts": {
+        "clip_improved": 19,
+        "clip_worsened": 0,
+        "clip_wrong": 8,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 1,
+        "midpoint_fixed": 24,
+        "midpoint_regressed": 1,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 9,
+        "previously_correct_damaged": 0,
+        "unique": 37,
+        "standard_wrong_unique": 15,
+        "ambiguous": 11,
+        "standard_wrong_ambiguous": 9
+      }
+    },
+    {
+      "panel": "positive",
+      "seed": 2057861,
+      "route": "000",
+      "bits": {
+        "000": 1596.1986383402461,
+        "001": 1627.1323936857939,
+        "010": 1646.6159193276649,
+        "011": 1615.682163982117,
+        "100": 1615.682163982117,
+        "101": 1646.6159193276649,
+        "110": 1627.1323936857939,
+        "111": 1596.1986383402461
+      },
+      "peaks": {
+        "000": 0.03125,
+        "001": 0.03125,
+        "010": 0.03125,
+        "011": 0.03125,
+        "100": 0.03125,
+        "101": 0.03125,
+        "110": 0.03125,
+        "111": 0.03125,
+        "native": 0.0078125
+      },
+      "counts": {
+        "clip_improved": 20,
+        "clip_worsened": 0,
+        "clip_wrong": 2,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 1,
+        "midpoint_fixed": 22,
+        "midpoint_regressed": 1,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 2,
+        "previously_correct_damaged": 0,
+        "ambiguous": 9,
+        "unique": 39,
+        "standard_wrong_unique": 20,
+        "standard_wrong_ambiguous": 2
+      }
+    },
+    {
+      "panel": "positive",
+      "seed": 3789731,
+      "route": "011",
+      "bits": {
+        "000": 1483.3943233380744,
+        "001": 1508.268315340585,
+        "010": 1481.5978992888736,
+        "011": 1456.723907286363,
+        "100": 1456.723907286363,
+        "101": 1481.5978992888736,
+        "110": 1508.268315340585,
+        "111": 1483.3943233380744
+      },
+      "peaks": {
+        "000": 0.03125,
+        "001": 0.03125,
+        "010": 0.046875,
+        "011": 0.03125,
+        "100": 0.03125,
+        "101": 0.03125,
+        "110": 0.03125,
+        "111": 0.03125,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 16,
+        "clip_worsened": 0,
+        "clip_wrong": 1,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 1,
+        "midpoint_fixed": 16,
+        "midpoint_regressed": 0,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 1,
+        "previously_correct_damaged": 0,
+        "unique": 44,
+        "standard_wrong_unique": 16,
+        "ambiguous": 4,
+        "standard_wrong_ambiguous": 1
+      }
+    },
+    {
+      "panel": "positive",
+      "seed": 7851043,
+      "route": "000",
+      "bits": {
+        "000": 1589.8890338439564,
+        "001": 1659.0668484029943,
+        "010": 1677.4285138506325,
+        "011": 1608.2506992915944,
+        "100": 1608.2506992915944,
+        "101": 1677.4285138506325,
+        "110": 1659.0668484029943,
+        "111": 1589.8890338439564
+      },
+      "peaks": {
+        "000": 0.03125,
+        "001": 0.03125,
+        "010": 0.03125,
+        "011": 0.03125,
+        "100": 0.03125,
+        "101": 0.03125,
+        "110": 0.03125,
+        "111": 0.03125,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 21,
+        "clip_worsened": 0,
+        "clip_wrong": 2,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 0,
+        "midpoint_fixed": 23,
+        "midpoint_regressed": 0,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 3,
+        "previously_correct_damaged": 0,
+        "unique": 45,
+        "standard_wrong_unique": 20,
+        "ambiguous": 3,
+        "standard_wrong_ambiguous": 3
+      }
+    },
+    {
+      "panel": "positive",
+      "seed": 4511321,
+      "route": "000",
+      "bits": {
+        "000": 1597.858292939445,
+        "001": 1661.8913253298815,
+        "010": 1785.410186380161,
+        "011": 1721.3771539897243,
+        "100": 1721.3771539897243,
+        "101": 1785.410186380161,
+        "110": 1661.8913253298815,
+        "111": 1597.858292939445
+      },
+      "peaks": {
+        "000": 0.03125,
+        "001": 0.0390625,
+        "010": 0.03125,
+        "011": 0.03125,
+        "100": 0.03125,
+        "101": 0.03125,
+        "110": 0.03125,
+        "111": 0.03125,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 21,
+        "clip_worsened": 0,
+        "clip_wrong": 6,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 2,
+        "midpoint_fixed": 25,
+        "midpoint_regressed": 1,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 6,
+        "previously_correct_damaged": 0,
+        "unique": 40,
+        "standard_wrong_unique": 20,
+        "ambiguous": 8,
+        "standard_wrong_ambiguous": 6
+      }
+    },
+    {
+      "panel": "positive",
+      "seed": 2971387,
+      "route": "011",
+      "bits": {
+        "000": 1653.880720587251,
+        "001": 1667.7568142428177,
+        "010": 1620.794835079188,
+        "011": 1606.9187414236212,
+        "100": 1606.9187414236212,
+        "101": 1620.794835079188,
+        "110": 1667.7568142428177,
+        "111": 1653.880720587251
+      },
+      "peaks": {
+        "000": 0.03125,
+        "001": 0.03125,
+        "010": 0.03125,
+        "011": 0.0390625,
+        "100": 0.03125,
+        "101": 0.03125,
+        "110": 0.03125,
+        "111": 0.03125,
+        "native": 0.0078125
+      },
+      "counts": {
+        "clip_improved": 22,
+        "clip_worsened": 0,
+        "clip_wrong": 3,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 0,
+        "midpoint_fixed": 23,
+        "midpoint_regressed": 0,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 3,
+        "previously_correct_damaged": 0,
+        "unique": 38,
+        "standard_wrong_unique": 20,
+        "ambiguous": 10,
+        "standard_wrong_ambiguous": 3
+      }
+    },
+    {
+      "panel": "integer",
+      "seed": 9824971,
+      "route": "010",
+      "bits": {
+        "000": 4962.908499356199,
+        "001": 4624.415649523404,
+        "010": 4598.817564641655,
+        "011": 4937.31041447445,
+        "100": 4937.31041447445,
+        "101": 4598.817564641655,
+        "110": 4624.415649523404,
+        "111": 4962.908499356199
+      },
+      "peaks": {
+        "000": 0.0,
+        "001": 0.0,
+        "010": 0.0,
+        "011": 0.0,
+        "100": 0.0,
+        "101": 0.0,
+        "110": 0.0,
+        "111": 0.0,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 0,
+        "clip_worsened": 0,
+        "clip_wrong": 0,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 6,
+        "midpoint_fixed": 0,
+        "midpoint_regressed": 6,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 0,
+        "previously_correct_damaged": 0,
+        "unique": 3,
+        "ambiguous": 45
+      }
+    },
+    {
+      "panel": "integer",
+      "seed": 2057861,
+      "route": "000",
+      "bits": {
+        "000": 4784.354691009706,
+        "001": 4821.437117407248,
+        "010": 5102.981386702499,
+        "011": 5065.898960304957,
+        "100": 5065.898960304957,
+        "101": 5102.981386702499,
+        "110": 4821.437117407248,
+        "111": 4784.354691009706
+      },
+      "peaks": {
+        "000": 0.0,
+        "001": 0.0,
+        "010": 0.0,
+        "011": 0.0,
+        "100": 0.0,
+        "101": 0.0,
+        "110": 0.0,
+        "111": 0.0,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 0,
+        "clip_worsened": 0,
+        "clip_wrong": 0,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 4,
+        "midpoint_fixed": 0,
+        "midpoint_regressed": 4,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 0,
+        "previously_correct_damaged": 0,
+        "ambiguous": 47,
+        "unique": 1
+      }
+    },
+    {
+      "panel": "integer",
+      "seed": 3789731,
+      "route": "010",
+      "bits": {
+        "000": 5412.735098139074,
+        "001": 5264.4471489370235,
+        "010": 4743.240547365234,
+        "011": 4891.528496567284,
+        "100": 4891.528496567284,
+        "101": 4743.240547365234,
+        "110": 5264.4471489370235,
+        "111": 5412.735098139074
+      },
+      "peaks": {
+        "000": 0.0,
+        "001": 0.0,
+        "010": 0.0,
+        "011": 0.0,
+        "100": 0.0,
+        "101": 0.0,
+        "110": 0.0,
+        "111": 0.0,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 0,
+        "clip_worsened": 0,
+        "clip_wrong": 0,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 9,
+        "midpoint_fixed": 0,
+        "midpoint_regressed": 9,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 0,
+        "previously_correct_damaged": 0,
+        "ambiguous": 47,
+        "unique": 1
+      }
+    },
+    {
+      "panel": "integer",
+      "seed": 7851043,
+      "route": "011",
+      "bits": {
+        "000": 4703.124888349821,
+        "001": 5071.8912630097575,
+        "010": 4881.705540817187,
+        "011": 4512.93916615725,
+        "100": 4512.93916615725,
+        "101": 4881.705540817187,
+        "110": 5071.8912630097575,
+        "111": 4703.124888349821
+      },
+      "peaks": {
+        "000": 0.0,
+        "001": 0.0,
+        "010": 0.0,
+        "011": 0.0,
+        "100": 0.0,
+        "101": 0.0,
+        "110": 0.0,
+        "111": 0.0,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 0,
+        "clip_worsened": 0,
+        "clip_wrong": 0,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 6,
+        "midpoint_fixed": 0,
+        "midpoint_regressed": 6,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 0,
+        "previously_correct_damaged": 0,
+        "ambiguous": 48
+      }
+    },
+    {
+      "panel": "integer",
+      "seed": 4511321,
+      "route": "001",
+      "bits": {
+        "000": 4755.417057821496,
+        "001": 4683.046890101397,
+        "010": 5321.87843426429,
+        "011": 5394.248601984391,
+        "100": 5394.248601984391,
+        "101": 5321.87843426429,
+        "110": 4683.046890101397,
+        "111": 4755.417057821496
+      },
+      "peaks": {
+        "000": 0.0,
+        "001": 0.0,
+        "010": 0.0,
+        "011": 0.0,
+        "100": 0.0,
+        "101": 0.0,
+        "110": 0.0,
+        "111": 0.0,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 0,
+        "clip_worsened": 0,
+        "clip_wrong": 0,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 5,
+        "midpoint_fixed": 0,
+        "midpoint_regressed": 5,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 0,
+        "previously_correct_damaged": 0,
+        "ambiguous": 47,
+        "unique": 1
+      }
+    },
+    {
+      "panel": "integer",
+      "seed": 2971387,
+      "route": "000",
+      "bits": {
+        "000": 4815.8841722344005,
+        "001": 4980.609999914392,
+        "010": 5022.114879742018,
+        "011": 4857.389052062028,
+        "100": 4857.389052062028,
+        "101": 5022.114879742018,
+        "110": 4980.609999914392,
+        "111": 4815.8841722344005
+      },
+      "peaks": {
+        "000": 0.0,
+        "001": 0.0,
+        "010": 0.0,
+        "011": 0.0,
+        "100": 0.0,
+        "101": 0.0,
+        "110": 0.0,
+        "111": 0.0,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 0,
+        "clip_worsened": 0,
+        "clip_wrong": 0,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 11,
+        "midpoint_fixed": 0,
+        "midpoint_regressed": 11,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 0,
+        "previously_correct_damaged": 0,
+        "ambiguous": 48
+      }
+    },
+    {
+      "panel": "wide_range",
+      "seed": 9824971,
+      "route": "011",
+      "bits": {
+        "000": 4657.186169600798,
+        "001": 4815.562216813485,
+        "010": 4608.853753580275,
+        "011": 4450.477706367588,
+        "100": 4450.477706367588,
+        "101": 4608.853753580275,
+        "110": 4815.562216813485,
+        "111": 4657.186169600798
+      },
+      "peaks": {
+        "000": 2.5,
+        "001": 3.0,
+        "010": 2.5,
+        "011": 3.0,
+        "100": 3.5,
+        "101": 3.5,
+        "110": 3.0,
+        "111": 2.625,
+        "native": 0.125
+      },
+      "counts": {
+        "clip_improved": 28,
+        "clip_worsened": 0,
+        "clip_wrong": 14,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 6,
+        "midpoint_fixed": 29,
+        "midpoint_regressed": 1,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 19,
+        "previously_correct_damaged": 0,
+        "unique": 24,
+        "standard_wrong_unique": 15,
+        "ambiguous": 24,
+        "standard_wrong_ambiguous": 19
+      }
+    },
+    {
+      "panel": "wide_range",
+      "seed": 2057861,
+      "route": "011",
+      "bits": {
+        "000": 4484.1911643984895,
+        "001": 4695.288874435109,
+        "010": 4606.918690229222,
+        "011": 4395.820980192602,
+        "100": 4395.820980192602,
+        "101": 4606.918690229222,
+        "110": 4695.288874435109,
+        "111": 4484.1911643984895
+      },
+      "peaks": {
+        "000": 3.0,
+        "001": 2.3125,
+        "010": 2.5,
+        "011": 4.5,
+        "100": 3.0,
+        "101": 2.5,
+        "110": 3.3125,
+        "111": 2.5,
+        "native": 0.25
+      },
+      "counts": {
+        "clip_improved": 20,
+        "clip_worsened": 0,
+        "clip_wrong": 15,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 12,
+        "midpoint_fixed": 18,
+        "midpoint_regressed": 2,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 17,
+        "previously_correct_damaged": 0,
+        "unique": 27,
+        "ambiguous": 21,
+        "standard_wrong_ambiguous": 17,
+        "standard_wrong_unique": 11
+      }
+    },
+    {
+      "panel": "wide_range",
+      "seed": 3789731,
+      "route": "010",
+      "bits": {
+        "000": 4673.429220497859,
+        "001": 4618.564514234784,
+        "010": 4412.669970405596,
+        "011": 4467.534676668673,
+        "100": 4467.534676668673,
+        "101": 4412.669970405596,
+        "110": 4618.564514234784,
+        "111": 4673.429220497859
+      },
+      "peaks": {
+        "000": 3.0,
+        "001": 3.0,
+        "010": 3.0,
+        "011": 2.5,
+        "100": 2.5,
+        "101": 2.3359375,
+        "110": 2.125,
+        "111": 2.5,
+        "native": 0.125
+      },
+      "counts": {
+        "clip_improved": 33,
+        "clip_worsened": 0,
+        "clip_wrong": 14,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 7,
+        "midpoint_fixed": 31,
+        "midpoint_regressed": 2,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 21,
+        "previously_correct_damaged": 0,
+        "ambiguous": 25,
+        "standard_wrong_ambiguous": 21,
+        "unique": 23,
+        "standard_wrong_unique": 15
+      }
+    },
+    {
+      "panel": "wide_range",
+      "seed": 7851043,
+      "route": "000",
+      "bits": {
+        "000": 4287.718024073449,
+        "001": 4727.620874502494,
+        "010": 4783.785153242743,
+        "011": 4343.882302813698,
+        "100": 4343.882302813698,
+        "101": 4783.785153242743,
+        "110": 4727.620874502494,
+        "111": 4287.718024073449
+      },
+      "peaks": {
+        "000": 2.5,
+        "001": 2.25,
+        "010": 2.5,
+        "011": 3.0,
+        "100": 3.0,
+        "101": 2.5,
+        "110": 2.5,
+        "111": 3.0,
+        "native": 0.0
+      },
+      "counts": {
+        "clip_improved": 30,
+        "clip_worsened": 0,
+        "clip_wrong": 15,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 10,
+        "midpoint_fixed": 28,
+        "midpoint_regressed": 1,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 21,
+        "previously_correct_damaged": 0,
+        "ambiguous": 24,
+        "standard_wrong_ambiguous": 21,
+        "unique": 24,
+        "standard_wrong_unique": 16
+      }
+    },
+    {
+      "panel": "wide_range",
+      "seed": 4511321,
+      "route": "010",
+      "bits": {
+        "000": 4758.848233052069,
+        "001": 4752.945343691457,
+        "010": 4434.972096976102,
+        "011": 4440.874986336713,
+        "100": 4440.874986336713,
+        "101": 4434.972096976102,
+        "110": 4752.945343691457,
+        "111": 4758.848233052069
+      },
+      "peaks": {
+        "000": 2.125,
+        "001": 2.0,
+        "010": 2.03125,
+        "011": 3.0,
+        "100": 3.0,
+        "101": 2.5,
+        "110": 2.25,
+        "111": 2.3125,
+        "native": 0.25
+      },
+      "counts": {
+        "clip_improved": 25,
+        "clip_worsened": 0,
+        "clip_wrong": 16,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 11,
+        "midpoint_fixed": 22,
+        "midpoint_regressed": 1,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 23,
+        "previously_correct_damaged": 0,
+        "ambiguous": 26,
+        "unique": 22,
+        "standard_wrong_ambiguous": 23,
+        "standard_wrong_unique": 9
+      }
+    },
+    {
+      "panel": "wide_range",
+      "seed": 2971387,
+      "route": "011",
+      "bits": {
+        "000": 4584.721723281017,
+        "001": 4752.147240030386,
+        "010": 4480.985067496535,
+        "011": 4313.559550747166,
+        "100": 4313.559550747166,
+        "101": 4480.985067496535,
+        "110": 4752.147240030386,
+        "111": 4584.721723281017
+      },
+      "peaks": {
+        "000": 2.0,
+        "001": 2.1875,
+        "010": 2.75,
+        "011": 2.75,
+        "100": 2.375,
+        "101": 2.0625,
+        "110": 2.5,
+        "111": 2.4375,
+        "native": 0.03125
+      },
+      "counts": {
+        "clip_improved": 25,
+        "clip_worsened": 0,
+        "clip_wrong": 12,
+        "native_clip_wrong": 0,
+        "midpoint_wrong": 7,
+        "midpoint_fixed": 24,
+        "midpoint_regressed": 2,
+        "native_wrong": 0,
+        "wrong_after_certified_repair": 13,
+        "previously_correct_damaged": 0,
+        "ambiguous": 19,
+        "unique": 29,
+        "standard_wrong_unique": 16,
+        "standard_wrong_ambiguous": 13
+      }
+    }
+  ],
+  "summary": {
+    "normal": {
+      "counts": {
+        "clip_improved": 81,
+        "clip_wrong": 150,
+        "midpoint_wrong": 81,
+        "midpoint_fixed": 112,
+        "midpoint_regressed": 17,
+        "wrong_after_certified_repair": 163,
+        "ambiguous": 252,
+        "standard_wrong_ambiguous": 163,
+        "unique": 36,
+        "standard_wrong_unique": 13,
+        "native_wrong": 0,
+        "native_clip_wrong": 0,
+        "clip_worsened": 0,
+        "previously_correct_damaged": 0
+      },
+      "route_lower_equal_higher_peak": {
+        "000": [
+          2,
+          3,
+          1
+        ],
+        "native": [
+          0,
+          0,
+          6
+        ]
+      }
+    },
+    "positive": {
+      "counts": {
+        "clip_improved": 119,
+        "clip_wrong": 22,
+        "midpoint_wrong": 5,
+        "midpoint_fixed": 133,
+        "midpoint_regressed": 3,
+        "wrong_after_certified_repair": 24,
+        "unique": 243,
+        "standard_wrong_unique": 111,
+        "ambiguous": 45,
+        "standard_wrong_ambiguous": 24,
+        "native_wrong": 0,
+        "native_clip_wrong": 0,
+        "clip_worsened": 0,
+        "previously_correct_damaged": 0
+      },
+      "route_lower_equal_higher_peak": {
+        "000": [
+          0,
+          5,
+          1
+        ],
+        "native": [
+          0,
+          0,
+          6
+        ]
+      }
+    },
+    "integer": {
+      "counts": {
+        "midpoint_wrong": 41,
+        "midpoint_regressed": 41,
+        "unique": 6,
+        "ambiguous": 282,
+        "native_wrong": 0,
+        "native_clip_wrong": 0,
+        "clip_wrong": 0,
+        "clip_worsened": 0,
+        "previously_correct_damaged": 0,
+        "standard_wrong_unique": 0,
+        "standard_wrong_ambiguous": 0
+      },
+      "route_lower_equal_higher_peak": {
+        "000": [
+          0,
+          6,
+          0
+        ],
+        "native": [
+          0,
+          6,
+          0
+        ]
+      }
+    },
+    "wide_range": {
+      "counts": {
+        "clip_improved": 161,
+        "clip_wrong": 86,
+        "midpoint_wrong": 53,
+        "midpoint_fixed": 152,
+        "midpoint_regressed": 9,
+        "wrong_after_certified_repair": 114,
+        "unique": 149,
+        "standard_wrong_unique": 82,
+        "ambiguous": 139,
+        "standard_wrong_ambiguous": 114,
+        "native_wrong": 0,
+        "native_clip_wrong": 0,
+        "clip_worsened": 0,
+        "previously_correct_damaged": 0
+      },
+      "route_lower_equal_higher_peak": {
+        "000": [
+          1,
+          2,
+          3
+        ],
+        "native": [
+          0,
+          0,
+          6
+        ]
+      }
+    },
+    "all": {
+      "counts": {
+        "clip_improved": 361,
+        "clip_wrong": 258,
+        "midpoint_wrong": 180,
+        "midpoint_fixed": 397,
+        "midpoint_regressed": 70,
+        "wrong_after_certified_repair": 301,
+        "ambiguous": 718,
+        "standard_wrong_ambiguous": 301,
+        "unique": 434,
+        "standard_wrong_unique": 206,
+        "native_wrong": 0,
+        "native_clip_wrong": 0,
+        "clip_worsened": 0,
+        "previously_correct_damaged": 0
+      },
+      "route_lower_equal_higher_peak": {
+        "000": [
+          3,
+          16,
+          5
+        ],
+        "native": [
+          0,
+          6,
+          18
+        ]
+      }
+    }
+  }
+}

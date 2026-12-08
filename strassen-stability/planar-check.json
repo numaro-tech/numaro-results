@@ -1,0 +1,14 @@
+{
+  "z3": "4.15.4",
+  "real_arithmetic": true,
+  "checks": [
+    {
+      "case": "one projective edge",
+      "counterexample": "unsat"
+    },
+    {
+      "case": "two projective edges",
+      "counterexample": "unsat"
+    }
+  ]
+}

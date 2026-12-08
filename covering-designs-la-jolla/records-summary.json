@@ -1,0 +1,127 @@
+{
+  "report": "NUMARO-2026-006",
+  "reportDate": "2026-07-03",
+  "comparison": "LJCR values recorded for the July 3, 2026 report; not a current-record check",
+  "sourceSnapshot": "e80414af564a6f309189ecfb184201e638d0b652",
+  "totalBlocksSaved": 6440,
+  "audit": "All four block systems and R4 counts checked; C(92,7,4) coverage checked exhaustively",
+  "largeTCoverage": "Conditional on the validity of the original LJCR source coverings",
+  "records": [
+    {
+      "file": "77_25_8.json",
+      "sha256": "ef776d6d418a47166f903e1f5957c9484b25483ae9283139379455da2ba40ce9",
+      "v": 77,
+      "k": 25,
+      "t": 8,
+      "baseline": 179223,
+      "blocks": 175063,
+      "saved": 4160,
+      "subsets": 21042072975,
+      "sources": [
+        [
+          76,
+          24,
+          7,
+          36144
+        ],
+        [
+          76,
+          25,
+          8,
+          138919
+        ]
+      ],
+      "structureChecked": true,
+      "sourcePartitionChecked": true,
+      "coverageExhaustive": false,
+      "uncovered": null
+    },
+    {
+      "file": "79_21_7.json",
+      "sha256": "4be9f08c144c7e43dbb5026359b4decec77eaa3d987a37b06416f1d2176f3fc8",
+      "v": 79,
+      "k": 21,
+      "t": 7,
+      "baseline": 165213,
+      "blocks": 165027,
+      "saved": 186,
+      "subsets": 2898753715,
+      "sources": [
+        [
+          78,
+          20,
+          6,
+          28051
+        ],
+        [
+          78,
+          21,
+          7,
+          136976
+        ]
+      ],
+      "structureChecked": true,
+      "sourcePartitionChecked": true,
+      "coverageExhaustive": false,
+      "uncovered": null
+    },
+    {
+      "file": "86_23_7.json",
+      "sha256": "4cb72a3785d02bfae903908c1813a1444bd386ecc1e47a18271da791b931f7dd",
+      "v": 86,
+      "k": 23,
+      "t": 7,
+      "baseline": 153683,
+      "blocks": 153047,
+      "saved": 636,
+      "subsets": 5373200880,
+      "sources": [
+        [
+          85,
+          22,
+          6,
+          27279
+        ],
+        [
+          85,
+          23,
+          7,
+          125768
+        ]
+      ],
+      "structureChecked": true,
+      "sourcePartitionChecked": true,
+      "coverageExhaustive": false,
+      "uncovered": null
+    },
+    {
+      "file": "92_7_4.json",
+      "sha256": "57bd2a14d578427469e5729803e55699eb90f55a6752b5844c49cf02a153db68",
+      "v": 92,
+      "k": 7,
+      "t": 4,
+      "baseline": 132580,
+      "blocks": 131122,
+      "saved": 1458,
+      "subsets": 2794155,
+      "sources": [
+        [
+          91,
+          6,
+          3,
+          6765
+        ],
+        [
+          91,
+          7,
+          4,
+          124357
+        ]
+      ],
+      "structureChecked": true,
+      "sourcePartitionChecked": true,
+      "coverageExhaustive": true,
+      "uncovered": 0
+    }
+  ]
+}

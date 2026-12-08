@@ -1,0 +1,9695 @@
+[
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 30.0,
+    "maxScaled": 1.789449762092654e-06,
+    "frobeniusRelative": 0.0001741494988126306,
+    "peak": [
+     5,
+     4
+    ]
+   },
+   "four_state": {
+    "maxError": 26.0,
+    "maxScaled": 1.5508564604803002e-06,
+    "frobeniusRelative": 0.00017288268065954543,
+    "peak": [
+     1,
+     2
+    ]
+   },
+   "orthogonal": {
+    "maxError": 22.0,
+    "maxScaled": 1.3122631588679463e-06,
+    "frobeniusRelative": 0.00017186490488253526,
+    "peak": [
+     16,
+     20
+    ]
+   },
+   "level_rotate": {
+    "maxError": 26.0,
+    "maxScaled": 1.5508564604803002e-06,
+    "frobeniusRelative": 0.00017259990283213214,
+    "peak": [
+     40,
+     48
+    ]
+   },
+   "winograd": {
+    "maxError": 63.0,
+    "maxScaled": 3.7578445003945737e-06,
+    "frobeniusRelative": 0.00036543671859945714,
+    "peak": [
+     39,
+     59
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 45.0,
+    "maxScaled": 2.6841746431389813e-06,
+    "frobeniusRelative": 0.0003332531713221634,
+    "peak": [
+     25,
+     56
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 47.0,
+    "maxScaled": 2.803471293945158e-06,
+    "frobeniusRelative": 0.00032943264398431054,
+    "peak": [
+     8,
+     34
+    ]
+   },
+   "dalberto": {
+    "maxError": 22.0,
+    "maxScaled": 1.3122631588679463e-06,
+    "frobeniusRelative": 0.00017186490488253526,
+    "peak": [
+     16,
+     20
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.963376282364436e-08,
+    "frobeniusRelative": 6.017496533947021e-07,
+    "peak": [
+     14,
+     38
+    ]
+   },
+   "stationary": {
+    "maxError": 27.0,
+    "maxScaled": 1.6101115962383976e-06,
+    "frobeniusRelative": 0.00017048853757876002,
+    "peak": [
+     4,
+     8
+    ]
+   },
+   "four_state": {
+    "maxError": 24.0,
+    "maxScaled": 1.4312103077674645e-06,
+    "frobeniusRelative": 0.00017527036864359294,
+    "peak": [
+     16,
+     22
+    ]
+   },
+   "orthogonal": {
+    "maxError": 24.0,
+    "maxScaled": 1.4312103077674645e-06,
+    "frobeniusRelative": 0.00017313771251862181,
+    "peak": [
+     51,
+     53
+    ]
+   },
+   "level_rotate": {
+    "maxError": 25.0,
+    "maxScaled": 1.490844070591109e-06,
+    "frobeniusRelative": 0.00017356592286730364,
+    "peak": [
+     54,
+     46
+    ]
+   },
+   "winograd": {
+    "maxError": 56.0,
+    "maxScaled": 3.339490718124084e-06,
+    "frobeniusRelative": 0.0003364302612452385,
+    "peak": [
+     5,
+     52
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 42.0,
+    "maxScaled": 2.504618038593063e-06,
+    "frobeniusRelative": 0.0003202133758711113,
+    "peak": [
+     37,
+     9
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 37.0,
+    "maxScaled": 2.206449224474841e-06,
+    "frobeniusRelative": 0.000314497535257282,
+    "peak": [
+     34,
+     25
+    ]
+   },
+   "dalberto": {
+    "maxError": 24.0,
+    "maxScaled": 1.4312103077674645e-06,
+    "frobeniusRelative": 0.00017313771251862181,
+    "peak": [
+     51,
+     53
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 40.0,
+    "maxScaled": 2.390601874662178e-06,
+    "frobeniusRelative": 0.00019453487094349422,
+    "peak": [
+     40,
+     32
+    ]
+   },
+   "four_state": {
+    "maxError": 25.0,
+    "maxScaled": 1.4941261716638612e-06,
+    "frobeniusRelative": 0.00019617914062061156,
+    "peak": [
+     35,
+     63
+    ]
+   },
+   "orthogonal": {
+    "maxError": 24.0,
+    "maxScaled": 1.4343611247973068e-06,
+    "frobeniusRelative": 0.0001897499993063378,
+    "peak": [
+     40,
+     49
+    ]
+   },
+   "level_rotate": {
+    "maxError": 25.0,
+    "maxScaled": 1.4941261716638612e-06,
+    "frobeniusRelative": 0.00019035283967216486,
+    "peak": [
+     15,
+     26
+    ]
+   },
+   "winograd": {
+    "maxError": 56.0,
+    "maxScaled": 3.3468426245270492e-06,
+    "frobeniusRelative": 0.0003483573295046071,
+    "peak": [
+     35,
+     29
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 53.0,
+    "maxScaled": 3.167547483927386e-06,
+    "frobeniusRelative": 0.0003521137436751662,
+    "peak": [
+     51,
+     37
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 57.0,
+    "maxScaled": 3.4066076713936036e-06,
+    "frobeniusRelative": 0.0003691774648648765,
+    "peak": [
+     33,
+     27
+    ]
+   },
+   "dalberto": {
+    "maxError": 24.0,
+    "maxScaled": 1.4343611247973068e-06,
+    "frobeniusRelative": 0.0001897499993063378,
+    "peak": [
+     40,
+     49
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 134.0,
+    "maxScaled": 7.998736915872091e-06,
+    "frobeniusRelative": 1.1573849293519228e-07,
+    "peak": [
+     7,
+     40
+    ]
+   },
+   "stationary": {
+    "maxError": 277.0,
+    "maxScaled": 1.6534702430571413e-05,
+    "frobeniusRelative": 1.994480754438019e-07,
+    "peak": [
+     45,
+     41
+    ]
+   },
+   "four_state": {
+    "maxError": 277.0,
+    "maxScaled": 1.6534702430571413e-05,
+    "frobeniusRelative": 1.9898006135235137e-07,
+    "peak": [
+     45,
+     41
+    ]
+   },
+   "orthogonal": {
+    "maxError": 249.0,
+    "maxScaled": 1.4863324567553362e-05,
+    "frobeniusRelative": 1.9747703854178567e-07,
+    "peak": [
+     45,
+     40
+    ]
+   },
+   "level_rotate": {
+    "maxError": 323.0,
+    "maxScaled": 1.928053749124392e-05,
+    "frobeniusRelative": 1.9638818909023677e-07,
+    "peak": [
+     35,
+     60
+    ]
+   },
+   "winograd": {
+    "maxError": 83.0,
+    "maxScaled": 4.954441522517788e-06,
+    "frobeniusRelative": 7.210789823840221e-08,
+    "peak": [
+     54,
+     22
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 82.0,
+    "maxScaled": 4.8947494559814285e-06,
+    "frobeniusRelative": 6.914166361795408e-08,
+    "peak": [
+     53,
+     12
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 78.0,
+    "maxScaled": 4.655981189835993e-06,
+    "frobeniusRelative": 7.204883661278474e-08,
+    "peak": [
+     47,
+     42
+    ]
+   },
+   "dalberto": {
+    "maxError": 249.0,
+    "maxScaled": 1.4863324567553362e-05,
+    "frobeniusRelative": 1.9747703854178567e-07,
+    "peak": [
+     45,
+     40
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 140.0,
+    "maxScaled": 8.348726297444247e-06,
+    "frobeniusRelative": 1.1428178137207634e-07,
+    "peak": [
+     52,
+     18
+    ]
+   },
+   "stationary": {
+    "maxError": 359.0,
+    "maxScaled": 2.1408519577017745e-05,
+    "frobeniusRelative": 2.034228908097996e-07,
+    "peak": [
+     17,
+     24
+    ]
+   },
+   "four_state": {
+    "maxError": 359.0,
+    "maxScaled": 2.1408519577017745e-05,
+    "frobeniusRelative": 2.0396294802425003e-07,
+    "peak": [
+     17,
+     24
+    ]
+   },
+   "orthogonal": {
+    "maxError": 278.0,
+    "maxScaled": 1.6578185076353575e-05,
+    "frobeniusRelative": 2.0725506590519953e-07,
+    "peak": [
+     49,
+     56
+    ]
+   },
+   "level_rotate": {
+    "maxError": 299.0,
+    "maxScaled": 1.783049402097021e-05,
+    "frobeniusRelative": 1.981377484374215e-07,
+    "peak": [
+     17,
+     14
+    ]
+   },
+   "winograd": {
+    "maxError": 84.0,
+    "maxScaled": 5.009235778466548e-06,
+    "frobeniusRelative": 7.649253937117578e-08,
+    "peak": [
+     21,
+     50
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 87.0,
+    "maxScaled": 5.188137056268925e-06,
+    "frobeniusRelative": 7.614740237243057e-08,
+    "peak": [
+     22,
+     55
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 84.0,
+    "maxScaled": 5.009235778466548e-06,
+    "frobeniusRelative": 7.450750245168323e-08,
+    "peak": [
+     26,
+     43
+    ]
+   },
+   "dalberto": {
+    "maxError": 278.0,
+    "maxScaled": 1.6578185076353575e-05,
+    "frobeniusRelative": 2.0725506590519953e-07,
+    "peak": [
+     49,
+     56
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 145.0,
+    "maxScaled": 8.653234459686073e-06,
+    "frobeniusRelative": 1.1562346109033726e-07,
+    "peak": [
+     47,
+     18
+    ]
+   },
+   "stationary": {
+    "maxError": 294.0,
+    "maxScaled": 1.7545178835501416e-05,
+    "frobeniusRelative": 2.005955648763595e-07,
+    "peak": [
+     55,
+     50
+    ]
+   },
+   "four_state": {
+    "maxError": 294.0,
+    "maxScaled": 1.7545178835501416e-05,
+    "frobeniusRelative": 2.008415481308512e-07,
+    "peak": [
+     55,
+     50
+    ]
+   },
+   "orthogonal": {
+    "maxError": 240.0,
+    "maxScaled": 1.4322594967756258e-05,
+    "frobeniusRelative": 1.990385966734069e-07,
+    "peak": [
+     45,
+     47
+    ]
+   },
+   "level_rotate": {
+    "maxError": 348.0,
+    "maxScaled": 2.0767762703246574e-05,
+    "frobeniusRelative": 2.035093532463371e-07,
+    "peak": [
+     24,
+     13
+    ]
+   },
+   "winograd": {
+    "maxError": 84.0,
+    "maxScaled": 5.01290823871469e-06,
+    "frobeniusRelative": 7.286411336915378e-08,
+    "peak": [
+     47,
+     53
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 78.0,
+    "maxScaled": 4.654843364520784e-06,
+    "frobeniusRelative": 7.00149410515258e-08,
+    "peak": [
+     2,
+     47
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 94.0,
+    "maxScaled": 5.6096830290378675e-06,
+    "frobeniusRelative": 6.990427960405872e-08,
+    "peak": [
+     19,
+     50
+    ]
+   },
+   "dalberto": {
+    "maxError": 240.0,
+    "maxScaled": 1.4322594967756258e-05,
+    "frobeniusRelative": 1.990385966734069e-07,
+    "peak": [
+     45,
+     47
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 38.0,
+    "maxScaled": 1.3854747162099762e-10,
+    "frobeniusRelative": 1.4144832592102765e-07,
+    "peak": [
+     9,
+     26
+    ]
+   },
+   "stationary": {
+    "maxError": 210426.0,
+    "maxScaled": 7.672102700873697e-07,
+    "frobeniusRelative": 0.0007425406869743299,
+    "peak": [
+     39,
+     52
+    ]
+   },
+   "four_state": {
+    "maxError": 206271.0,
+    "maxScaled": 7.520611978614422e-07,
+    "frobeniusRelative": 0.0007866961405709382,
+    "peak": [
+     60,
+     42
+    ]
+   },
+   "orthogonal": {
+    "maxError": 243502.0,
+    "maxScaled": 8.878049061751622e-07,
+    "frobeniusRelative": 0.0007842759839673398,
+    "peak": [
+     17,
+     7
+    ]
+   },
+   "level_rotate": {
+    "maxError": 259886.0,
+    "maxScaled": 9.47540742360384e-07,
+    "frobeniusRelative": 0.0008504698450835103,
+    "peak": [
+     17,
+     7
+    ]
+   },
+   "winograd": {
+    "maxError": 537057.0,
+    "maxScaled": 1.958102354377845e-06,
+    "frobeniusRelative": 0.0016284081548625592,
+    "peak": [
+     50,
+     8
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 428002.0,
+    "maxScaled": 1.5604893407560587e-06,
+    "frobeniusRelative": 0.0015914488603290607,
+    "peak": [
+     52,
+     54
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 312021.0,
+    "maxScaled": 1.1376242274382974e-06,
+    "frobeniusRelative": 0.0013350612543950547,
+    "peak": [
+     0,
+     58
+    ]
+   },
+   "dalberto": {
+    "maxError": 243502.0,
+    "maxScaled": 8.878049061751622e-07,
+    "frobeniusRelative": 0.0007842759839673398,
+    "peak": [
+     17,
+     7
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 50.0,
+    "maxScaled": 1.8279108271102366e-10,
+    "frobeniusRelative": 1.3910449777415728e-07,
+    "peak": [
+     45,
+     12
+    ]
+   },
+   "stationary": {
+    "maxError": 266148.0,
+    "maxScaled": 9.729896216274706e-07,
+    "frobeniusRelative": 0.0006991140920019604,
+    "peak": [
+     15,
+     6
+    ]
+   },
+   "four_state": {
+    "maxError": 282532.0,
+    "maxScaled": 1.0328866036102187e-06,
+    "frobeniusRelative": 0.0006780710341549131,
+    "peak": [
+     15,
+     6
+    ]
+   },
+   "orthogonal": {
+    "maxError": 219414.0,
+    "maxScaled": 8.021384524391308e-07,
+    "frobeniusRelative": 0.0006922625440691827,
+    "peak": [
+     44,
+     38
+    ]
+   },
+   "level_rotate": {
+    "maxError": 250193.0,
+    "maxScaled": 9.146609871343829e-07,
+    "frobeniusRelative": 0.0007127600258555275,
+    "peak": [
+     44,
+     59
+    ]
+   },
+   "winograd": {
+    "maxError": 373326.0,
+    "maxScaled": 1.3648132748835125e-06,
+    "frobeniusRelative": 0.001288498575032985,
+    "peak": [
+     49,
+     11
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 562674.0,
+    "maxScaled": 2.0570357934668503e-06,
+    "frobeniusRelative": 0.0012092590355949149,
+    "peak": [
+     40,
+     8
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 366737.0,
+    "maxScaled": 1.3407250660038536e-06,
+    "frobeniusRelative": 0.001284104557024888,
+    "peak": [
+     44,
+     14
+    ]
+   },
+   "dalberto": {
+    "maxError": 219414.0,
+    "maxScaled": 8.021384524391308e-07,
+    "frobeniusRelative": 0.0006922625440691827,
+    "peak": [
+     44,
+     38
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 43.0,
+    "maxScaled": 1.5685410337048647e-10,
+    "frobeniusRelative": 1.4065603148637761e-07,
+    "peak": [
+     26,
+     3
+    ]
+   },
+   "stationary": {
+    "maxError": 184893.0,
+    "maxScaled": 6.744471101041711e-07,
+    "frobeniusRelative": 0.0006523708824647274,
+    "peak": [
+     4,
+     4
+    ]
+   },
+   "four_state": {
+    "maxError": 153332.0,
+    "maxScaled": 5.593198460000798e-07,
+    "frobeniusRelative": 0.0006069116927306438,
+    "peak": [
+     17,
+     4
+    ]
+   },
+   "orthogonal": {
+    "maxError": 178376.0,
+    "maxScaled": 6.506745940189278e-07,
+    "frobeniusRelative": 0.0006349832268226089,
+    "peak": [
+     46,
+     58
+    ]
+   },
+   "level_rotate": {
+    "maxError": 192659.0,
+    "maxScaled": 7.027756907268502e-07,
+    "frobeniusRelative": 0.0006008187413603776,
+    "peak": [
+     60,
+     36
+    ]
+   },
+   "winograd": {
+    "maxError": 367330.0,
+    "maxScaled": 1.3399352974669954e-06,
+    "frobeniusRelative": 0.001326759101395314,
+    "peak": [
+     62,
+     61
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 297823.0,
+    "maxScaled": 1.0863897587932184e-06,
+    "frobeniusRelative": 0.0011921116820052776,
+    "peak": [
+     26,
+     38
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 361984.0,
+    "maxScaled": 1.3204343198712134e-06,
+    "frobeniusRelative": 0.0012759267788757024,
+    "peak": [
+     33,
+     54
+    ]
+   },
+   "dalberto": {
+    "maxError": 178376.0,
+    "maxScaled": 6.506745940189278e-07,
+    "frobeniusRelative": 0.0006349832268226089,
+    "peak": [
+     46,
+     58
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 44.0,
+    "maxScaled": 2.625808764018686e-06,
+    "frobeniusRelative": 1.444521735158599e-07,
+    "peak": [
+     39,
+     33
+    ]
+   },
+   "stationary": {
+    "maxError": 83.0,
+    "maxScaled": 4.953230168489794e-06,
+    "frobeniusRelative": 3.195587567563497e-07,
+    "peak": [
+     20,
+     25
+    ]
+   },
+   "four_state": {
+    "maxError": 75.0,
+    "maxScaled": 4.475810393213669e-06,
+    "frobeniusRelative": 3.207319735466352e-07,
+    "peak": [
+     42,
+     54
+    ]
+   },
+   "orthogonal": {
+    "maxError": 64.0,
+    "maxScaled": 3.819358202208998e-06,
+    "frobeniusRelative": 3.186228467913627e-07,
+    "peak": [
+     19,
+     10
+    ]
+   },
+   "level_rotate": {
+    "maxError": 79.0,
+    "maxScaled": 4.714520280851731e-06,
+    "frobeniusRelative": 3.1825888784299957e-07,
+    "peak": [
+     33,
+     55
+    ]
+   },
+   "winograd": {
+    "maxError": 140.0,
+    "maxScaled": 8.354846067332181e-06,
+    "frobeniusRelative": 5.558215965018182e-07,
+    "peak": [
+     55,
+     9
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 140.0,
+    "maxScaled": 8.354846067332181e-06,
+    "frobeniusRelative": 5.715848641226253e-07,
+    "peak": [
+     42,
+     40
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 160.0,
+    "maxScaled": 9.548395505522493e-06,
+    "frobeniusRelative": 5.666535905856023e-07,
+    "peak": [
+     39,
+     10
+    ]
+   },
+   "dalberto": {
+    "maxError": 64.0,
+    "maxScaled": 3.819358202208998e-06,
+    "frobeniusRelative": 3.186228467913627e-07,
+    "peak": [
+     19,
+     10
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 52.0,
+    "maxScaled": 3.1032289096805227e-06,
+    "frobeniusRelative": 1.4061379299950272e-07,
+    "peak": [
+     31,
+     57
+    ]
+   },
+   "stationary": {
+    "maxError": 105.0,
+    "maxScaled": 6.266135298393363e-06,
+    "frobeniusRelative": 3.3385442961805523e-07,
+    "peak": [
+     53,
+     63
+    ]
+   },
+   "four_state": {
+    "maxError": 89.0,
+    "maxScaled": 5.311295633876279e-06,
+    "frobeniusRelative": 3.390235383645385e-07,
+    "peak": [
+     53,
+     63
+    ]
+   },
+   "orthogonal": {
+    "maxError": 70.0,
+    "maxScaled": 4.177423532262242e-06,
+    "frobeniusRelative": 3.22344706452826e-07,
+    "peak": [
+     21,
+     31
+    ]
+   },
+   "level_rotate": {
+    "maxError": 87.0,
+    "maxScaled": 5.1919406758116435e-06,
+    "frobeniusRelative": 3.3020832486494473e-07,
+    "peak": [
+     48,
+     43
+    ]
+   },
+   "winograd": {
+    "maxError": 131.0,
+    "maxScaled": 7.817749753233624e-06,
+    "frobeniusRelative": 5.675178261507921e-07,
+    "peak": [
+     23,
+     46
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 157.0,
+    "maxScaled": 9.369364208073886e-06,
+    "frobeniusRelative": 5.966360768806634e-07,
+    "peak": [
+     10,
+     47
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 150.0,
+    "maxScaled": 8.951621854847661e-06,
+    "frobeniusRelative": 5.890511420856068e-07,
+    "peak": [
+     32,
+     40
+    ]
+   },
+   "dalberto": {
+    "maxError": 70.0,
+    "maxScaled": 4.177423532262242e-06,
+    "frobeniusRelative": 3.22344706452826e-07,
+    "peak": [
+     21,
+     31
+    ]
+   }
+  }
+ },
+ {
+  "depth": 2,
+  "n": 64,
+  "leaf": 16,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 49.0,
+    "maxScaled": 2.9241961235662635e-06,
+    "frobeniusRelative": 1.411782832777819e-07,
+    "peak": [
+     60,
+     53
+    ]
+   },
+   "stationary": {
+    "maxError": 81.0,
+    "maxScaled": 4.833875224670762e-06,
+    "frobeniusRelative": 3.270440077739011e-07,
+    "peak": [
+     52,
+     48
+    ]
+   },
+   "four_state": {
+    "maxError": 65.0,
+    "maxScaled": 3.879035674118513e-06,
+    "frobeniusRelative": 3.308120610790992e-07,
+    "peak": [
+     53,
+     50
+    ]
+   },
+   "orthogonal": {
+    "maxError": 88.0,
+    "maxScaled": 5.251617528037372e-06,
+    "frobeniusRelative": 3.3397675846776836e-07,
+    "peak": [
+     24,
+     7
+    ]
+   },
+   "level_rotate": {
+    "maxError": 77.0,
+    "maxScaled": 4.5951653370327e-06,
+    "frobeniusRelative": 3.346270024008216e-07,
+    "peak": [
+     61,
+     37
+    ]
+   },
+   "winograd": {
+    "maxError": 180.0,
+    "maxScaled": 1.0741944943712805e-05,
+    "frobeniusRelative": 6.342087795362728e-07,
+    "peak": [
+     30,
+     53
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 235.0,
+    "maxScaled": 1.4024205898736163e-05,
+    "frobeniusRelative": 6.263482353591131e-07,
+    "peak": [
+     14,
+     40
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 126.0,
+    "maxScaled": 7.519361460598964e-06,
+    "frobeniusRelative": 5.549508119115996e-07,
+    "peak": [
+     5,
+     53
+    ]
+   },
+   "dalberto": {
+    "maxError": 88.0,
+    "maxScaled": 5.251617528037372e-06,
+    "frobeniusRelative": 3.3397675846776836e-07,
+    "peak": [
+     24,
+     7
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 71.0,
+    "maxScaled": 4.235031103619282e-06,
+    "frobeniusRelative": 0.0003608376308502662,
+    "peak": [
+     6,
+     1
+    ]
+   },
+   "four_state": {
+    "maxError": 55.0,
+    "maxScaled": 3.280657897169866e-06,
+    "frobeniusRelative": 0.0003656089410460002,
+    "peak": [
+     47,
+     63
+    ]
+   },
+   "orthogonal": {
+    "maxError": 51.0,
+    "maxScaled": 3.042064595557512e-06,
+    "frobeniusRelative": 0.0003596822569164982,
+    "peak": [
+     14,
+     17
+    ]
+   },
+   "level_rotate": {
+    "maxError": 69.0,
+    "maxScaled": 4.1157344528131045e-06,
+    "frobeniusRelative": 0.00036671750424591165,
+    "peak": [
+     51,
+     47
+    ]
+   },
+   "winograd": {
+    "maxError": 129.0,
+    "maxScaled": 7.694633976998413e-06,
+    "frobeniusRelative": 0.0009578832959528358,
+    "peak": [
+     28,
+     40
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 151.0,
+    "maxScaled": 9.006897135866358e-06,
+    "frobeniusRelative": 0.0009100182095531435,
+    "peak": [
+     49,
+     19
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 95.0,
+    "maxScaled": 5.666590913293405e-06,
+    "frobeniusRelative": 0.0008757381826991777,
+    "peak": [
+     36,
+     40
+    ]
+   },
+   "dalberto": {
+    "maxError": 42.0,
+    "maxScaled": 2.5052296669297156e-06,
+    "frobeniusRelative": 0.00035459657362414514,
+    "peak": [
+     1,
+     11
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.963376282364436e-08,
+    "frobeniusRelative": 6.017496533947021e-07,
+    "peak": [
+     14,
+     38
+    ]
+   },
+   "stationary": {
+    "maxError": 62.0,
+    "maxScaled": 3.69729329506595e-06,
+    "frobeniusRelative": 0.00036234074439982184,
+    "peak": [
+     20,
+     19
+    ]
+   },
+   "four_state": {
+    "maxError": 49.0,
+    "maxScaled": 2.9220543783585734e-06,
+    "frobeniusRelative": 0.00036304758971524335,
+    "peak": [
+     16,
+     18
+    ]
+   },
+   "orthogonal": {
+    "maxError": 53.0,
+    "maxScaled": 3.160589429653151e-06,
+    "frobeniusRelative": 0.0003800281320879873,
+    "peak": [
+     30,
+     2
+    ]
+   },
+   "level_rotate": {
+    "maxError": 52.0,
+    "maxScaled": 3.1009556668295065e-06,
+    "frobeniusRelative": 0.00036645466971482727,
+    "peak": [
+     11,
+     16
+    ]
+   },
+   "winograd": {
+    "maxError": 153.0,
+    "maxScaled": 9.123965712017586e-06,
+    "frobeniusRelative": 0.0009368977360686073,
+    "peak": [
+     53,
+     60
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 122.0,
+    "maxScaled": 7.2753190644846114e-06,
+    "frobeniusRelative": 0.0008693939382540583,
+    "peak": [
+     53,
+     56
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 129.0,
+    "maxScaled": 7.692755404250122e-06,
+    "frobeniusRelative": 0.0008352018559475891,
+    "peak": [
+     42,
+     12
+    ]
+   },
+   "dalberto": {
+    "maxError": 47.0,
+    "maxScaled": 2.8027868527112847e-06,
+    "frobeniusRelative": 0.0003867705815451118,
+    "peak": [
+     0,
+     12
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 69.0,
+    "maxScaled": 4.123788233792257e-06,
+    "frobeniusRelative": 0.00040871321603061647,
+    "peak": [
+     25,
+     29
+    ]
+   },
+   "four_state": {
+    "maxError": 50.0,
+    "maxScaled": 2.9882523433277224e-06,
+    "frobeniusRelative": 0.00041835481588748833,
+    "peak": [
+     15,
+     30
+    ]
+   },
+   "orthogonal": {
+    "maxError": 56.0,
+    "maxScaled": 3.3468426245270492e-06,
+    "frobeniusRelative": 0.0004153974271995543,
+    "peak": [
+     28,
+     18
+    ]
+   },
+   "level_rotate": {
+    "maxError": 68.0,
+    "maxScaled": 4.064023186925702e-06,
+    "frobeniusRelative": 0.00042640660712024985,
+    "peak": [
+     14,
+     18
+    ]
+   },
+   "winograd": {
+    "maxError": 201.0,
+    "maxScaled": 1.2012774420177444e-05,
+    "frobeniusRelative": 0.0009936219651019308,
+    "peak": [
+     51,
+     12
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 176.0,
+    "maxScaled": 1.0518648248513584e-05,
+    "frobeniusRelative": 0.0009832182465913666,
+    "peak": [
+     7,
+     46
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 147.0,
+    "maxScaled": 8.785461889383504e-06,
+    "frobeniusRelative": 0.000996679416019317,
+    "peak": [
+     31,
+     44
+    ]
+   },
+   "dalberto": {
+    "maxError": 50.0,
+    "maxScaled": 2.9882523433277224e-06,
+    "frobeniusRelative": 0.00040263162134075145,
+    "peak": [
+     36,
+     34
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 134.0,
+    "maxScaled": 7.998736915872091e-06,
+    "frobeniusRelative": 1.1573849293519228e-07,
+    "peak": [
+     7,
+     40
+    ]
+   },
+   "stationary": {
+    "maxError": 556.0,
+    "maxScaled": 3.318878899421554e-05,
+    "frobeniusRelative": 2.6509977027892464e-07,
+    "peak": [
+     10,
+     8
+    ]
+   },
+   "four_state": {
+    "maxError": 492.0,
+    "maxScaled": 2.936849673588857e-05,
+    "frobeniusRelative": 2.6853090481399213e-07,
+    "peak": [
+     10,
+     8
+    ]
+   },
+   "orthogonal": {
+    "maxError": 294.0,
+    "maxScaled": 1.754946756168951e-05,
+    "frobeniusRelative": 2.707426102110483e-07,
+    "peak": [
+     15,
+     14
+    ]
+   },
+   "level_rotate": {
+    "maxError": 397.0,
+    "maxScaled": 2.3697750414934477e-05,
+    "frobeniusRelative": 2.6721224557277894e-07,
+    "peak": [
+     24,
+     0
+    ]
+   },
+   "winograd": {
+    "maxError": 100.0,
+    "maxScaled": 5.969206653635889e-06,
+    "frobeniusRelative": 8.423459677344126e-08,
+    "peak": [
+     51,
+     43
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 192.0,
+    "maxScaled": 1.1460876774980906e-05,
+    "frobeniusRelative": 8.958694136968403e-08,
+    "peak": [
+     6,
+     40
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 119.0,
+    "maxScaled": 7.103355917826707e-06,
+    "frobeniusRelative": 9.277158991551783e-08,
+    "peak": [
+     5,
+     45
+    ]
+   },
+   "dalberto": {
+    "maxError": 331.0,
+    "maxScaled": 1.9758074023534792e-05,
+    "frobeniusRelative": 2.6767425018391857e-07,
+    "peak": [
+     35,
+     56
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 140.0,
+    "maxScaled": 8.348726297444247e-06,
+    "frobeniusRelative": 1.1428178137207634e-07,
+    "peak": [
+     52,
+     18
+    ]
+   },
+   "stationary": {
+    "maxError": 532.0,
+    "maxScaled": 3.1725159930288134e-05,
+    "frobeniusRelative": 2.9427677390696763e-07,
+    "peak": [
+     15,
+     15
+    ]
+   },
+   "four_state": {
+    "maxError": 484.0,
+    "maxScaled": 2.8862739485450107e-05,
+    "frobeniusRelative": 2.9368819425883293e-07,
+    "peak": [
+     15,
+     15
+    ]
+   },
+   "orthogonal": {
+    "maxError": 441.0,
+    "maxScaled": 2.6298487836949376e-05,
+    "frobeniusRelative": 3.0876022885835434e-07,
+    "peak": [
+     43,
+     46
+    ]
+   },
+   "level_rotate": {
+    "maxError": 537.0,
+    "maxScaled": 3.202332872662543e-05,
+    "frobeniusRelative": 2.9753326045350807e-07,
+    "peak": [
+     2,
+     31
+    ]
+   },
+   "winograd": {
+    "maxError": 107.0,
+    "maxScaled": 6.380812241618103e-06,
+    "frobeniusRelative": 8.60066547005919e-08,
+    "peak": [
+     49,
+     26
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 119.0,
+    "maxScaled": 7.096417352827609e-06,
+    "frobeniusRelative": 8.628606387505307e-08,
+    "peak": [
+     50,
+     34
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 104.0,
+    "maxScaled": 6.201910963815726e-06,
+    "frobeniusRelative": 8.763578724653021e-08,
+    "peak": [
+     14,
+     32
+    ]
+   },
+   "dalberto": {
+    "maxError": 447.0,
+    "maxScaled": 2.665629039255413e-05,
+    "frobeniusRelative": 3.086977914118287e-07,
+    "peak": [
+     27,
+     30
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 145.0,
+    "maxScaled": 8.653234459686073e-06,
+    "frobeniusRelative": 1.1562346109033726e-07,
+    "peak": [
+     47,
+     18
+    ]
+   },
+   "stationary": {
+    "maxError": 468.0,
+    "maxScaled": 2.7929060187124703e-05,
+    "frobeniusRelative": 3.013533894599727e-07,
+    "peak": [
+     32,
+     34
+    ]
+   },
+   "four_state": {
+    "maxError": 476.0,
+    "maxScaled": 2.8406480019383246e-05,
+    "frobeniusRelative": 3.0035099508537713e-07,
+    "peak": [
+     26,
+     29
+    ]
+   },
+   "orthogonal": {
+    "maxError": 387.0,
+    "maxScaled": 2.3095184385506966e-05,
+    "frobeniusRelative": 2.9846737049984525e-07,
+    "peak": [
+     54,
+     48
+    ]
+   },
+   "level_rotate": {
+    "maxError": 605.0,
+    "maxScaled": 3.610487481455223e-05,
+    "frobeniusRelative": 2.9658976129067176e-07,
+    "peak": [
+     21,
+     13
+    ]
+   },
+   "winograd": {
+    "maxError": 102.0,
+    "maxScaled": 6.08710286129641e-06,
+    "frobeniusRelative": 8.307177698604437e-08,
+    "peak": [
+     8,
+     59
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 111.0,
+    "maxScaled": 6.624200172587269e-06,
+    "frobeniusRelative": 8.444477003296835e-08,
+    "peak": [
+     26,
+     58
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 127.0,
+    "maxScaled": 7.579039837104353e-06,
+    "frobeniusRelative": 9.252098737189724e-08,
+    "peak": [
+     20,
+     52
+    ]
+   },
+   "dalberto": {
+    "maxError": 451.0,
+    "maxScaled": 2.69145430435753e-05,
+    "frobeniusRelative": 2.9948171929237467e-07,
+    "peak": [
+     54,
+     48
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 38.0,
+    "maxScaled": 1.3854747162099762e-10,
+    "frobeniusRelative": 1.4144832592102765e-07,
+    "peak": [
+     9,
+     26
+    ]
+   },
+   "stationary": {
+    "maxError": 602658.0,
+    "maxScaled": 2.197282688214926e-06,
+    "frobeniusRelative": 0.0015546649002969827,
+    "peak": [
+     63,
+     58
+    ]
+   },
+   "four_state": {
+    "maxError": 345018.0,
+    "maxScaled": 1.2579308306245622e-06,
+    "frobeniusRelative": 0.0014384013225705033,
+    "peak": [
+     3,
+     10
+    ]
+   },
+   "orthogonal": {
+    "maxError": 357592.0,
+    "maxScaled": 1.3037754597867311e-06,
+    "frobeniusRelative": 0.001496443762122199,
+    "peak": [
+     35,
+     36
+    ]
+   },
+   "level_rotate": {
+    "maxError": 464404.0,
+    "maxScaled": 1.6932105265967836e-06,
+    "frobeniusRelative": 0.0015127251468175953,
+    "peak": [
+     52,
+     40
+    ]
+   },
+   "winograd": {
+    "maxError": 958319.0,
+    "maxScaled": 3.494017748851653e-06,
+    "frobeniusRelative": 0.0035499587220391682,
+    "peak": [
+     28,
+     42
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1448392.0,
+    "maxScaled": 5.280817092528421e-06,
+    "frobeniusRelative": 0.004049426702238563,
+    "peak": [
+     50,
+     53
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 1193734.0,
+    "maxScaled": 4.35233756547421e-06,
+    "frobeniusRelative": 0.0036408853368768467,
+    "peak": [
+     43,
+     16
+    ]
+   },
+   "dalberto": {
+    "maxError": 421714.0,
+    "maxScaled": 1.5375633801888786e-06,
+    "frobeniusRelative": 0.0015394062145292617,
+    "peak": [
+     34,
+     52
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 50.0,
+    "maxScaled": 1.8279108271102366e-10,
+    "frobeniusRelative": 1.3910449777415728e-07,
+    "peak": [
+     45,
+     12
+    ]
+   },
+   "stationary": {
+    "maxError": 286001.0,
+    "maxScaled": 1.0455686489287096e-06,
+    "frobeniusRelative": 0.0010042761842933262,
+    "peak": [
+     19,
+     16
+    ]
+   },
+   "four_state": {
+    "maxError": 245367.0,
+    "maxScaled": 8.970179918311149e-07,
+    "frobeniusRelative": 0.0010030359453233244,
+    "peak": [
+     5,
+     0
+    ]
+   },
+   "orthogonal": {
+    "maxError": 418738.0,
+    "maxScaled": 1.5308314478449724e-06,
+    "frobeniusRelative": 0.0011325315794663633,
+    "peak": [
+     16,
+     3
+    ]
+   },
+   "level_rotate": {
+    "maxError": 407498.0,
+    "maxScaled": 1.4897400124515344e-06,
+    "frobeniusRelative": 0.0011637488301748122,
+    "peak": [
+     41,
+     48
+    ]
+   },
+   "winograd": {
+    "maxError": 609831.0,
+    "maxScaled": 2.2294333752149255e-06,
+    "frobeniusRelative": 0.001961979852258865,
+    "peak": [
+     29,
+     38
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 693202.0,
+    "maxScaled": 2.5342228823489403e-06,
+    "frobeniusRelative": 0.002031713186790325,
+    "peak": [
+     41,
+     14
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 669897.0,
+    "maxScaled": 2.4490239586973322e-06,
+    "frobeniusRelative": 0.002374824242097863,
+    "peak": [
+     44,
+     22
+    ]
+   },
+   "dalberto": {
+    "maxError": 372152.0,
+    "maxScaled": 1.3605213402614575e-06,
+    "frobeniusRelative": 0.0011805096859974877,
+    "peak": [
+     16,
+     8
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 43.0,
+    "maxScaled": 1.5685410337048647e-10,
+    "frobeniusRelative": 1.4065603148637761e-07,
+    "peak": [
+     26,
+     3
+    ]
+   },
+   "stationary": {
+    "maxError": 509676.0,
+    "maxScaled": 1.8591807439408387e-06,
+    "frobeniusRelative": 0.001462559330747633,
+    "peak": [
+     52,
+     56
+    ]
+   },
+   "four_state": {
+    "maxError": 496835.0,
+    "maxScaled": 1.8123397313505965e-06,
+    "frobeniusRelative": 0.0014535559707122257,
+    "peak": [
+     32,
+     38
+    ]
+   },
+   "orthogonal": {
+    "maxError": 380935.0,
+    "maxScaled": 1.3895632062194482e-06,
+    "frobeniusRelative": 0.0013981752186737735,
+    "peak": [
+     60,
+     39
+    ]
+   },
+   "level_rotate": {
+    "maxError": 664034.0,
+    "maxScaled": 2.4222432018027354e-06,
+    "frobeniusRelative": 0.0013871789439629035,
+    "peak": [
+     58,
+     32
+    ]
+   },
+   "winograd": {
+    "maxError": 1075143.0,
+    "maxScaled": 3.921874215350115e-06,
+    "frobeniusRelative": 0.0035827604236837985,
+    "peak": [
+     49,
+     31
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1062583.0,
+    "maxScaled": 3.87605822608655e-06,
+    "frobeniusRelative": 0.0035447974782345415,
+    "peak": [
+     17,
+     55
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 894111.0,
+    "maxScaled": 3.2615111446206755e-06,
+    "frobeniusRelative": 0.0036659290756554433,
+    "peak": [
+     39,
+     12
+    ]
+   },
+   "dalberto": {
+    "maxError": 468372.0,
+    "maxScaled": 1.708513258228872e-06,
+    "frobeniusRelative": 0.0014262011531358,
+    "peak": [
+     52,
+     47
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 44.0,
+    "maxScaled": 2.625808764018686e-06,
+    "frobeniusRelative": 1.444521735158599e-07,
+    "peak": [
+     39,
+     33
+    ]
+   },
+   "stationary": {
+    "maxError": 122.0,
+    "maxScaled": 7.280651572960901e-06,
+    "frobeniusRelative": 5.203150585876945e-07,
+    "peak": [
+     28,
+     26
+    ]
+   },
+   "four_state": {
+    "maxError": 95.0,
+    "maxScaled": 5.6693598314039805e-06,
+    "frobeniusRelative": 5.193816239800392e-07,
+    "peak": [
+     59,
+     50
+    ]
+   },
+   "orthogonal": {
+    "maxError": 112.0,
+    "maxScaled": 6.683876853865746e-06,
+    "frobeniusRelative": 5.261329219828977e-07,
+    "peak": [
+     3,
+     26
+    ]
+   },
+   "level_rotate": {
+    "maxError": 168.0,
+    "maxScaled": 1.0025815280798618e-05,
+    "frobeniusRelative": 5.355627648246297e-07,
+    "peak": [
+     20,
+     10
+    ]
+   },
+   "winograd": {
+    "maxError": 294.0,
+    "maxScaled": 1.754517674139758e-05,
+    "frobeniusRelative": 1.163778252622352e-06,
+    "peak": [
+     43,
+     18
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 432.0,
+    "maxScaled": 2.578066786491073e-05,
+    "frobeniusRelative": 1.4324522966408016e-06,
+    "peak": [
+     55,
+     19
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 248.0,
+    "maxScaled": 1.4800013033559865e-05,
+    "frobeniusRelative": 1.130499272830482e-06,
+    "peak": [
+     27,
+     55
+    ]
+   },
+   "dalberto": {
+    "maxError": 119.0,
+    "maxScaled": 7.1016191572323545e-06,
+    "frobeniusRelative": 5.235349490582927e-07,
+    "peak": [
+     54,
+     50
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 52.0,
+    "maxScaled": 3.1032289096805227e-06,
+    "frobeniusRelative": 1.4061379299950272e-07,
+    "peak": [
+     31,
+     57
+    ]
+   },
+   "stationary": {
+    "maxError": 148.0,
+    "maxScaled": 8.832266896783026e-06,
+    "frobeniusRelative": 5.40675922780242e-07,
+    "peak": [
+     59,
+     61
+    ]
+   },
+   "four_state": {
+    "maxError": 128.0,
+    "maxScaled": 7.63871731613667e-06,
+    "frobeniusRelative": 5.325288631990158e-07,
+    "peak": [
+     59,
+     63
+    ]
+   },
+   "orthogonal": {
+    "maxError": 112.0,
+    "maxScaled": 6.683877651619587e-06,
+    "frobeniusRelative": 5.258749711275496e-07,
+    "peak": [
+     15,
+     23
+    ]
+   },
+   "level_rotate": {
+    "maxError": 167.0,
+    "maxScaled": 9.966138998397062e-06,
+    "frobeniusRelative": 4.984024184588505e-07,
+    "peak": [
+     49,
+     44
+    ]
+   },
+   "winograd": {
+    "maxError": 437.0,
+    "maxScaled": 2.6079058337122854e-05,
+    "frobeniusRelative": 1.4477153174973251e-06,
+    "peak": [
+     60,
+     51
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 434.0,
+    "maxScaled": 2.59000259000259e-05,
+    "frobeniusRelative": 1.2957637765192162e-06,
+    "peak": [
+     56,
+     11
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 269.0,
+    "maxScaled": 1.6053241859693474e-05,
+    "frobeniusRelative": 1.217216628852014e-06,
+    "peak": [
+     48,
+     17
+    ]
+   },
+   "dalberto": {
+    "maxError": 107.0,
+    "maxScaled": 6.385490256457999e-06,
+    "frobeniusRelative": 5.190930216308419e-07,
+    "peak": [
+     29,
+     19
+    ]
+   }
+  }
+ },
+ {
+  "depth": 3,
+  "n": 64,
+  "leaf": 8,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 49.0,
+    "maxScaled": 2.9241961235662635e-06,
+    "frobeniusRelative": 1.411782832777819e-07,
+    "peak": [
+     60,
+     53
+    ]
+   },
+   "stationary": {
+    "maxError": 203.0,
+    "maxScaled": 1.2114526797631663e-05,
+    "frobeniusRelative": 5.439238791866387e-07,
+    "peak": [
+     35,
+     38
+    ]
+   },
+   "four_state": {
+    "maxError": 174.0,
+    "maxScaled": 1.0383880112255712e-05,
+    "frobeniusRelative": 5.406294674074006e-07,
+    "peak": [
+     4,
+     17
+    ]
+   },
+   "orthogonal": {
+    "maxError": 129.0,
+    "maxScaled": 7.69839387632751e-06,
+    "frobeniusRelative": 5.285853969543631e-07,
+    "peak": [
+     39,
+     51
+    ]
+   },
+   "level_rotate": {
+    "maxError": 179.0,
+    "maxScaled": 1.068226747180329e-05,
+    "frobeniusRelative": 5.527775088003825e-07,
+    "peak": [
+     58,
+     38
+    ]
+   },
+   "winograd": {
+    "maxError": 357.0,
+    "maxScaled": 2.1304857471697065e-05,
+    "frobeniusRelative": 1.282094290571668e-06,
+    "peak": [
+     21,
+     56
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 406.0,
+    "maxScaled": 2.4229053595263327e-05,
+    "frobeniusRelative": 1.3309460719074584e-06,
+    "peak": [
+     22,
+     47
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 205.0,
+    "maxScaled": 1.2233881741450695e-05,
+    "frobeniusRelative": 1.1159126960125593e-06,
+    "peak": [
+     37,
+     42
+    ]
+   },
+   "dalberto": {
+    "maxError": 142.0,
+    "maxScaled": 8.474201011151213e-06,
+    "frobeniusRelative": 5.518735230450762e-07,
+    "peak": [
+     35,
+     54
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 175.0,
+    "maxScaled": 1.0438456945540482e-05,
+    "frobeniusRelative": 0.0007546822430391326,
+    "peak": [
+     21,
+     20
+    ]
+   },
+   "four_state": {
+    "maxError": 106.0,
+    "maxScaled": 6.322722492727378e-06,
+    "frobeniusRelative": 0.0007382368305085842,
+    "peak": [
+     9,
+     9
+    ]
+   },
+   "orthogonal": {
+    "maxError": 121.0,
+    "maxScaled": 7.217447373773705e-06,
+    "frobeniusRelative": 0.0007182827428222549,
+    "peak": [
+     25,
+     10
+    ]
+   },
+   "level_rotate": {
+    "maxError": 154.0,
+    "maxScaled": 9.185842112075624e-06,
+    "frobeniusRelative": 0.0007400876709642851,
+    "peak": [
+     1,
+     9
+    ]
+   },
+   "winograd": {
+    "maxError": 266.0,
+    "maxScaled": 1.5866454557221535e-05,
+    "frobeniusRelative": 0.002123972202044703,
+    "peak": [
+     56,
+     39
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 329.0,
+    "maxScaled": 1.9624299057616108e-05,
+    "frobeniusRelative": 0.001907195495046119,
+    "peak": [
+     29,
+     57
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 330.0,
+    "maxScaled": 1.9683947383019196e-05,
+    "frobeniusRelative": 0.0024283561704666144,
+    "peak": [
+     13,
+     52
+    ]
+   },
+   "dalberto": {
+    "maxError": 124.0,
+    "maxScaled": 7.39639234998297e-06,
+    "frobeniusRelative": 0.0007030796319665153,
+    "peak": [
+     16,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.963376282364436e-08,
+    "frobeniusRelative": 6.017496533947021e-07,
+    "peak": [
+     14,
+     38
+    ]
+   },
+   "stationary": {
+    "maxError": 124.0,
+    "maxScaled": 7.3945865901319e-06,
+    "frobeniusRelative": 0.0006996180178611676,
+    "peak": [
+     61,
+     60
+    ]
+   },
+   "four_state": {
+    "maxError": 79.0,
+    "maxScaled": 4.711067263067904e-06,
+    "frobeniusRelative": 0.0006853785905899504,
+    "peak": [
+     57,
+     40
+    ]
+   },
+   "orthogonal": {
+    "maxError": 81.0,
+    "maxScaled": 4.830334788715193e-06,
+    "frobeniusRelative": 0.0007055080360834678,
+    "peak": [
+     26,
+     6
+    ]
+   },
+   "level_rotate": {
+    "maxError": 136.0,
+    "maxScaled": 8.110191744015632e-06,
+    "frobeniusRelative": 0.0007163841628319362,
+    "peak": [
+     44,
+     55
+    ]
+   },
+   "winograd": {
+    "maxError": 308.0,
+    "maxScaled": 1.836719894968246e-05,
+    "frobeniusRelative": 0.0022986917885469416,
+    "peak": [
+     5,
+     60
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 395.0,
+    "maxScaled": 2.355533631533952e-05,
+    "frobeniusRelative": 0.002379158555503994,
+    "peak": [
+     49,
+     13
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 229.0,
+    "maxScaled": 1.3656131686614558e-05,
+    "frobeniusRelative": 0.001745590696801389,
+    "peak": [
+     50,
+     63
+    ]
+   },
+   "dalberto": {
+    "maxError": 81.0,
+    "maxScaled": 4.830334788715193e-06,
+    "frobeniusRelative": 0.0006807661141717475,
+    "peak": [
+     18,
+     31
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 162.0,
+    "maxScaled": 9.681937592381822e-06,
+    "frobeniusRelative": 0.0008072295929027305,
+    "peak": [
+     5,
+     6
+    ]
+   },
+   "four_state": {
+    "maxError": 103.0,
+    "maxScaled": 6.1557998272551084e-06,
+    "frobeniusRelative": 0.0007795523055329824,
+    "peak": [
+     36,
+     33
+    ]
+   },
+   "orthogonal": {
+    "maxError": 106.0,
+    "maxScaled": 6.335094967854772e-06,
+    "frobeniusRelative": 0.0007722603257516612,
+    "peak": [
+     22,
+     1
+    ]
+   },
+   "level_rotate": {
+    "maxError": 132.0,
+    "maxScaled": 7.888986186385187e-06,
+    "frobeniusRelative": 0.0007551921671909051,
+    "peak": [
+     4,
+     29
+    ]
+   },
+   "winograd": {
+    "maxError": 601.0,
+    "maxScaled": 3.5918793166799225e-05,
+    "frobeniusRelative": 0.002697897634566908,
+    "peak": [
+     11,
+     63
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 483.0,
+    "maxScaled": 2.88665176365458e-05,
+    "frobeniusRelative": 0.002899813500934364,
+    "peak": [
+     35,
+     40
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 413.0,
+    "maxScaled": 2.468296435588699e-05,
+    "frobeniusRelative": 0.002411275553277621,
+    "peak": [
+     55,
+     52
+    ]
+   },
+   "dalberto": {
+    "maxError": 113.0,
+    "maxScaled": 6.753450295920653e-06,
+    "frobeniusRelative": 0.0008103716402868286,
+    "peak": [
+     49,
+     47
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 134.0,
+    "maxScaled": 7.998736915872091e-06,
+    "frobeniusRelative": 1.1573849293519228e-07,
+    "peak": [
+     7,
+     40
+    ]
+   },
+   "stationary": {
+    "maxError": 807.0,
+    "maxScaled": 4.817149769484162e-05,
+    "frobeniusRelative": 4.361255797822009e-07,
+    "peak": [
+     41,
+     41
+    ]
+   },
+   "four_state": {
+    "maxError": 662.0,
+    "maxScaled": 3.9516148047069584e-05,
+    "frobeniusRelative": 4.297982320878373e-07,
+    "peak": [
+     26,
+     25
+    ]
+   },
+   "orthogonal": {
+    "maxError": 582.0,
+    "maxScaled": 3.474078272416087e-05,
+    "frobeniusRelative": 4.145646820159452e-07,
+    "peak": [
+     15,
+     14
+    ]
+   },
+   "level_rotate": {
+    "maxError": 935.0,
+    "maxScaled": 5.581208221149556e-05,
+    "frobeniusRelative": 4.6004622242698e-07,
+    "peak": [
+     59,
+     33
+    ]
+   },
+   "winograd": {
+    "maxError": 183.0,
+    "maxScaled": 1.0923648176153676e-05,
+    "frobeniusRelative": 1.2522367963390539e-07,
+    "peak": [
+     43,
+     60
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 262.0,
+    "maxScaled": 1.563932143252603e-05,
+    "frobeniusRelative": 1.4426490626114225e-07,
+    "peak": [
+     56,
+     9
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 179.0,
+    "maxScaled": 1.068487991000824e-05,
+    "frobeniusRelative": 1.4248744349001956e-07,
+    "peak": [
+     13,
+     46
+    ]
+   },
+   "dalberto": {
+    "maxError": 646.0,
+    "maxScaled": 3.856107498248784e-05,
+    "frobeniusRelative": 4.1868116051462684e-07,
+    "peak": [
+     15,
+     14
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 140.0,
+    "maxScaled": 8.348726297444247e-06,
+    "frobeniusRelative": 1.1428178137207634e-07,
+    "peak": [
+     52,
+     18
+    ]
+   },
+   "stationary": {
+    "maxError": 826.0,
+    "maxScaled": 4.925748515492105e-05,
+    "frobeniusRelative": 4.328664280375642e-07,
+    "peak": [
+     50,
+     50
+    ]
+   },
+   "four_state": {
+    "maxError": 826.0,
+    "maxScaled": 4.925748515492105e-05,
+    "frobeniusRelative": 4.231803750235038e-07,
+    "peak": [
+     50,
+     50
+    ]
+   },
+   "orthogonal": {
+    "maxError": 745.0,
+    "maxScaled": 4.442715065425688e-05,
+    "frobeniusRelative": 4.318980056564631e-07,
+    "peak": [
+     51,
+     52
+    ]
+   },
+   "level_rotate": {
+    "maxError": 959.0,
+    "maxScaled": 5.718877513749309e-05,
+    "frobeniusRelative": 4.258303668704895e-07,
+    "peak": [
+     6,
+     28
+    ]
+   },
+   "winograd": {
+    "maxError": 192.0,
+    "maxScaled": 1.1449681779352109e-05,
+    "frobeniusRelative": 1.327681593461456e-07,
+    "peak": [
+     42,
+     54
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 172.0,
+    "maxScaled": 1.0257006594002932e-05,
+    "frobeniusRelative": 1.2952024917592275e-07,
+    "peak": [
+     19,
+     34
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 143.0,
+    "maxScaled": 8.527627575246622e-06,
+    "frobeniusRelative": 1.3797124448717775e-07,
+    "peak": [
+     50,
+     54
+    ]
+   },
+   "dalberto": {
+    "maxError": 608.0,
+    "maxScaled": 3.625732563461501e-05,
+    "frobeniusRelative": 4.094221422146513e-07,
+    "peak": [
+     3,
+     4
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 145.0,
+    "maxScaled": 8.653234459686073e-06,
+    "frobeniusRelative": 1.1562346109033726e-07,
+    "peak": [
+     47,
+     18
+    ]
+   },
+   "stationary": {
+    "maxError": 900.0,
+    "maxScaled": 5.370973112908597e-05,
+    "frobeniusRelative": 4.2859502731558396e-07,
+    "peak": [
+     62,
+     61
+    ]
+   },
+   "four_state": {
+    "maxError": 830.0,
+    "maxScaled": 4.9532307596823724e-05,
+    "frobeniusRelative": 4.288542945250913e-07,
+    "peak": [
+     26,
+     25
+    ]
+   },
+   "orthogonal": {
+    "maxError": 529.0,
+    "maxScaled": 3.156938640809609e-05,
+    "frobeniusRelative": 4.28607109206372e-07,
+    "peak": [
+     35,
+     32
+    ]
+   },
+   "level_rotate": {
+    "maxError": 1050.0,
+    "maxScaled": 6.266135298393363e-05,
+    "frobeniusRelative": 4.144951664062306e-07,
+    "peak": [
+     46,
+     52
+    ]
+   },
+   "winograd": {
+    "maxError": 217.0,
+    "maxScaled": 1.295001295001295e-05,
+    "frobeniusRelative": 1.344806570772108e-07,
+    "peak": [
+     31,
+     47
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 194.0,
+    "maxScaled": 1.1577430932269641e-05,
+    "frobeniusRelative": 1.4521339321393735e-07,
+    "peak": [
+     43,
+     46
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 180.0,
+    "maxScaled": 1.0741946225817194e-05,
+    "frobeniusRelative": 1.562332931926284e-07,
+    "peak": [
+     36,
+     36
+    ]
+   },
+   "dalberto": {
+    "maxError": 672.0,
+    "maxScaled": 4.010326590971752e-05,
+    "frobeniusRelative": 4.219924636650917e-07,
+    "peak": [
+     34,
+     32
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 38.0,
+    "maxScaled": 1.3854747162099762e-10,
+    "frobeniusRelative": 1.4144832592102765e-07,
+    "peak": [
+     9,
+     26
+    ]
+   },
+   "stationary": {
+    "maxError": 838277.0,
+    "maxScaled": 3.056346286000922e-06,
+    "frobeniusRelative": 0.002927617384916603,
+    "peak": [
+     10,
+     1
+    ]
+   },
+   "four_state": {
+    "maxError": 564491.0,
+    "maxScaled": 2.058126336916015e-06,
+    "frobeniusRelative": 0.00288003321918689,
+    "peak": [
+     34,
+     56
+    ]
+   },
+   "orthogonal": {
+    "maxError": 675094.0,
+    "maxScaled": 2.4613833370133097e-06,
+    "frobeniusRelative": 0.0029683014382318545,
+    "peak": [
+     56,
+     53
+    ]
+   },
+   "level_rotate": {
+    "maxError": 1044204.0,
+    "maxScaled": 3.8071532646455844e-06,
+    "frobeniusRelative": 0.0027576080517796872,
+    "peak": [
+     53,
+     45
+    ]
+   },
+   "winograd": {
+    "maxError": 3788045.0,
+    "maxScaled": 1.3811159398330578e-05,
+    "frobeniusRelative": 0.009807639940966261,
+    "peak": [
+     52,
+     8
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 2090562.0,
+    "maxScaled": 7.622159983340422e-06,
+    "frobeniusRelative": 0.007386580887561007,
+    "peak": [
+     29,
+     59
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2036429.0,
+    "maxScaled": 7.4247918180441205e-06,
+    "frobeniusRelative": 0.008774633978342565,
+    "peak": [
+     62,
+     21
+    ]
+   },
+   "dalberto": {
+    "maxError": 758296.0,
+    "maxScaled": 2.7647366721135795e-06,
+    "frobeniusRelative": 0.0029646317968078408,
+    "peak": [
+     60,
+     51
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 50.0,
+    "maxScaled": 1.8279108271102366e-10,
+    "frobeniusRelative": 1.3910449777415728e-07,
+    "peak": [
+     45,
+     12
+    ]
+   },
+   "stationary": {
+    "maxError": 930720.0,
+    "maxScaled": 3.4025463300160786e-06,
+    "frobeniusRelative": 0.0020530905621640016,
+    "peak": [
+     55,
+     55
+    ]
+   },
+   "four_state": {
+    "maxError": 697023.0,
+    "maxScaled": 2.548191776889717e-06,
+    "frobeniusRelative": 0.001910192001910333,
+    "peak": [
+     47,
+     49
+    ]
+   },
+   "orthogonal": {
+    "maxError": 693968.0,
+    "maxScaled": 2.5370232417360733e-06,
+    "frobeniusRelative": 0.0019790791901474667,
+    "peak": [
+     55,
+     51
+    ]
+   },
+   "level_rotate": {
+    "maxError": 783025.0,
+    "maxScaled": 2.862599750795986e-06,
+    "frobeniusRelative": 0.002048675027151611,
+    "peak": [
+     11,
+     50
+    ]
+   },
+   "winograd": {
+    "maxError": 1444042.0,
+    "maxScaled": 5.27916001320384e-06,
+    "frobeniusRelative": 0.00458731601978627,
+    "peak": [
+     32,
+     30
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1664189.0,
+    "maxScaled": 6.083978182915515e-06,
+    "frobeniusRelative": 0.005524252229798872,
+    "peak": [
+     57,
+     11
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 985289.0,
+    "maxScaled": 3.6020408618652356e-06,
+    "frobeniusRelative": 0.004651682163024433,
+    "peak": [
+     44,
+     22
+    ]
+   },
+   "dalberto": {
+    "maxError": 554704.0,
+    "maxScaled": 2.0278988948827135e-06,
+    "frobeniusRelative": 0.001980950028777575,
+    "peak": [
+     55,
+     51
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 43.0,
+    "maxScaled": 1.5685410337048647e-10,
+    "frobeniusRelative": 1.4065603148637761e-07,
+    "peak": [
+     26,
+     3
+    ]
+   },
+   "stationary": {
+    "maxError": 901686.0,
+    "maxScaled": 3.2891430012028017e-06,
+    "frobeniusRelative": 0.0027225271784776595,
+    "peak": [
+     56,
+     56
+    ]
+   },
+   "four_state": {
+    "maxError": 702982.0,
+    "maxScaled": 2.5643165417579377e-06,
+    "frobeniusRelative": 0.0026736239031715453,
+    "peak": [
+     48,
+     34
+    ]
+   },
+   "orthogonal": {
+    "maxError": 793594.0,
+    "maxScaled": 2.894848263027857e-06,
+    "frobeniusRelative": 0.0026579312762107367,
+    "peak": [
+     48,
+     36
+    ]
+   },
+   "level_rotate": {
+    "maxError": 915731.0,
+    "maxScaled": 3.340375928687418e-06,
+    "frobeniusRelative": 0.002753762772109801,
+    "peak": [
+     42,
+     49
+    ]
+   },
+   "winograd": {
+    "maxError": 1798552.0,
+    "maxScaled": 6.560703751748726e-06,
+    "frobeniusRelative": 0.007087602281344425,
+    "peak": [
+     56,
+     53
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 2538291.0,
+    "maxScaled": 9.259101369729663e-06,
+    "frobeniusRelative": 0.007909821092530316,
+    "peak": [
+     1,
+     38
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2745032.0,
+    "maxScaled": 1.0013244955425424e-05,
+    "frobeniusRelative": 0.009004081531905628,
+    "peak": [
+     44,
+     54
+    ]
+   },
+   "dalberto": {
+    "maxError": 674845.0,
+    "maxScaled": 2.461679241605952e-06,
+    "frobeniusRelative": 0.002647390162560943,
+    "peak": [
+     48,
+     38
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 44.0,
+    "maxScaled": 2.625808764018686e-06,
+    "frobeniusRelative": 1.444521735158599e-07,
+    "peak": [
+     39,
+     33
+    ]
+   },
+   "stationary": {
+    "maxError": 211.0,
+    "maxScaled": 1.2591946572907788e-05,
+    "frobeniusRelative": 8.032389712462306e-07,
+    "peak": [
+     8,
+     10
+    ]
+   },
+   "four_state": {
+    "maxError": 204.0,
+    "maxScaled": 1.217420426954118e-05,
+    "frobeniusRelative": 8.621053233694484e-07,
+    "peak": [
+     34,
+     38
+    ]
+   },
+   "orthogonal": {
+    "maxError": 185.0,
+    "maxScaled": 1.1040332303260383e-05,
+    "frobeniusRelative": 8.614271067917101e-07,
+    "peak": [
+     26,
+     10
+    ]
+   },
+   "level_rotate": {
+    "maxError": 280.0,
+    "maxScaled": 1.6709692134664363e-05,
+    "frobeniusRelative": 8.549502230596595e-07,
+    "peak": [
+     19,
+     9
+    ]
+   },
+   "winograd": {
+    "maxError": 601.0,
+    "maxScaled": 3.586616061761887e-05,
+    "frobeniusRelative": 2.3625964145386003e-06,
+    "peak": [
+     27,
+     39
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 633.0,
+    "maxScaled": 3.7775839718723365e-05,
+    "frobeniusRelative": 2.554041424673563e-06,
+    "peak": [
+     8,
+     46
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 473.0,
+    "maxScaled": 2.822744421320087e-05,
+    "frobeniusRelative": 2.2788091184272434e-06,
+    "peak": [
+     33,
+     18
+    ]
+   },
+   "dalberto": {
+    "maxError": 187.0,
+    "maxScaled": 1.1159687247079414e-05,
+    "frobeniusRelative": 8.546439685360553e-07,
+    "peak": [
+     59,
+     40
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 52.0,
+    "maxScaled": 3.1032289096805227e-06,
+    "frobeniusRelative": 1.4061379299950272e-07,
+    "peak": [
+     31,
+     57
+    ]
+   },
+   "stationary": {
+    "maxError": 247.0,
+    "maxScaled": 1.4740337320982483e-05,
+    "frobeniusRelative": 8.530485728232653e-07,
+    "peak": [
+     10,
+     10
+    ]
+   },
+   "four_state": {
+    "maxError": 179.0,
+    "maxScaled": 1.0682268746784875e-05,
+    "frobeniusRelative": 8.57637110083638e-07,
+    "peak": [
+     24,
+     20
+    ]
+   },
+   "orthogonal": {
+    "maxError": 264.0,
+    "maxScaled": 1.5754854464531884e-05,
+    "frobeniusRelative": 8.260116161457129e-07,
+    "peak": [
+     11,
+     29
+    ]
+   },
+   "level_rotate": {
+    "maxError": 251.0,
+    "maxScaled": 1.4979047237111753e-05,
+    "frobeniusRelative": 8.092611048988694e-07,
+    "peak": [
+     58,
+     32
+    ]
+   },
+   "winograd": {
+    "maxError": 651.0,
+    "maxScaled": 3.885003885003885e-05,
+    "frobeniusRelative": 2.5952747700210336e-06,
+    "peak": [
+     41,
+     62
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 978.0,
+    "maxScaled": 5.836457449360675e-05,
+    "frobeniusRelative": 2.9825035324159164e-06,
+    "peak": [
+     56,
+     11
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 496.0,
+    "maxScaled": 2.96000296000296e-05,
+    "frobeniusRelative": 2.3471662550318203e-06,
+    "peak": [
+     12,
+     37
+    ]
+   },
+   "dalberto": {
+    "maxError": 233.0,
+    "maxScaled": 1.3904852614530033e-05,
+    "frobeniusRelative": 8.634618287481617e-07,
+    "peak": [
+     15,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "depth": 4,
+  "n": 64,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 49.0,
+    "maxScaled": 2.9241961235662635e-06,
+    "frobeniusRelative": 1.411782832777819e-07,
+    "peak": [
+     60,
+     53
+    ]
+   },
+   "stationary": {
+    "maxError": 351.0,
+    "maxScaled": 2.094679264023997e-05,
+    "frobeniusRelative": 8.847349187677229e-07,
+    "peak": [
+     35,
+     33
+    ]
+   },
+   "four_state": {
+    "maxError": 171.0,
+    "maxScaled": 1.0204847696527166e-05,
+    "frobeniusRelative": 8.905378095787102e-07,
+    "peak": [
+     18,
+     16
+    ]
+   },
+   "orthogonal": {
+    "maxError": 167.0,
+    "maxScaled": 9.966137808889103e-06,
+    "frobeniusRelative": 9.028680522685877e-07,
+    "peak": [
+     23,
+     16
+    ]
+   },
+   "level_rotate": {
+    "maxError": 232.0,
+    "maxScaled": 1.3845173483007616e-05,
+    "frobeniusRelative": 9.229931135578972e-07,
+    "peak": [
+     3,
+     24
+    ]
+   },
+   "winograd": {
+    "maxError": 986.0,
+    "maxScaled": 5.8841987302782364e-05,
+    "frobeniusRelative": 3.2807303526745806e-06,
+    "peak": [
+     33,
+     61
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 603.0,
+    "maxScaled": 3.59855155614379e-05,
+    "frobeniusRelative": 2.5499717284150395e-06,
+    "peak": [
+     52,
+     57
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 488.0,
+    "maxScaled": 2.9122606291843604e-05,
+    "frobeniusRelative": 2.4013015938670847e-06,
+    "peak": [
+     61,
+     53
+    ]
+   },
+   "dalberto": {
+    "maxError": 206.0,
+    "maxScaled": 1.229355921336021e-05,
+    "frobeniusRelative": 9.193542117581764e-07,
+    "peak": [
+     29,
+     18
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 643.0,
+    "maxScaled": 3.83257888749712e-05,
+    "frobeniusRelative": 0.0014931126731432365,
+    "peak": [
+     53,
+     52
+    ]
+   },
+   "four_state": {
+    "maxError": 288.0,
+    "maxScaled": 1.71661387184941e-05,
+    "frobeniusRelative": 0.0014880364046042011,
+    "peak": [
+     90,
+     120
+    ]
+   },
+   "orthogonal": {
+    "maxError": 305.0,
+    "maxScaled": 1.8179417740071877e-05,
+    "frobeniusRelative": 0.0014841183070094968,
+    "peak": [
+     41,
+     6
+    ]
+   },
+   "level_rotate": {
+    "maxError": 460.0,
+    "maxScaled": 2.7418138230928078e-05,
+    "frobeniusRelative": 0.0014760153367697295,
+    "peak": [
+     30,
+     45
+    ]
+   },
+   "winograd": {
+    "maxError": 2080.0,
+    "maxScaled": 0.00012397766852245739,
+    "frobeniusRelative": 0.005970418288873776,
+    "peak": [
+     60,
+     80
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1711.0,
+    "maxScaled": 0.00010198355328938683,
+    "frobeniusRelative": 0.005993463051943907,
+    "peak": [
+     54,
+     112
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 1325.0,
+    "maxScaled": 7.897615903473849e-05,
+    "frobeniusRelative": 0.006031877471649025,
+    "peak": [
+     21,
+     87
+    ]
+   },
+   "dalberto": {
+    "maxError": 301.0,
+    "maxScaled": 1.794099914675946e-05,
+    "frobeniusRelative": 0.0014985345981003123,
+    "peak": [
+     33,
+     47
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 467.0,
+    "maxScaled": 2.7855771286342536e-05,
+    "frobeniusRelative": 0.0014289676306101188,
+    "peak": [
+     60,
+     61
+    ]
+   },
+   "four_state": {
+    "maxError": 328.0,
+    "maxScaled": 1.9564653066210604e-05,
+    "frobeniusRelative": 0.0015124525395822722,
+    "peak": [
+     97,
+     91
+    ]
+   },
+   "orthogonal": {
+    "maxError": 298.0,
+    "maxScaled": 1.777520309064256e-05,
+    "frobeniusRelative": 0.0014488511298131554,
+    "peak": [
+     58,
+     59
+    ]
+   },
+   "level_rotate": {
+    "maxError": 570.0,
+    "maxScaled": 3.399954953579282e-05,
+    "frobeniusRelative": 0.0015321679837758497,
+    "peak": [
+     98,
+     81
+    ]
+   },
+   "winograd": {
+    "maxError": 1266.0,
+    "maxScaled": 7.551478896897141e-05,
+    "frobeniusRelative": 0.0056279374787225715,
+    "peak": [
+     93,
+     96
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 2033.0,
+    "maxScaled": 0.00012126506001099438,
+    "frobeniusRelative": 0.006714856087823835,
+    "peak": [
+     124,
+     48
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 1332.0,
+    "maxScaled": 7.945157891522111e-05,
+    "frobeniusRelative": 0.0063758487040147084,
+    "peak": [
+     79,
+     84
+    ]
+   },
+   "dalberto": {
+    "maxError": 392.0,
+    "maxScaled": 2.338214634742243e-05,
+    "frobeniusRelative": 0.0014794562926557526,
+    "peak": [
+     24,
+     42
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 0.0,
+    "maxScaled": 0.0,
+    "frobeniusRelative": 0.0,
+    "peak": null
+   },
+   "stationary": {
+    "maxError": 538.0,
+    "maxScaled": 3.205947186966073e-05,
+    "frobeniusRelative": 0.0015274048670775844,
+    "peak": [
+     84,
+     84
+    ]
+   },
+   "four_state": {
+    "maxError": 317.0,
+    "maxScaled": 1.8890060562606786e-05,
+    "frobeniusRelative": 0.0014440621420183089,
+    "peak": [
+     39,
+     62
+    ]
+   },
+   "orthogonal": {
+    "maxError": 287.0,
+    "maxScaled": 1.7102357670246522e-05,
+    "frobeniusRelative": 0.0014757428552830125,
+    "peak": [
+     118,
+     73
+    ]
+   },
+   "level_rotate": {
+    "maxError": 688.0,
+    "maxScaled": 4.099798633146204e-05,
+    "frobeniusRelative": 0.0015288579192861338,
+    "peak": [
+     56,
+     8
+    ]
+   },
+   "winograd": {
+    "maxError": 1465.0,
+    "maxScaled": 8.729949124359287e-05,
+    "frobeniusRelative": 0.005761238175471811,
+    "peak": [
+     100,
+     123
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 2707.0,
+    "maxScaled": 0.00016131039098730778,
+    "frobeniusRelative": 0.006997940940516933,
+    "peak": [
+     6,
+     70
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 1392.0,
+    "maxScaled": 8.294941420551623e-05,
+    "frobeniusRelative": 0.006304530460432587,
+    "peak": [
+     95,
+     78
+    ]
+   },
+   "dalberto": {
+    "maxError": 306.0,
+    "maxScaled": 1.823456950207469e-05,
+    "frobeniusRelative": 0.0015269454116299379,
+    "peak": [
+     125,
+     86
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 351.0,
+    "maxScaled": 2.0936562216484052e-05,
+    "frobeniusRelative": 1.5736970551936717e-07,
+    "peak": [
+     92,
+     59
+    ]
+   },
+   "stationary": {
+    "maxError": 4357.0,
+    "maxScaled": 0.0002598877537812565,
+    "frobeniusRelative": 7.824421385969895e-07,
+    "peak": [
+     13,
+     13
+    ]
+   },
+   "four_state": {
+    "maxError": 4389.0,
+    "maxScaled": 0.0002617965001941553,
+    "frobeniusRelative": 7.826779911912749e-07,
+    "peak": [
+     13,
+     13
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2444.0,
+    "maxScaled": 0.00014578050728514822,
+    "frobeniusRelative": 7.37363099399591e-07,
+    "peak": [
+     116,
+     127
+    ]
+   },
+   "level_rotate": {
+    "maxError": 5731.0,
+    "maxScaled": 0.0003418445528851,
+    "frobeniusRelative": 7.91846559119246e-07,
+    "peak": [
+     5,
+     54
+    ]
+   },
+   "winograd": {
+    "maxError": 1043.0,
+    "maxScaled": 6.221320339542127e-05,
+    "frobeniusRelative": 2.5150820348714644e-07,
+    "peak": [
+     99,
+     93
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 790.0,
+    "maxScaled": 4.7122177068439894e-05,
+    "frobeniusRelative": 2.2243394479806502e-07,
+    "peak": [
+     116,
+     115
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 667.0,
+    "maxScaled": 3.978543304386001e-05,
+    "frobeniusRelative": 2.2259182717289406e-07,
+    "peak": [
+     73,
+     21
+    ]
+   },
+   "dalberto": {
+    "maxError": 2955.0,
+    "maxScaled": 0.00017626080156612643,
+    "frobeniusRelative": 7.62901564707777e-07,
+    "peak": [
+     20,
+     22
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 354.0,
+    "maxScaled": 2.1110350780680452e-05,
+    "frobeniusRelative": 1.5780776618653662e-07,
+    "peak": [
+     126,
+     127
+    ]
+   },
+   "stationary": {
+    "maxError": 4471.0,
+    "maxScaled": 0.00026662253768480873,
+    "frobeniusRelative": 7.339826953893697e-07,
+    "peak": [
+     51,
+     49
+    ]
+   },
+   "four_state": {
+    "maxError": 4006.0,
+    "maxScaled": 0.00023889283962544037,
+    "frobeniusRelative": 7.34549500301305e-07,
+    "peak": [
+     81,
+     81
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2353.0,
+    "maxScaled": 0.0001403182355563308,
+    "frobeniusRelative": 7.719506473777983e-07,
+    "peak": [
+     49,
+     51
+    ]
+   },
+   "level_rotate": {
+    "maxError": 3693.0,
+    "maxScaled": 0.00022022747297472571,
+    "frobeniusRelative": 6.861863840936155e-07,
+    "peak": [
+     88,
+     107
+    ]
+   },
+   "winograd": {
+    "maxError": 1017.0,
+    "maxScaled": 6.06475331750057e-05,
+    "frobeniusRelative": 2.607389179857777e-07,
+    "peak": [
+     115,
+     92
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1034.0,
+    "maxScaled": 6.16613070825525e-05,
+    "frobeniusRelative": 2.760454534140249e-07,
+    "peak": [
+     45,
+     83
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 632.0,
+    "maxScaled": 3.768853585703403e-05,
+    "frobeniusRelative": 2.4521891723595787e-07,
+    "peak": [
+     29,
+     85
+    ]
+   },
+   "dalberto": {
+    "maxError": 2804.0,
+    "maxScaled": 0.00016721306098595477,
+    "frobeniusRelative": 8.022628283133794e-07,
+    "peak": [
+     110,
+     109
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 370.0,
+    "maxScaled": 2.2064490928959795e-05,
+    "frobeniusRelative": 1.5811491517362473e-07,
+    "peak": [
+     24,
+     51
+    ]
+   },
+   "stationary": {
+    "maxError": 4560.0,
+    "maxScaled": 0.0002719299422596126,
+    "frobeniusRelative": 7.226503798716484e-07,
+    "peak": [
+     2,
+     1
+    ]
+   },
+   "four_state": {
+    "maxError": 3984.0,
+    "maxScaled": 0.00023758089692155627,
+    "frobeniusRelative": 7.203879548585022e-07,
+    "peak": [
+     2,
+     1
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2161.0,
+    "maxScaled": 0.00012886855377697867,
+    "frobeniusRelative": 7.41642308802242e-07,
+    "peak": [
+     102,
+     100
+    ]
+   },
+   "level_rotate": {
+    "maxError": 4706.0,
+    "maxScaled": 0.0002806364711126616,
+    "frobeniusRelative": 7.463625103153091e-07,
+    "peak": [
+     45,
+     31
+    ]
+   },
+   "winograd": {
+    "maxError": 890.0,
+    "maxScaled": 5.307404574803842e-05,
+    "frobeniusRelative": 2.503726185529144e-07,
+    "peak": [
+     77,
+     49
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 725.0,
+    "maxScaled": 4.32344754689077e-05,
+    "frobeniusRelative": 2.2063834201668876e-07,
+    "peak": [
+     108,
+     34
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 632.0,
+    "maxScaled": 3.768853585703403e-05,
+    "frobeniusRelative": 2.4656043420047194e-07,
+    "peak": [
+     21,
+     113
+    ]
+   },
+   "dalberto": {
+    "maxError": 2440.0,
+    "maxScaled": 0.0001455063726125997,
+    "frobeniusRelative": 7.298903233562412e-07,
+    "peak": [
+     105,
+     101
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 120.0,
+    "maxScaled": 4.371977529518473e-10,
+    "frobeniusRelative": 1.9994392395138615e-07,
+    "peak": [
+     63,
+     1
+    ]
+   },
+   "stationary": {
+    "maxError": 3446073.0,
+    "maxScaled": 1.2555128100900262e-05,
+    "frobeniusRelative": 0.006147279487143973,
+    "peak": [
+     49,
+     50
+    ]
+   },
+   "four_state": {
+    "maxError": 2027225.0,
+    "maxScaled": 7.385818456065072e-06,
+    "frobeniusRelative": 0.00629167291983698,
+    "peak": [
+     34,
+     13
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2264925.0,
+    "maxScaled": 8.251834338370524e-06,
+    "frobeniusRelative": 0.006241156891006092,
+    "peak": [
+     13,
+     55
+    ]
+   },
+   "level_rotate": {
+    "maxError": 3844905.0,
+    "maxScaled": 1.400819855261102e-05,
+    "frobeniusRelative": 0.006048844292750367,
+    "peak": [
+     56,
+     9
+    ]
+   },
+   "winograd": {
+    "maxError": 11779921.0,
+    "maxScaled": 4.291795825958565e-05,
+    "frobeniusRelative": 0.024311038095526736,
+    "peak": [
+     71,
+     120
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 15802786.0,
+    "maxScaled": 5.757452107982426e-05,
+    "frobeniusRelative": 0.024967311659175987,
+    "peak": [
+     69,
+     30
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 8834965.0,
+    "maxScaled": 3.218855704506848e-05,
+    "frobeniusRelative": 0.023768025636945057,
+    "peak": [
+     47,
+     111
+    ]
+   },
+   "dalberto": {
+    "maxError": 1998775.0,
+    "maxScaled": 7.282166155469405e-06,
+    "frobeniusRelative": 0.006219210772827797,
+    "peak": [
+     88,
+     66
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 130.0,
+    "maxScaled": 4.731682559063511e-10,
+    "frobeniusRelative": 2.003617658560803e-07,
+    "peak": [
+     27,
+     42
+    ]
+   },
+   "stationary": {
+    "maxError": 3785710.0,
+    "maxScaled": 1.3779059985132558e-05,
+    "frobeniusRelative": 0.007177691388955961,
+    "peak": [
+     89,
+     88
+    ]
+   },
+   "four_state": {
+    "maxError": 2942151.0,
+    "maxScaled": 1.0708711209870207e-05,
+    "frobeniusRelative": 0.007498491865332771,
+    "peak": [
+     68,
+     122
+    ]
+   },
+   "orthogonal": {
+    "maxError": 3870590.0,
+    "maxScaled": 1.4088002458681258e-05,
+    "frobeniusRelative": 0.007237288638318475,
+    "peak": [
+     48,
+     44
+    ]
+   },
+   "level_rotate": {
+    "maxError": 4709796.0,
+    "maxScaled": 1.7142507376882377e-05,
+    "frobeniusRelative": 0.007176817408828173,
+    "peak": [
+     109,
+     93
+    ]
+   },
+   "winograd": {
+    "maxError": 19566741.0,
+    "maxScaled": 7.121815932877918e-05,
+    "frobeniusRelative": 0.04248865999749393,
+    "peak": [
+     91,
+     63
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 12743951.0,
+    "maxScaled": 4.638486975404615e-05,
+    "frobeniusRelative": 0.028345541176819363,
+    "peak": [
+     70,
+     10
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 10592448.0,
+    "maxScaled": 3.8553924199528595e-05,
+    "frobeniusRelative": 0.03240512574485159,
+    "peak": [
+     83,
+     39
+    ]
+   },
+   "dalberto": {
+    "maxError": 3364214.0,
+    "maxScaled": 1.224491746827484e-05,
+    "frobeniusRelative": 0.007280866075218611,
+    "peak": [
+     16,
+     51
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 141.0,
+    "maxScaled": 5.133309254049973e-10,
+    "frobeniusRelative": 1.9733763280785305e-07,
+    "peak": [
+     118,
+     124
+    ]
+   },
+   "stationary": {
+    "maxError": 5271497.0,
+    "maxScaled": 1.919164846297636e-05,
+    "frobeniusRelative": 0.007073127971533992,
+    "peak": [
+     121,
+     56
+    ]
+   },
+   "four_state": {
+    "maxError": 2538314.0,
+    "maxScaled": 9.241099819776312e-06,
+    "frobeniusRelative": 0.007240849972490354,
+    "peak": [
+     53,
+     50
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2547787.0,
+    "maxScaled": 9.275587648544834e-06,
+    "frobeniusRelative": 0.007254702302896927,
+    "peak": [
+     45,
+     39
+    ]
+   },
+   "level_rotate": {
+    "maxError": 4330223.0,
+    "maxScaled": 1.576480411205676e-05,
+    "frobeniusRelative": 0.007276913546579476,
+    "peak": [
+     112,
+     66
+    ]
+   },
+   "winograd": {
+    "maxError": 22716217.0,
+    "maxScaled": 8.270167868305482e-05,
+    "frobeniusRelative": 0.03389255985690455,
+    "peak": [
+     74,
+     62
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 15872038.0,
+    "maxScaled": 5.778445357874667e-05,
+    "frobeniusRelative": 0.033409775372435606,
+    "peak": [
+     32,
+     69
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 8463945.0,
+    "maxScaled": 3.081421786827659e-05,
+    "frobeniusRelative": 0.028693832630821193,
+    "peak": [
+     25,
+     86
+    ]
+   },
+   "dalberto": {
+    "maxError": 2428074.0,
+    "maxScaled": 8.839755130296547e-06,
+    "frobeniusRelative": 0.007158419621758074,
+    "peak": [
+     111,
+     109
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 106.0,
+    "maxScaled": 6.321178482350644e-06,
+    "frobeniusRelative": 1.984546694908882e-07,
+    "peak": [
+     39,
+     48
+    ]
+   },
+   "stationary": {
+    "maxError": 812.0,
+    "maxScaled": 4.842261252517663e-05,
+    "frobeniusRelative": 1.7103890090333407e-06,
+    "peak": [
+     68,
+     69
+    ]
+   },
+   "four_state": {
+    "maxError": 583.0,
+    "maxScaled": 3.476648165292854e-05,
+    "frobeniusRelative": 1.725881062235407e-06,
+    "peak": [
+     100,
+     114
+    ]
+   },
+   "orthogonal": {
+    "maxError": 534.0,
+    "maxScaled": 3.184442744882305e-05,
+    "frobeniusRelative": 1.7301328451861387e-06,
+    "peak": [
+     69,
+     88
+    ]
+   },
+   "level_rotate": {
+    "maxError": 1029.0,
+    "maxScaled": 6.13631382862152e-05,
+    "frobeniusRelative": 1.7210570051227452e-06,
+    "peak": [
+     21,
+     37
+    ]
+   },
+   "winograd": {
+    "maxError": 2901.0,
+    "maxScaled": 0.00017299753563489826,
+    "frobeniusRelative": 6.538012504824433e-06,
+    "peak": [
+     103,
+     25
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 3483.0,
+    "maxScaled": 0.00020770438352855935,
+    "frobeniusRelative": 7.091096946381141e-06,
+    "peak": [
+     52,
+     82
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2845.0,
+    "maxScaled": 0.00016965804511592057,
+    "frobeniusRelative": 6.564809129022746e-06,
+    "peak": [
+     23,
+     108
+    ]
+   },
+   "dalberto": {
+    "maxError": 487.0,
+    "maxScaled": 2.9041640763252484e-05,
+    "frobeniusRelative": 1.6930035145692127e-06,
+    "peak": [
+     127,
+     78
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 105.0,
+    "maxScaled": 6.261544723083184e-06,
+    "frobeniusRelative": 2.000339835276531e-07,
+    "peak": [
+     56,
+     46
+    ]
+   },
+   "stationary": {
+    "maxError": 1099.0,
+    "maxScaled": 6.553750143493733e-05,
+    "frobeniusRelative": 1.6851775214641904e-06,
+    "peak": [
+     104,
+     104
+    ]
+   },
+   "four_state": {
+    "maxError": 507.0,
+    "maxScaled": 3.023431594860166e-05,
+    "frobeniusRelative": 1.7140694398504713e-06,
+    "peak": [
+     116,
+     84
+    ]
+   },
+   "orthogonal": {
+    "maxError": 528.0,
+    "maxScaled": 3.14866248932183e-05,
+    "frobeniusRelative": 1.6922284707139707e-06,
+    "peak": [
+     93,
+     71
+    ]
+   },
+   "level_rotate": {
+    "maxError": 1055.0,
+    "maxScaled": 6.291361602716913e-05,
+    "frobeniusRelative": 1.717434946314186e-06,
+    "peak": [
+     107,
+     88
+    ]
+   },
+   "winograd": {
+    "maxError": 3296.0,
+    "maxScaled": 0.00019655287054554454,
+    "frobeniusRelative": 7.649230967698596e-06,
+    "peak": [
+     23,
+     104
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 3176.0,
+    "maxScaled": 0.00018939681943344947,
+    "frobeniusRelative": 6.536663625923522e-06,
+    "peak": [
+     103,
+     120
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 3037.0,
+    "maxScaled": 0.0001811077268952727,
+    "frobeniusRelative": 7.31929871734348e-06,
+    "peak": [
+     118,
+     52
+    ]
+   },
+   "dalberto": {
+    "maxError": 533.0,
+    "maxScaled": 3.178479368955559e-05,
+    "frobeniusRelative": 1.6715027726880382e-06,
+    "peak": [
+     52,
+     41
+    ]
+   }
+  }
+ },
+ {
+  "depth": 5,
+  "n": 128,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 90.0,
+    "maxScaled": 5.3670383340713015e-06,
+    "frobeniusRelative": 2.0027655792870367e-07,
+    "peak": [
+     23,
+     120
+    ]
+   },
+   "stationary": {
+    "maxError": 798.0,
+    "maxScaled": 4.7587739895432205e-05,
+    "frobeniusRelative": 1.7321666990927913e-06,
+    "peak": [
+     93,
+     95
+    ]
+   },
+   "four_state": {
+    "maxError": 529.0,
+    "maxScaled": 3.154625865248576e-05,
+    "frobeniusRelative": 1.7752524858564533e-06,
+    "peak": [
+     84,
+     88
+    ]
+   },
+   "orthogonal": {
+    "maxError": 639.0,
+    "maxScaled": 3.810597217190624e-05,
+    "frobeniusRelative": 1.7408917332447518e-06,
+    "peak": [
+     36,
+     43
+    ]
+   },
+   "level_rotate": {
+    "maxError": 1244.0,
+    "maxScaled": 7.418439652871887e-05,
+    "frobeniusRelative": 1.8319172946662048e-06,
+    "peak": [
+     111,
+     92
+    ]
+   },
+   "winograd": {
+    "maxError": 2722.0,
+    "maxScaled": 0.00016232309272602312,
+    "frobeniusRelative": 6.724883703482895e-06,
+    "peak": [
+     84,
+     123
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 3595.0,
+    "maxScaled": 0.00021438336456651474,
+    "frobeniusRelative": 7.357079751814611e-06,
+    "peak": [
+     111,
+     113
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2069.0,
+    "maxScaled": 0.00012338224792437247,
+    "frobeniusRelative": 6.790001036632139e-06,
+    "peak": [
+     74,
+     51
+    ]
+   },
+   "dalberto": {
+    "maxError": 575.0,
+    "maxScaled": 3.428941157878887e-05,
+    "frobeniusRelative": 1.7579700872681824e-06,
+    "peak": [
+     100,
+     88
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.957555159960654e-08,
+    "frobeniusRelative": 1.6267009278482645e-07,
+    "peak": [
+     39,
+     131
+    ]
+   },
+   "stationary": {
+    "maxError": 2063.0,
+    "maxScaled": 0.0001229043629499883,
+    "frobeniusRelative": 0.003050546835459535,
+    "peak": [
+     45,
+     45
+    ]
+   },
+   "four_state": {
+    "maxError": 1026.0,
+    "maxScaled": 6.112451594119631e-05,
+    "frobeniusRelative": 0.003055474144580161,
+    "peak": [
+     58,
+     57
+    ]
+   },
+   "orthogonal": {
+    "maxError": 878.0,
+    "maxScaled": 5.230733430445454e-05,
+    "frobeniusRelative": 0.0030453959404517137,
+    "peak": [
+     70,
+     86
+    ]
+   },
+   "level_rotate": {
+    "maxError": 1693.0,
+    "maxScaled": 0.00010086140885813387,
+    "frobeniusRelative": 0.0029889659284929324,
+    "peak": [
+     32,
+     71
+    ]
+   },
+   "winograd": {
+    "maxError": 9368.0,
+    "maxScaled": 0.000558103767385114,
+    "frobeniusRelative": 0.016222856804855343,
+    "peak": [
+     237,
+     154
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 7178.0,
+    "maxScaled": 0.00042763330938197573,
+    "frobeniusRelative": 0.015819895308248396,
+    "peak": [
+     248,
+     234
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 4500.0,
+    "maxScaled": 0.00026808998219822943,
+    "frobeniusRelative": 0.016146093736296857,
+    "peak": [
+     118,
+     200
+    ]
+   },
+   "dalberto": {
+    "maxError": 901.0,
+    "maxScaled": 5.3677571991245494e-05,
+    "frobeniusRelative": 0.003065290074246366,
+    "peak": [
+     187,
+     134
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.957555159960654e-08,
+    "frobeniusRelative": 1.7787348297256786e-07,
+    "peak": [
+     30,
+     120
+    ]
+   },
+   "stationary": {
+    "maxError": 1726.0,
+    "maxScaled": 0.00010282740206092089,
+    "frobeniusRelative": 0.003041887643067004,
+    "peak": [
+     110,
+     109
+    ]
+   },
+   "four_state": {
+    "maxError": 888.0,
+    "maxScaled": 5.290308982045061e-05,
+    "frobeniusRelative": 0.003092000085237766,
+    "peak": [
+     1,
+     112
+    ]
+   },
+   "orthogonal": {
+    "maxError": 963.0,
+    "maxScaled": 5.7371256190421094e-05,
+    "frobeniusRelative": 0.0030752449812905336,
+    "peak": [
+     17,
+     68
+    ]
+   },
+   "level_rotate": {
+    "maxError": 1826.0,
+    "maxScaled": 0.00010878495722088155,
+    "frobeniusRelative": 0.003038996132609488,
+    "peak": [
+     182,
+     208
+    ]
+   },
+   "winograd": {
+    "maxError": 6887.0,
+    "maxScaled": 0.0004102968238664902,
+    "frobeniusRelative": 0.015096762280706845,
+    "peak": [
+     218,
+     118
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 6430.0,
+    "maxScaled": 0.00038307079678547007,
+    "frobeniusRelative": 0.014082483640789305,
+    "peak": [
+     164,
+     190
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 4645.0,
+    "maxScaled": 0.0002767284371801724,
+    "frobeniusRelative": 0.01546375576201272,
+    "peak": [
+     212,
+     105
+    ]
+   },
+   "dalberto": {
+    "maxError": 877.0,
+    "maxScaled": 5.2247758752854935e-05,
+    "frobeniusRelative": 0.003071255874832181,
+    "peak": [
+     61,
+     67
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.957555159960654e-08,
+    "frobeniusRelative": 1.264317337760825e-07,
+    "peak": [
+     50,
+     61
+    ]
+   },
+   "stationary": {
+    "maxError": 2189.0,
+    "maxScaled": 0.0001304108824515387,
+    "frobeniusRelative": 0.0029728419626617094,
+    "peak": [
+     99,
+     98
+    ]
+   },
+   "four_state": {
+    "maxError": 783.0,
+    "maxScaled": 4.664765690249192e-05,
+    "frobeniusRelative": 0.0029786936893818634,
+    "peak": [
+     20,
+     63
+    ]
+   },
+   "orthogonal": {
+    "maxError": 1002.0,
+    "maxScaled": 5.9694702702805756e-05,
+    "frobeniusRelative": 0.002980825035250787,
+    "peak": [
+     64,
+     116
+    ]
+   },
+   "level_rotate": {
+    "maxError": 1871.0,
+    "maxScaled": 0.00011146585704286383,
+    "frobeniusRelative": 0.002959607002954243,
+    "peak": [
+     41,
+     76
+    ]
+   },
+   "winograd": {
+    "maxError": 12413.0,
+    "maxScaled": 0.000739511322005916,
+    "frobeniusRelative": 0.01859407253156993,
+    "peak": [
+     86,
+     237
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 8025.0,
+    "maxScaled": 0.0004780938015868425,
+    "frobeniusRelative": 0.01620325194754075,
+    "peak": [
+     169,
+     49
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 5484.0,
+    "maxScaled": 0.00032671232497224226,
+    "frobeniusRelative": 0.016133932592767627,
+    "peak": [
+     169,
+     181
+    ]
+   },
+   "dalberto": {
+    "maxError": 835.0,
+    "maxScaled": 4.974558558567146e-05,
+    "frobeniusRelative": 0.002993912603595207,
+    "peak": [
+     46,
+     28
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1059.0,
+    "maxScaled": 6.315215106423898e-05,
+    "frobeniusRelative": 2.1873876223566423e-07,
+    "peak": [
+     46,
+     250
+    ]
+   },
+   "stationary": {
+    "maxError": 17939.0,
+    "maxScaled": 0.0010697700074989453,
+    "frobeniusRelative": 1.3226993288501735e-06,
+    "peak": [
+     138,
+     138
+    ]
+   },
+   "four_state": {
+    "maxError": 17116.0,
+    "maxScaled": 0.0010206914236218266,
+    "frobeniusRelative": 1.332065435043177e-06,
+    "peak": [
+     235,
+     232
+    ]
+   },
+   "orthogonal": {
+    "maxError": 11019.0,
+    "maxScaled": 0.0006571043933681297,
+    "frobeniusRelative": 1.2963797611555264e-06,
+    "peak": [
+     2,
+     2
+    ]
+   },
+   "level_rotate": {
+    "maxError": 23208.0,
+    "maxScaled": 0.001383980285079186,
+    "frobeniusRelative": 1.358518268368914e-06,
+    "peak": [
+     227,
+     134
+    ]
+   },
+   "winograd": {
+    "maxError": 3892.0,
+    "maxScaled": 0.00023209459106895004,
+    "frobeniusRelative": 4.285624793631093e-07,
+    "peak": [
+     238,
+     181
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 3726.0,
+    "maxScaled": 0.00022219538703055188,
+    "frobeniusRelative": 4.0252637672633226e-07,
+    "peak": [
+     201,
+     3
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2772.0,
+    "maxScaled": 0.00016530478068939607,
+    "frobeniusRelative": 4.439498563857823e-07,
+    "peak": [
+     193,
+     204
+    ]
+   },
+   "dalberto": {
+    "maxError": 14337.0,
+    "maxScaled": 0.0008549692066175583,
+    "frobeniusRelative": 1.3388324487730209e-06,
+    "peak": [
+     67,
+     64
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1047.0,
+    "maxScaled": 6.243654595302947e-05,
+    "frobeniusRelative": 2.179508215356842e-07,
+    "peak": [
+     30,
+     95
+    ]
+   },
+   "stationary": {
+    "maxError": 19192.0,
+    "maxScaled": 0.0011444911078610713,
+    "frobeniusRelative": 1.273804059545433e-06,
+    "peak": [
+     50,
+     50
+    ]
+   },
+   "four_state": {
+    "maxError": 18168.0,
+    "maxScaled": 0.0010834261383711934,
+    "frobeniusRelative": 1.2733724407351413e-06,
+    "peak": [
+     50,
+     50
+    ]
+   },
+   "orthogonal": {
+    "maxError": 8607.0,
+    "maxScaled": 0.0005132677660150188,
+    "frobeniusRelative": 1.2791946738426648e-06,
+    "peak": [
+     141,
+     239
+    ]
+   },
+   "level_rotate": {
+    "maxError": 20772.0,
+    "maxScaled": 0.0012387124475036562,
+    "frobeniusRelative": 1.2675731879166112e-06,
+    "peak": [
+     79,
+     40
+    ]
+   },
+   "winograd": {
+    "maxError": 3481.0,
+    "maxScaled": 0.00020758511601002443,
+    "frobeniusRelative": 4.197657845875988e-07,
+    "peak": [
+     105,
+     212
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 3019.0,
+    "maxScaled": 0.00018003431922845842,
+    "frobeniusRelative": 3.787868035636999e-07,
+    "peak": [
+     216,
+     98
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2421.0,
+    "maxScaled": 0.000144373331186518,
+    "frobeniusRelative": 3.879838031894891e-07,
+    "peak": [
+     60,
+     145
+    ]
+   },
+   "dalberto": {
+    "maxError": 10329.0,
+    "maxScaled": 0.000615957099473583,
+    "frobeniusRelative": 1.2396720370904117e-06,
+    "peak": [
+     59,
+     57
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1103.0,
+    "maxScaled": 6.577603647200717e-05,
+    "frobeniusRelative": 2.205033215798337e-07,
+    "peak": [
+     243,
+     234
+    ]
+   },
+   "stationary": {
+    "maxError": 22286.0,
+    "maxScaled": 0.001328997959034589,
+    "frobeniusRelative": 1.3821714793430569e-06,
+    "peak": [
+     253,
+     254
+    ]
+   },
+   "four_state": {
+    "maxError": 19214.0,
+    "maxScaled": 0.0011458030505649554,
+    "frobeniusRelative": 1.3890317291470237e-06,
+    "peak": [
+     253,
+     254
+    ]
+   },
+   "orthogonal": {
+    "maxError": 14004.0,
+    "maxScaled": 0.0008351111647814945,
+    "frobeniusRelative": 1.3193697445502652e-06,
+    "peak": [
+     236,
+     238
+    ]
+   },
+   "level_rotate": {
+    "maxError": 21085.0,
+    "maxScaled": 0.001257377814154371,
+    "frobeniusRelative": 1.2592017678646143e-06,
+    "peak": [
+     208,
+     180
+    ]
+   },
+   "winograd": {
+    "maxError": 3608.0,
+    "maxScaled": 0.00021515860343699172,
+    "frobeniusRelative": 3.738919492214839e-07,
+    "peak": [
+     3,
+     255
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 4173.0,
+    "maxScaled": 0.000248851677423106,
+    "frobeniusRelative": 4.173080359832679e-07,
+    "peak": [
+     79,
+     239
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2366.0,
+    "maxScaled": 0.00014109347442680775,
+    "frobeniusRelative": 4.402780459131703e-07,
+    "peak": [
+     155,
+     184
+    ]
+   },
+   "dalberto": {
+    "maxError": 13330.0,
+    "maxScaled": 0.0007949180110352271,
+    "frobeniusRelative": 1.3241072976294296e-06,
+    "peak": [
+     140,
+     142
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 226.0,
+    "maxScaled": 8.225848141141181e-10,
+    "frobeniusRelative": 2.843495111565837e-07,
+    "peak": [
+     46,
+     104
+    ]
+   },
+   "stationary": {
+    "maxError": 13843086.0,
+    "maxScaled": 5.0385452761397126e-05,
+    "frobeniusRelative": 0.0133180238458814,
+    "peak": [
+     158,
+     158
+    ]
+   },
+   "four_state": {
+    "maxError": 6834380.0,
+    "maxScaled": 2.4875474344624985e-05,
+    "frobeniusRelative": 0.01350964599973539,
+    "peak": [
+     69,
+     91
+    ]
+   },
+   "orthogonal": {
+    "maxError": 7253091.0,
+    "maxScaled": 2.6399480141538866e-05,
+    "frobeniusRelative": 0.0135525436881996,
+    "peak": [
+     101,
+     121
+    ]
+   },
+   "level_rotate": {
+    "maxError": 11730027.0,
+    "maxScaled": 4.2694433979418524e-05,
+    "frobeniusRelative": 0.013638831958404693,
+    "peak": [
+     128,
+     229
+    ]
+   },
+   "winograd": {
+    "maxError": 48524627.0,
+    "maxScaled": 0.00017661779327766335,
+    "frobeniusRelative": 0.06206023074198684,
+    "peak": [
+     88,
+     253
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 52084070.0,
+    "maxScaled": 0.00018957329663387928,
+    "frobeniusRelative": 0.0662402440005543,
+    "peak": [
+     71,
+     236
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 32359484.0,
+    "maxScaled": 0.00011778062004853442,
+    "frobeniusRelative": 0.06671658813238118,
+    "peak": [
+     175,
+     78
+    ]
+   },
+   "dalberto": {
+    "maxError": 7031060.0,
+    "maxScaled": 2.5591341518253147e-05,
+    "frobeniusRelative": 0.013752483375362598,
+    "peak": [
+     63,
+     56
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 218.0,
+    "maxScaled": 7.934667675968042e-10,
+    "frobeniusRelative": 2.8552854390196785e-07,
+    "peak": [
+     33,
+     108
+    ]
+   },
+   "stationary": {
+    "maxError": 14385065.0,
+    "maxScaled": 5.235812397807304e-05,
+    "frobeniusRelative": 0.014287341589531991,
+    "peak": [
+     70,
+     70
+    ]
+   },
+   "four_state": {
+    "maxError": 8207661.0,
+    "maxScaled": 2.9873881849542906e-05,
+    "frobeniusRelative": 0.014488191978270218,
+    "peak": [
+     166,
+     164
+    ]
+   },
+   "orthogonal": {
+    "maxError": 7085655.0,
+    "maxScaled": 2.5790053986954744e-05,
+    "frobeniusRelative": 0.014317893490130584,
+    "peak": [
+     239,
+     173
+    ]
+   },
+   "level_rotate": {
+    "maxError": 16110243.0,
+    "maxScaled": 5.8637350634903864e-05,
+    "frobeniusRelative": 0.014581317546225641,
+    "peak": [
+     35,
+     69
+    ]
+   },
+   "winograd": {
+    "maxError": 68535712.0,
+    "maxScaled": 0.0002494532562641537,
+    "frobeniusRelative": 0.0830647561352434,
+    "peak": [
+     255,
+     128
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 48858600.0,
+    "maxScaled": 0.0001778333734463542,
+    "frobeniusRelative": 0.07172341145410673,
+    "peak": [
+     111,
+     253
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 44979900.0,
+    "maxScaled": 0.00016371585256801604,
+    "frobeniusRelative": 0.07994115312096607,
+    "peak": [
+     27,
+     149
+    ]
+   },
+   "dalberto": {
+    "maxError": 7119045.0,
+    "maxScaled": 2.591158543360638e-05,
+    "frobeniusRelative": 0.014301597890595244,
+    "peak": [
+     93,
+     15
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 296.0,
+    "maxScaled": 1.077367721140615e-09,
+    "frobeniusRelative": 2.8656550451743443e-07,
+    "peak": [
+     131,
+     103
+    ]
+   },
+   "stationary": {
+    "maxError": 14770843.0,
+    "maxScaled": 5.376226169674258e-05,
+    "frobeniusRelative": 0.012478445695433929,
+    "peak": [
+     191,
+     190
+    ]
+   },
+   "four_state": {
+    "maxError": 6140023.0,
+    "maxScaled": 2.234818441642217e-05,
+    "frobeniusRelative": 0.012429182526958342,
+    "peak": [
+     175,
+     162
+    ]
+   },
+   "orthogonal": {
+    "maxError": 10082147.0,
+    "maxScaled": 3.669655316754962e-05,
+    "frobeniusRelative": 0.01240969044981866,
+    "peak": [
+     62,
+     65
+    ]
+   },
+   "level_rotate": {
+    "maxError": 14260005.0,
+    "maxScaled": 5.190293611589113e-05,
+    "frobeniusRelative": 0.01268386239607227,
+    "peak": [
+     5,
+     96
+    ]
+   },
+   "winograd": {
+    "maxError": 80870048.0,
+    "maxScaled": 0.00029434722744017615,
+    "frobeniusRelative": 0.08375592434362025,
+    "peak": [
+     250,
+     54
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 41293475.0,
+    "maxScaled": 0.00015029816573894242,
+    "frobeniusRelative": 0.0532531508658446,
+    "peak": [
+     217,
+     2
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 37706530.0,
+    "maxScaled": 0.00013724256181831158,
+    "frobeniusRelative": 0.07497540134680529,
+    "peak": [
+     223,
+     142
+    ]
+   },
+   "dalberto": {
+    "maxError": 8073971.0,
+    "maxScaled": 2.9387282894680444e-05,
+    "frobeniusRelative": 0.01224947861473318,
+    "peak": [
+     191,
+     136
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 268.0,
+    "maxScaled": 1.5981847483678986e-05,
+    "frobeniusRelative": 2.834852971472722e-07,
+    "peak": [
+     106,
+     191
+    ]
+   },
+   "stationary": {
+    "maxError": 3615.0,
+    "maxScaled": 0.00021557603975186392,
+    "frobeniusRelative": 3.430573527750003e-06,
+    "peak": [
+     19,
+     17
+    ]
+   },
+   "four_state": {
+    "maxError": 1658.0,
+    "maxScaled": 9.887277286544686e-05,
+    "frobeniusRelative": 3.4387374357520206e-06,
+    "peak": [
+     244,
+     235
+    ]
+   },
+   "orthogonal": {
+    "maxError": 1833.0,
+    "maxScaled": 0.00010930868073725216,
+    "frobeniusRelative": 3.419520750849285e-06,
+    "peak": [
+     22,
+     50
+    ]
+   },
+   "level_rotate": {
+    "maxError": 3172.0,
+    "maxScaled": 0.00018915828439637964,
+    "frobeniusRelative": 3.455895863537589e-06,
+    "peak": [
+     93,
+     58
+    ]
+   },
+   "winograd": {
+    "maxError": 11522.0,
+    "maxScaled": 0.0006871001742796615,
+    "frobeniusRelative": 1.6274636476087523e-05,
+    "peak": [
+     148,
+     248
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 14592.0,
+    "maxScaled": 0.0008701758152307603,
+    "frobeniusRelative": 1.7289075931273865e-05,
+    "peak": [
+     129,
+     56
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 10801.0,
+    "maxScaled": 0.0006441042338478236,
+    "frobeniusRelative": 1.8936226567349778e-05,
+    "peak": [
+     137,
+     98
+    ]
+   },
+   "dalberto": {
+    "maxError": 1662.0,
+    "maxScaled": 9.91113079025167e-05,
+    "frobeniusRelative": 3.4243674971554152e-06,
+    "peak": [
+     135,
+     222
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 250.0,
+    "maxScaled": 1.4908439816864725e-05,
+    "frobeniusRelative": 2.859775804786533e-07,
+    "peak": [
+     110,
+     235
+    ]
+   },
+   "stationary": {
+    "maxError": 3608.0,
+    "maxScaled": 0.00021515860343699172,
+    "frobeniusRelative": 3.382916449926975e-06,
+    "peak": [
+     215,
+     213
+    ]
+   },
+   "four_state": {
+    "maxError": 1763.0,
+    "maxScaled": 0.00010513431758853005,
+    "frobeniusRelative": 3.470811160879848e-06,
+    "peak": [
+     71,
+     95
+    ]
+   },
+   "orthogonal": {
+    "maxError": 1723.0,
+    "maxScaled": 0.00010274896721783169,
+    "frobeniusRelative": 3.411920033700928e-06,
+    "peak": [
+     247,
+     239
+    ]
+   },
+   "level_rotate": {
+    "maxError": 3996.0,
+    "maxScaled": 0.00023829650203276577,
+    "frobeniusRelative": 3.494548548072531e-06,
+    "peak": [
+     253,
+     155
+    ]
+   },
+   "winograd": {
+    "maxError": 14360.0,
+    "maxScaled": 0.0008563407830807098,
+    "frobeniusRelative": 1.7386218499791996e-05,
+    "peak": [
+     235,
+     60
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 14456.0,
+    "maxScaled": 0.0008620656239703859,
+    "frobeniusRelative": 1.7850487546821068e-05,
+    "peak": [
+     207,
+     80
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 10074.0,
+    "maxScaled": 0.0006007504908603809,
+    "frobeniusRelative": 1.9103558999965545e-05,
+    "peak": [
+     235,
+     82
+    ]
+   },
+   "dalberto": {
+    "maxError": 1631.0,
+    "maxScaled": 9.726266136522546e-05,
+    "frobeniusRelative": 3.425501850759473e-06,
+    "peak": [
+     112,
+     45
+    ]
+   }
+  }
+ },
+ {
+  "depth": 6,
+  "n": 256,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 213.0,
+    "maxScaled": 1.2701990723968746e-05,
+    "frobeniusRelative": 2.835795435592336e-07,
+    "peak": [
+     177,
+     98
+    ]
+   },
+   "stationary": {
+    "maxError": 3316.0,
+    "maxScaled": 0.00019774554573089373,
+    "frobeniusRelative": 3.4190004376977802e-06,
+    "peak": [
+     172,
+     174
+    ]
+   },
+   "four_state": {
+    "maxError": 1694.0,
+    "maxScaled": 0.00010101958819907537,
+    "frobeniusRelative": 3.4449389377675626e-06,
+    "peak": [
+     143,
+     159
+    ]
+   },
+   "orthogonal": {
+    "maxError": 1517.0,
+    "maxScaled": 9.046441280873516e-05,
+    "frobeniusRelative": 3.4029500514012493e-06,
+    "peak": [
+     8,
+     105
+    ]
+   },
+   "level_rotate": {
+    "maxError": 3294.0,
+    "maxScaled": 0.00019643360302700963,
+    "frobeniusRelative": 3.3739265127206447e-06,
+    "peak": [
+     146,
+     245
+    ]
+   },
+   "winograd": {
+    "maxError": 17806.0,
+    "maxScaled": 0.0010618387175163732,
+    "frobeniusRelative": 1.828166635234893e-05,
+    "peak": [
+     92,
+     225
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 14213.0,
+    "maxScaled": 0.0008475746204683934,
+    "frobeniusRelative": 1.8841294079719626e-05,
+    "peak": [
+     141,
+     24
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 9254.0,
+    "maxScaled": 0.0005518508082610646,
+    "frobeniusRelative": 1.8167201889238455e-05,
+    "peak": [
+     42,
+     173
+    ]
+   },
+   "dalberto": {
+    "maxError": 1603.0,
+    "maxScaled": 9.559291610573661e-05,
+    "frobeniusRelative": 3.4115912918137305e-06,
+    "peak": [
+     124,
+     3
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.957555159960654e-08,
+    "frobeniusRelative": 2.1909301265229531e-07,
+    "peak": [
+     17,
+     143
+    ]
+   },
+   "stationary": {
+    "maxError": 6802.0,
+    "maxScaled": 0.0004052329019805237,
+    "frobeniusRelative": 0.006019873032873532,
+    "peak": [
+     244,
+     245
+    ]
+   },
+   "four_state": {
+    "maxError": 2447.0,
+    "maxScaled": 0.0001457813747642372,
+    "frobeniusRelative": 0.0060459388255247595,
+    "peak": [
+     55,
+     20
+    ]
+   },
+   "orthogonal": {
+    "maxError": 3094.0,
+    "maxScaled": 0.00018432675664918264,
+    "frobeniusRelative": 0.006098888956593799,
+    "peak": [
+     264,
+     409
+    ]
+   },
+   "level_rotate": {
+    "maxError": 6213.0,
+    "maxScaled": 0.0003701429020883554,
+    "frobeniusRelative": 0.006048385935095426,
+    "peak": [
+     477,
+     275
+    ]
+   },
+   "winograd": {
+    "maxError": 38656.0,
+    "maxScaled": 0.0023029525226343902,
+    "frobeniusRelative": 0.045559870705515,
+    "peak": [
+     381,
+     233
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 61080.0,
+    "maxScaled": 0.0036388746917039674,
+    "frobeniusRelative": 0.05148850993685577,
+    "peak": [
+     409,
+     1
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 20882.0,
+    "maxScaled": 0.0012440566685029838,
+    "frobeniusRelative": 0.04551679714733407,
+    "peak": [
+     321,
+     478
+    ]
+   },
+   "dalberto": {
+    "maxError": 2448.0,
+    "maxScaled": 0.00014584095031583682,
+    "frobeniusRelative": 0.006083364775290863,
+    "peak": [
+     285,
+     343
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.957555159960654e-08,
+    "frobeniusRelative": 2.2176262019095833e-07,
+    "peak": [
+     3,
+     56
+    ]
+   },
+   "stationary": {
+    "maxError": 5687.0,
+    "maxScaled": 0.0003388061619469624,
+    "frobeniusRelative": 0.005928681277648341,
+    "peak": [
+     459,
+     456
+    ]
+   },
+   "four_state": {
+    "maxError": 2596.0,
+    "maxScaled": 0.00015465813195257857,
+    "frobeniusRelative": 0.006032385685923106,
+    "peak": [
+     500,
+     335
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2824.0,
+    "maxScaled": 0.00016824135771728886,
+    "frobeniusRelative": 0.005979054406571833,
+    "peak": [
+     79,
+     109
+    ]
+   },
+   "level_rotate": {
+    "maxError": 7110.0,
+    "maxScaled": 0.0004235821718732025,
+    "frobeniusRelative": 0.005945852073195911,
+    "peak": [
+     49,
+     255
+    ]
+   },
+   "winograd": {
+    "maxError": 46623.0,
+    "maxScaled": 0.0027775909422284558,
+    "frobeniusRelative": 0.0468660486231001,
+    "peak": [
+     179,
+     478
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 38596.0,
+    "maxScaled": 0.002299377989538414,
+    "frobeniusRelative": 0.04839374715634423,
+    "peak": [
+     283,
+     319
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 19083.0,
+    "maxScaled": 0.0011368802511752916,
+    "frobeniusRelative": 0.0420983759096865,
+    "peak": [
+     212,
+     452
+    ]
+   },
+   "dalberto": {
+    "maxError": 2512.0,
+    "maxScaled": 0.00014965378561821162,
+    "frobeniusRelative": 0.00602957495856375,
+    "peak": [
+     32,
+     233
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.957555159960654e-08,
+    "frobeniusRelative": 2.529379058462222e-07,
+    "peak": [
+     5,
+     466
+    ]
+   },
+   "stationary": {
+    "maxError": 6916.0,
+    "maxScaled": 0.0004120245148628788,
+    "frobeniusRelative": 0.006122651182497574,
+    "peak": [
+     473,
+     473
+    ]
+   },
+   "four_state": {
+    "maxError": 2578.0,
+    "maxScaled": 0.00015358577202378567,
+    "frobeniusRelative": 0.00605922496723306,
+    "peak": [
+     7,
+     44
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2620.0,
+    "maxScaled": 0.00015608794519096912,
+    "frobeniusRelative": 0.00611241744771344,
+    "peak": [
+     143,
+     126
+    ]
+   },
+   "level_rotate": {
+    "maxError": 6959.0,
+    "maxScaled": 0.0004145862635816619,
+    "frobeniusRelative": 0.005965365324946011,
+    "peak": [
+     333,
+     385
+    ]
+   },
+   "winograd": {
+    "maxError": 36367.0,
+    "maxScaled": 0.002166584085022891,
+    "frobeniusRelative": 0.0414609464170469,
+    "peak": [
+     481,
+     348
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 29397.0,
+    "maxScaled": 0.0017513424903736333,
+    "frobeniusRelative": 0.03991712700995213,
+    "peak": [
+     402,
+     2
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 19540.0,
+    "maxScaled": 0.0011641062782563117,
+    "frobeniusRelative": 0.04322845365928764,
+    "peak": [
+     95,
+     318
+    ]
+   },
+   "dalberto": {
+    "maxError": 2982.0,
+    "maxScaled": 0.0001776542948700267,
+    "frobeniusRelative": 0.006099722262755743,
+    "peak": [
+     281,
+     501
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 3391.0,
+    "maxScaled": 0.00020221807767595312,
+    "frobeniusRelative": 3.057570143893127e-07,
+    "peak": [
+     307,
+     77
+    ]
+   },
+   "stationary": {
+    "maxError": 114573.0,
+    "maxScaled": 0.006832418700550569,
+    "frobeniusRelative": 2.416762867387086e-06,
+    "peak": [
+     287,
+     285
+    ]
+   },
+   "four_state": {
+    "maxError": 108685.0,
+    "maxScaled": 0.006481295125983771,
+    "frobeniusRelative": 2.413566454542504e-06,
+    "peak": [
+     287,
+     285
+    ]
+   },
+   "orthogonal": {
+    "maxError": 47632.0,
+    "maxScaled": 0.0028404752214276022,
+    "frobeniusRelative": 2.311842982132632e-06,
+    "peak": [
+     262,
+     261
+    ]
+   },
+   "level_rotate": {
+    "maxError": 101239.0,
+    "maxScaled": 0.006037262154478272,
+    "frobeniusRelative": 2.1556858718980155e-06,
+    "peak": [
+     467,
+     284
+    ]
+   },
+   "winograd": {
+    "maxError": 17522.0,
+    "maxScaled": 0.001044902729884415,
+    "frobeniusRelative": 7.186973208750991e-07,
+    "peak": [
+     509,
+     259
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 16561.0,
+    "maxScaled": 0.0009875946872283869,
+    "frobeniusRelative": 7.811635985496094e-07,
+    "peak": [
+     406,
+     261
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 9651.0,
+    "maxScaled": 0.0005755254106902458,
+    "frobeniusRelative": 7.653329447977459e-07,
+    "peak": [
+     339,
+     171
+    ]
+   },
+   "dalberto": {
+    "maxError": 57379.0,
+    "maxScaled": 0.0034217254730075242,
+    "frobeniusRelative": 2.3092664250121614e-06,
+    "peak": [
+     27,
+     24
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2981.0,
+    "maxScaled": 0.00017776823637629497,
+    "frobeniusRelative": 3.0587905190407695e-07,
+    "peak": [
+     451,
+     477
+    ]
+   },
+   "stationary": {
+    "maxError": 100584.0,
+    "maxScaled": 0.005998202042158086,
+    "frobeniusRelative": 2.2490196108982545e-06,
+    "peak": [
+     97,
+     98
+    ]
+   },
+   "four_state": {
+    "maxError": 99213.0,
+    "maxScaled": 0.0059164441582024,
+    "frobeniusRelative": 2.242215782223622e-06,
+    "peak": [
+     33,
+     34
+    ]
+   },
+   "orthogonal": {
+    "maxError": 51796.0,
+    "maxScaled": 0.003088790195017301,
+    "frobeniusRelative": 2.2844898950072046e-06,
+    "peak": [
+     74,
+     73
+    ]
+   },
+   "level_rotate": {
+    "maxError": 116157.0,
+    "maxScaled": 0.006926878575230224,
+    "frobeniusRelative": 2.393288165763275e-06,
+    "peak": [
+     72,
+     135
+    ]
+   },
+   "winograd": {
+    "maxError": 14904.0,
+    "maxScaled": 0.0008887815481222075,
+    "frobeniusRelative": 6.942592033818289e-07,
+    "peak": [
+     315,
+     246
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 15327.0,
+    "maxScaled": 0.0009140066282923426,
+    "frobeniusRelative": 7.186205349951213e-07,
+    "peak": [
+     421,
+     343
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 8176.0,
+    "maxScaled": 0.000487565615770744,
+    "frobeniusRelative": 7.321668124088902e-07,
+    "peak": [
+     449,
+     425
+    ]
+   },
+   "dalberto": {
+    "maxError": 62282.0,
+    "maxScaled": 0.0037141097946958752,
+    "frobeniusRelative": 2.3160024024016266e-06,
+    "peak": [
+     106,
+     105
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2948.0,
+    "maxScaled": 0.00017580032232046884,
+    "frobeniusRelative": 3.0624939006083093e-07,
+    "peak": [
+     187,
+     374
+    ]
+   },
+   "stationary": {
+    "maxError": 127831.0,
+    "maxScaled": 0.007623043080918539,
+    "frobeniusRelative": 2.2774394658481827e-06,
+    "peak": [
+     221,
+     223
+    ]
+   },
+   "four_state": {
+    "maxError": 126039.0,
+    "maxScaled": 0.0075161793843112525,
+    "frobeniusRelative": 2.2946750384439817e-06,
+    "peak": [
+     221,
+     223
+    ]
+   },
+   "orthogonal": {
+    "maxError": 38213.0,
+    "maxScaled": 0.002278784842887407,
+    "frobeniusRelative": 2.2163172134158148e-06,
+    "peak": [
+     344,
+     345
+    ]
+   },
+   "level_rotate": {
+    "maxError": 101364.0,
+    "maxScaled": 0.006044716374386704,
+    "frobeniusRelative": 2.3384715712047444e-06,
+    "peak": [
+     151,
+     91
+    ]
+   },
+   "winograd": {
+    "maxError": 16463.0,
+    "maxScaled": 0.0009817505788201758,
+    "frobeniusRelative": 7.08820232752846e-07,
+    "peak": [
+     499,
+     31
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 19870.0,
+    "maxScaled": 0.0011849227966444084,
+    "frobeniusRelative": 7.982406260711022e-07,
+    "peak": [
+     198,
+     375
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 8004.0,
+    "maxScaled": 0.000477308609176741,
+    "frobeniusRelative": 7.30623178441044e-07,
+    "peak": [
+     109,
+     426
+    ]
+   },
+   "dalberto": {
+    "maxError": 53179.0,
+    "maxScaled": 0.003171263684084197,
+    "frobeniusRelative": 2.2635542252059807e-06,
+    "peak": [
+     132,
+     133
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 592.0,
+    "maxScaled": 2.15473544228123e-09,
+    "frobeniusRelative": 4.051128877284917e-07,
+    "peak": [
+     457,
+     321
+    ]
+   },
+   "stationary": {
+    "maxError": 52523859.0,
+    "maxScaled": 0.00019117402120385465,
+    "frobeniusRelative": 0.029992764339339086,
+    "peak": [
+     340,
+     341
+    ]
+   },
+   "four_state": {
+    "maxError": 21980668.0,
+    "maxScaled": 8.000426416320418e-05,
+    "frobeniusRelative": 0.030197872463512503,
+    "peak": [
+     445,
+     296
+    ]
+   },
+   "orthogonal": {
+    "maxError": 24743907.0,
+    "maxScaled": 9.006177938076119e-05,
+    "frobeniusRelative": 0.03035549696686206,
+    "peak": [
+     233,
+     212
+    ]
+   },
+   "level_rotate": {
+    "maxError": 55935360.0,
+    "maxScaled": 0.0002035910518053375,
+    "frobeniusRelative": 0.030034064655963328,
+    "peak": [
+     223,
+     19
+    ]
+   },
+   "winograd": {
+    "maxError": 311438241.0,
+    "maxScaled": 0.0011335591485885528,
+    "frobeniusRelative": 0.23076007043402486,
+    "peak": [
+     477,
+     48
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 310860012.0,
+    "maxScaled": 0.0011314545362235953,
+    "frobeniusRelative": 0.19691894513228575,
+    "peak": [
+     87,
+     373
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 186435638.0,
+    "maxScaled": 0.0006785801974711372,
+    "frobeniusRelative": 0.2259007010779996,
+    "peak": [
+     296,
+     363
+    ]
+   },
+   "dalberto": {
+    "maxError": 22690265.0,
+    "maxScaled": 8.258702397002249e-05,
+    "frobeniusRelative": 0.0304834466846971,
+    "peak": [
+     157,
+     93
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 468.0,
+    "maxScaled": 1.703405721262864e-09,
+    "frobeniusRelative": 4.00836745337184e-07,
+    "peak": [
+     244,
+     240
+    ]
+   },
+   "stationary": {
+    "maxError": 49846300.0,
+    "maxScaled": 0.00018142836026449808,
+    "frobeniusRelative": 0.026281811883330057,
+    "peak": [
+     334,
+     332
+    ]
+   },
+   "four_state": {
+    "maxError": 20406663.0,
+    "maxScaled": 7.427527031214359e-05,
+    "frobeniusRelative": 0.026616633605453282,
+    "peak": [
+     120,
+     103
+    ]
+   },
+   "orthogonal": {
+    "maxError": 23544324.0,
+    "maxScaled": 8.56955901813388e-05,
+    "frobeniusRelative": 0.026749124926708053,
+    "peak": [
+     115,
+     165
+    ]
+   },
+   "level_rotate": {
+    "maxError": 45377937.0,
+    "maxScaled": 0.00016516461005321753,
+    "frobeniusRelative": 0.026780239156355943,
+    "peak": [
+     114,
+     191
+    ]
+   },
+   "winograd": {
+    "maxError": 262591562.0,
+    "maxScaled": 0.0009557691646712652,
+    "frobeniusRelative": 0.18039771315937148,
+    "peak": [
+     486,
+     28
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 276880510.0,
+    "maxScaled": 0.0010077774462397002,
+    "frobeniusRelative": 0.2125850465784098,
+    "peak": [
+     428,
+     22
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 145615320.0,
+    "maxScaled": 0.000530004207674194,
+    "frobeniusRelative": 0.1917388565635664,
+    "peak": [
+     40,
+     262
+    ]
+   },
+   "dalberto": {
+    "maxError": 19520913.0,
+    "maxScaled": 7.105135659930474e-05,
+    "frobeniusRelative": 0.026624553630274186,
+    "peak": [
+     117,
+     126
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 605.0,
+    "maxScaled": 2.202052267871865e-09,
+    "frobeniusRelative": 4.02890090412343e-07,
+    "peak": [
+     467,
+     139
+    ]
+   },
+   "stationary": {
+    "maxError": 60224269.0,
+    "maxScaled": 0.00021920163327665332,
+    "frobeniusRelative": 0.027617428903606626,
+    "peak": [
+     421,
+     420
+    ]
+   },
+   "four_state": {
+    "maxError": 19595636.0,
+    "maxScaled": 7.13233300730439e-05,
+    "frobeniusRelative": 0.027736156090340792,
+    "peak": [
+     254,
+     149
+    ]
+   },
+   "orthogonal": {
+    "maxError": 23087283.0,
+    "maxScaled": 8.403207254404885e-05,
+    "frobeniusRelative": 0.027501436084464544,
+    "peak": [
+     476,
+     371
+    ]
+   },
+   "level_rotate": {
+    "maxError": 53304613.0,
+    "maxScaled": 0.000194015775115177,
+    "frobeniusRelative": 0.02757623988969016,
+    "peak": [
+     61,
+     240
+    ]
+   },
+   "winograd": {
+    "maxError": 253301637.0,
+    "maxScaled": 0.0009219561061347205,
+    "frobeniusRelative": 0.20202059873669853,
+    "peak": [
+     392,
+     244
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 266609673.0,
+    "maxScaled": 0.0009703941075474815,
+    "frobeniusRelative": 0.20108033362817057,
+    "peak": [
+     376,
+     340
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 156482179.0,
+    "maxScaled": 0.0005695569209065804,
+    "frobeniusRelative": 0.20026291682492875,
+    "peak": [
+     96,
+     447
+    ]
+   },
+   "dalberto": {
+    "maxError": 20087076.0,
+    "maxScaled": 7.311205167060249e-05,
+    "frobeniusRelative": 0.027414034800298782,
+    "peak": [
+     69,
+     202
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 494.0,
+    "maxScaled": 2.9459077078124696e-05,
+    "frobeniusRelative": 4.035228205795684e-07,
+    "peak": [
+     357,
+     509
+    ]
+   },
+   "stationary": {
+    "maxError": 12984.0,
+    "maxScaled": 0.0007742847303286864,
+    "frobeniusRelative": 6.8440923922168995e-06,
+    "peak": [
+     297,
+     297
+    ]
+   },
+   "four_state": {
+    "maxError": 5527.0,
+    "maxScaled": 0.00032959578747124535,
+    "frobeniusRelative": 6.8258013770677755e-06,
+    "peak": [
+     74,
+     72
+    ]
+   },
+   "orthogonal": {
+    "maxError": 5614.0,
+    "maxScaled": 0.0003347839245275143,
+    "frobeniusRelative": 6.837473333477281e-06,
+    "peak": [
+     147,
+     57
+    ]
+   },
+   "level_rotate": {
+    "maxError": 12774.0,
+    "maxScaled": 0.00076176164088252,
+    "frobeniusRelative": 6.822944335278399e-06,
+    "peak": [
+     488,
+     292
+    ]
+   },
+   "winograd": {
+    "maxError": 64896.0,
+    "maxScaled": 0.0038699924414210126,
+    "frobeniusRelative": 4.8492414574858935e-05,
+    "peak": [
+     423,
+     382
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 75559.0,
+    "maxScaled": 0.004505867216489927,
+    "frobeniusRelative": 5.605655530258573e-05,
+    "peak": [
+     15,
+     284
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 38231.0,
+    "maxScaled": 0.002279858250554221,
+    "frobeniusRelative": 5.011776907237275e-05,
+    "peak": [
+     391,
+     255
+    ]
+   },
+   "dalberto": {
+    "maxError": 5493.0,
+    "maxScaled": 0.0003275682396561517,
+    "frobeniusRelative": 6.908421793260439e-06,
+    "peak": [
+     287,
+     388
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 524.0,
+    "maxScaled": 3.1248089856148465e-05,
+    "frobeniusRelative": 4.0218228144775557e-07,
+    "peak": [
+     348,
+     189
+    ]
+   },
+   "stationary": {
+    "maxError": 13530.0,
+    "maxScaled": 0.0008068447628887189,
+    "frobeniusRelative": 6.859824039147017e-06,
+    "peak": [
+     434,
+     432
+    ]
+   },
+   "four_state": {
+    "maxError": 5411.0,
+    "maxScaled": 0.00032267827139622013,
+    "frobeniusRelative": 6.881488580587546e-06,
+    "peak": [
+     22,
+     81
+    ]
+   },
+   "orthogonal": {
+    "maxError": 5662.0,
+    "maxScaled": 0.0003376463449723523,
+    "frobeniusRelative": 6.830374777824345e-06,
+    "peak": [
+     253,
+     13
+    ]
+   },
+   "level_rotate": {
+    "maxError": 13193.0,
+    "maxScaled": 0.0007867481860155853,
+    "frobeniusRelative": 7.014125675277109e-06,
+    "peak": [
+     297,
+     486
+    ]
+   },
+   "winograd": {
+    "maxError": 65662.0,
+    "maxScaled": 0.003915671901019886,
+    "frobeniusRelative": 4.567485931875474e-05,
+    "peak": [
+     505,
+     199
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 65494.0,
+    "maxScaled": 0.0039056534294629533,
+    "frobeniusRelative": 5.042423429749558e-05,
+    "peak": [
+     414,
+     199
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 36973.0,
+    "maxScaled": 0.002204838981395758,
+    "frobeniusRelative": 4.772768774880612e-05,
+    "peak": [
+     335,
+     325
+    ]
+   },
+   "dalberto": {
+    "maxError": 4695.0,
+    "maxScaled": 0.00027998049976071956,
+    "frobeniusRelative": 6.917041921327563e-06,
+    "peak": [
+     113,
+     96
+    ]
+   }
+  }
+ },
+ {
+  "depth": 7,
+  "n": 512,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 571.0,
+    "maxScaled": 3.405087654171903e-05,
+    "frobeniusRelative": 4.0359417959305265e-07,
+    "peak": [
+     451,
+     302
+    ]
+   },
+   "stationary": {
+    "maxError": 16078.0,
+    "maxScaled": 0.0009587915815022042,
+    "frobeniusRelative": 6.874018909397568e-06,
+    "peak": [
+     111,
+     110
+    ]
+   },
+   "four_state": {
+    "maxError": 5164.0,
+    "maxScaled": 0.00030794873285715777,
+    "frobeniusRelative": 6.845807302206229e-06,
+    "peak": [
+     157,
+     178
+    ]
+   },
+   "orthogonal": {
+    "maxError": 5429.0,
+    "maxScaled": 0.00032375167906303437,
+    "frobeniusRelative": 6.864814532547962e-06,
+    "peak": [
+     148,
+     206
+    ]
+   },
+   "level_rotate": {
+    "maxError": 14042.0,
+    "maxScaled": 0.0008373772476336579,
+    "frobeniusRelative": 6.7890579218146315e-06,
+    "peak": [
+     252,
+     51
+    ]
+   },
+   "winograd": {
+    "maxError": 63237.0,
+    "maxScaled": 0.0037710600347962983,
+    "frobeniusRelative": 5.285717353977575e-05,
+    "peak": [
+     252,
+     280
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 68207.0,
+    "maxScaled": 0.004067439818355569,
+    "frobeniusRelative": 4.556542250496142e-05,
+    "peak": [
+     84,
+     359
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 36306.0,
+    "maxScaled": 0.002165063263964363,
+    "frobeniusRelative": 4.843335862189247e-05,
+    "peak": [
+     98,
+     378
+    ]
+   },
+   "dalberto": {
+    "maxError": 5323.0,
+    "maxScaled": 0.00031743050058068373,
+    "frobeniusRelative": 6.801899995076636e-06,
+    "peak": [
+     234,
+     79
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.957555159960654e-08,
+    "frobeniusRelative": 2.217694469199444e-07,
+    "peak": [
+     0,
+     281
+    ]
+   },
+   "stationary": {
+    "maxError": 25093.0,
+    "maxScaled": 0.0014949293162889268,
+    "frobeniusRelative": 0.012099695190264013,
+    "peak": [
+     844,
+     846
+    ]
+   },
+   "four_state": {
+    "maxError": 8456.0,
+    "maxScaled": 0.0005037708643262729,
+    "frobeniusRelative": 0.012055313721813857,
+    "peak": [
+     235,
+     65
+    ]
+   },
+   "orthogonal": {
+    "maxError": 7507.0,
+    "maxScaled": 0.0004472336658582463,
+    "frobeniusRelative": 0.01208854945886039,
+    "peak": [
+     373,
+     191
+    ]
+   },
+   "level_rotate": {
+    "maxError": 23772.0,
+    "maxScaled": 0.0014162300126258466,
+    "frobeniusRelative": 0.011953019529011953,
+    "peak": [
+     948,
+     556
+    ]
+   },
+   "winograd": {
+    "maxError": 147608.0,
+    "maxScaled": 0.008793828020514722,
+    "frobeniusRelative": 0.11027592780612329,
+    "peak": [
+     702,
+     840
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 152887.0,
+    "maxScaled": 0.009108327357409044,
+    "frobeniusRelative": 0.11574209600773183,
+    "peak": [
+     288,
+     591
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 83950.0,
+    "maxScaled": 0.005001367556786969,
+    "frobeniusRelative": 0.11511137158230003,
+    "peak": [
+     612,
+     725
+    ]
+   },
+   "dalberto": {
+    "maxError": 7974.0,
+    "maxScaled": 0.00047505544845526256,
+    "frobeniusRelative": 0.012115528358891998,
+    "peak": [
+     836,
+     945
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1.0,
+    "maxScaled": 5.957555159960654e-08,
+    "frobeniusRelative": 2.2178120910298593e-07,
+    "peak": [
+     0,
+     653
+    ]
+   },
+   "stationary": {
+    "maxError": 28112.0,
+    "maxScaled": 0.001674787906568139,
+    "frobeniusRelative": 0.012249373818970859,
+    "peak": [
+     159,
+     157
+    ]
+   },
+   "four_state": {
+    "maxError": 7563.0,
+    "maxScaled": 0.0004505698967478243,
+    "frobeniusRelative": 0.01208179274268227,
+    "peak": [
+     2,
+     73
+    ]
+   },
+   "orthogonal": {
+    "maxError": 8029.0,
+    "maxScaled": 0.0004783321037932409,
+    "frobeniusRelative": 0.012115176866897458,
+    "peak": [
+     379,
+     32
+    ]
+   },
+   "level_rotate": {
+    "maxError": 23470.0,
+    "maxScaled": 0.0013982381960427656,
+    "frobeniusRelative": 0.01203933720946839,
+    "peak": [
+     130,
+     282
+    ]
+   },
+   "winograd": {
+    "maxError": 173922.0,
+    "maxScaled": 0.010361499085306768,
+    "frobeniusRelative": 0.12239424396321841,
+    "peak": [
+     827,
+     733
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 143221.0,
+    "maxScaled": 0.008532470075647247,
+    "frobeniusRelative": 0.10610482442699828,
+    "peak": [
+     816,
+     502
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 72124.0,
+    "maxScaled": 0.004296827083570022,
+    "frobeniusRelative": 0.11210370480561532,
+    "peak": [
+     423,
+     843
+    ]
+   },
+   "dalberto": {
+    "maxError": 7397.0,
+    "maxScaled": 0.00044068035518228955,
+    "frobeniusRelative": 0.012081533202449661,
+    "peak": [
+     947,
+     702
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2.0,
+    "maxScaled": 1.1915110319921308e-07,
+    "frobeniusRelative": 2.2138900101639642e-07,
+    "peak": [
+     432,
+     62
+    ]
+   },
+   "stationary": {
+    "maxError": 21846.0,
+    "maxScaled": 0.0013014875002450045,
+    "frobeniusRelative": 0.012057278213559194,
+    "peak": [
+     598,
+     596
+    ]
+   },
+   "four_state": {
+    "maxError": 8116.0,
+    "maxScaled": 0.00048351517678240665,
+    "frobeniusRelative": 0.01200711105475861,
+    "peak": [
+     648,
+     724
+    ]
+   },
+   "orthogonal": {
+    "maxError": 7977.0,
+    "maxScaled": 0.0004752341751100614,
+    "frobeniusRelative": 0.012065440955466068,
+    "peak": [
+     367,
+     395
+    ]
+   },
+   "level_rotate": {
+    "maxError": 28548.0,
+    "maxScaled": 0.0017007628470655674,
+    "frobeniusRelative": 0.012093009605442885,
+    "peak": [
+     266,
+     147
+    ]
+   },
+   "winograd": {
+    "maxError": 211674.0,
+    "maxScaled": 0.012610595309295114,
+    "frobeniusRelative": 0.13442061286677356,
+    "peak": [
+     1015,
+     572
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 180528.0,
+    "maxScaled": 0.010755055179173769,
+    "frobeniusRelative": 0.11839414219532299,
+    "peak": [
+     1018,
+     702
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 83514.0,
+    "maxScaled": 0.004975392616289541,
+    "frobeniusRelative": 0.11356459259797422,
+    "peak": [
+     150,
+     662
+    ]
+   },
+   "dalberto": {
+    "maxError": 7654.0,
+    "maxScaled": 0.0004559912719433884,
+    "frobeniusRelative": 0.012055822805610432,
+    "peak": [
+     457,
+     334
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 4830.0,
+    "maxScaled": 0.00028803105726182647,
+    "frobeniusRelative": 2.1921744032529724e-07,
+    "peak": [
+     84,
+     639
+    ]
+   },
+   "stationary": {
+    "maxError": 463642.0,
+    "maxScaled": 0.02764871541428318,
+    "frobeniusRelative": 4.2612336857395005e-06,
+    "peak": [
+     176,
+     179
+    ]
+   },
+   "four_state": {
+    "maxError": 465148.0,
+    "maxScaled": 0.027738523855739973,
+    "frobeniusRelative": 4.255372193951774e-06,
+    "peak": [
+     204,
+     204
+    ]
+   },
+   "orthogonal": {
+    "maxError": 171379.0,
+    "maxScaled": 0.01021997402949784,
+    "frobeniusRelative": 3.924250389442353e-06,
+    "peak": [
+     106,
+     104
+    ]
+   },
+   "level_rotate": {
+    "maxError": 527720.0,
+    "maxScaled": 0.031469927440623414,
+    "frobeniusRelative": 3.9374962078260396e-06,
+    "peak": [
+     775,
+     670
+    ]
+   },
+   "winograd": {
+    "maxError": 68540.0,
+    "maxScaled": 0.004087297860191633,
+    "frobeniusRelative": 1.3885606804594216e-06,
+    "peak": [
+     930,
+     95
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 61732.0,
+    "maxScaled": 0.003681311227098773,
+    "frobeniusRelative": 1.3270062353413194e-06,
+    "peak": [
+     690,
+     228
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 35647.0,
+    "maxScaled": 0.0021257646166071074,
+    "frobeniusRelative": 1.3909227634199818e-06,
+    "peak": [
+     197,
+     708
+    ]
+   },
+   "dalberto": {
+    "maxError": 217404.0,
+    "maxScaled": 0.012964617799782635,
+    "frobeniusRelative": 3.867576407374151e-06,
+    "peak": [
+     493,
+     494
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 4918.0,
+    "maxScaled": 0.00029327882807736287,
+    "frobeniusRelative": 2.1887485981595594e-07,
+    "peak": [
+     296,
+     628
+    ]
+   },
+   "stationary": {
+    "maxError": 412710.0,
+    "maxScaled": 0.024611448787272963,
+    "frobeniusRelative": 3.837278314492347e-06,
+    "peak": [
+     420,
+     421
+    ]
+   },
+   "four_state": {
+    "maxError": 440901.0,
+    "maxScaled": 0.0262925840947819,
+    "frobeniusRelative": 3.8589235452220876e-06,
+    "peak": [
+     672,
+     673
+    ]
+   },
+   "orthogonal": {
+    "maxError": 193910.0,
+    "maxScaled": 0.011563582259552955,
+    "frobeniusRelative": 3.871455415079684e-06,
+    "peak": [
+     990,
+     989
+    ]
+   },
+   "level_rotate": {
+    "maxError": 352546.0,
+    "maxScaled": 0.021023643294705567,
+    "frobeniusRelative": 3.6703134674841e-06,
+    "peak": [
+     94,
+     452
+    ]
+   },
+   "winograd": {
+    "maxError": 73792.0,
+    "maxScaled": 0.004400494363864327,
+    "frobeniusRelative": 1.4036307154800006e-06,
+    "peak": [
+     442,
+     877
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 70261.0,
+    "maxScaled": 0.00418992755989093,
+    "frobeniusRelative": 1.3907703899850084e-06,
+    "peak": [
+     836,
+     930
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 44710.0,
+    "maxScaled": 0.0026662253768480874,
+    "frobeniusRelative": 1.389325919223279e-06,
+    "peak": [
+     491,
+     854
+    ]
+   },
+   "dalberto": {
+    "maxError": 219300.0,
+    "maxScaled": 0.013077683407353737,
+    "frobeniusRelative": 3.8196035189809566e-06,
+    "peak": [
+     696,
+     697
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 4733.0,
+    "maxScaled": 0.00028224658261288295,
+    "frobeniusRelative": 2.1883674371331073e-07,
+    "peak": [
+     203,
+     977
+    ]
+   },
+   "stationary": {
+    "maxError": 489096.0,
+    "maxScaled": 0.029166633122677078,
+    "frobeniusRelative": 3.954368363711365e-06,
+    "peak": [
+     813,
+     812
+    ]
+   },
+   "four_state": {
+    "maxError": 475091.0,
+    "maxScaled": 0.028331462324136317,
+    "frobeniusRelative": 3.938555511974657e-06,
+    "peak": [
+     408,
+     411
+    ]
+   },
+   "orthogonal": {
+    "maxError": 201455.0,
+    "maxScaled": 0.012013518973225933,
+    "frobeniusRelative": 3.894850898387702e-06,
+    "peak": [
+     293,
+     292
+    ]
+   },
+   "level_rotate": {
+    "maxError": 423218.0,
+    "maxScaled": 0.02523808032965542,
+    "frobeniusRelative": 3.7391308355564617e-06,
+    "peak": [
+     269,
+     149
+    ]
+   },
+   "winograd": {
+    "maxError": 78225.0,
+    "maxScaled": 0.004664850818696973,
+    "frobeniusRelative": 1.3668620362842923e-06,
+    "peak": [
+     1014,
+     474
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 63640.0,
+    "maxScaled": 0.0037950924397810843,
+    "frobeniusRelative": 1.2948258292047616e-06,
+    "peak": [
+     982,
+     928
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 39052.0,
+    "maxScaled": 0.002328817566912805,
+    "frobeniusRelative": 1.3509221772722679e-06,
+    "peak": [
+     180,
+     683
+    ]
+   },
+   "dalberto": {
+    "maxError": 273418.0,
+    "maxScaled": 0.016304943191390076,
+    "frobeniusRelative": 3.9379219935337795e-06,
+    "peak": [
+     445,
+     444
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 674.0,
+    "maxScaled": 2.4531954190836973e-09,
+    "frobeniusRelative": 4.043086695542396e-07,
+    "peak": [
+     723,
+     213
+    ]
+   },
+   "stationary": {
+    "maxError": 216796415.0,
+    "maxScaled": 0.0007890860120946116,
+    "frobeniusRelative": 0.06183435054721292,
+    "peak": [
+     923,
+     922
+    ]
+   },
+   "four_state": {
+    "maxError": 70055791.0,
+    "maxScaled": 0.0002549859726431527,
+    "frobeniusRelative": 0.06176370524805618,
+    "peak": [
+     139,
+     157
+    ]
+   },
+   "orthogonal": {
+    "maxError": 70245210.0,
+    "maxScaled": 0.0002556754115498106,
+    "frobeniusRelative": 0.0613993834217776,
+    "peak": [
+     942,
+     594
+    ]
+   },
+   "level_rotate": {
+    "maxError": 198414107.0,
+    "maxScaled": 0.0007221788996646626,
+    "frobeniusRelative": 0.061687088684692304,
+    "peak": [
+     360,
+     243
+    ]
+   },
+   "winograd": {
+    "maxError": 1197410983.0,
+    "maxScaled": 0.004358283587917073,
+    "frobeniusRelative": 0.5641917027951867,
+    "peak": [
+     399,
+     882
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1450565597.0,
+    "maxScaled": 0.005279704566232654,
+    "frobeniusRelative": 0.6290613037038796,
+    "peak": [
+     355,
+     900
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 683604822.0,
+    "maxScaled": 0.0024881546258070123,
+    "frobeniusRelative": 0.5952770279204099,
+    "peak": [
+     658,
+     554
+    ]
+   },
+   "dalberto": {
+    "maxError": 65059949.0,
+    "maxScaled": 0.00023680232767450888,
+    "frobeniusRelative": 0.06133489047511301,
+    "peak": [
+     921,
+     755
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 713.0,
+    "maxScaled": 2.5951458958556026e-09,
+    "frobeniusRelative": 4.037150121277236e-07,
+    "peak": [
+     289,
+     681
+    ]
+   },
+   "stationary": {
+    "maxError": 179825361.0,
+    "maxScaled": 0.000654520403323846,
+    "frobeniusRelative": 0.05621994264780074,
+    "peak": [
+     37,
+     36
+    ]
+   },
+   "four_state": {
+    "maxError": 60630824.0,
+    "maxScaled": 0.00022068139420188413,
+    "frobeniusRelative": 0.056642353717774395,
+    "peak": [
+     162,
+     181
+    ]
+   },
+   "orthogonal": {
+    "maxError": 65832723.0,
+    "maxScaled": 0.00023961503633443022,
+    "frobeniusRelative": 0.05647303251836158,
+    "peak": [
+     438,
+     187
+    ]
+   },
+   "level_rotate": {
+    "maxError": 199380943.0,
+    "maxScaled": 0.0007256979466174893,
+    "frobeniusRelative": 0.057013208028411144,
+    "peak": [
+     532,
+     910
+    ]
+   },
+   "winograd": {
+    "maxError": 1246388114.0,
+    "maxScaled": 0.004536548385259895,
+    "frobeniusRelative": 0.5638427949334921,
+    "peak": [
+     955,
+     213
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1157008235.0,
+    "maxScaled": 0.004211227450955659,
+    "frobeniusRelative": 0.5359449006798209,
+    "peak": [
+     489,
+     940
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 647310712.0,
+    "maxScaled": 0.002356052927896449,
+    "frobeniusRelative": 0.5391659392270461,
+    "peak": [
+     764,
+     335
+    ]
+   },
+   "dalberto": {
+    "maxError": 62172560.0,
+    "maxScaled": 0.0002262929367725613,
+    "frobeniusRelative": 0.056559328590055385,
+    "peak": [
+     663,
+     916
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 680.0,
+    "maxScaled": 2.4750339539716828e-09,
+    "frobeniusRelative": 4.035143836886336e-07,
+    "peak": [
+     22,
+     340
+    ]
+   },
+   "stationary": {
+    "maxError": 182821047.0,
+    "maxScaled": 0.0006654239688612542,
+    "frobeniusRelative": 0.05779088759863646,
+    "peak": [
+     608,
+     611
+    ]
+   },
+   "four_state": {
+    "maxError": 63119331.0,
+    "maxScaled": 0.00022973895202496678,
+    "frobeniusRelative": 0.05819548047083276,
+    "peak": [
+     166,
+     249
+    ]
+   },
+   "orthogonal": {
+    "maxError": 64854420.0,
+    "maxScaled": 0.00023605425230167676,
+    "frobeniusRelative": 0.0578894190905224,
+    "peak": [
+     270,
+     399
+    ]
+   },
+   "level_rotate": {
+    "maxError": 185337747.0,
+    "maxScaled": 0.0006745841423200197,
+    "frobeniusRelative": 0.058011276631552255,
+    "peak": [
+     276,
+     140
+    ]
+   },
+   "winograd": {
+    "maxError": 1268935246.0,
+    "maxScaled": 0.0046186144400608975,
+    "frobeniusRelative": 0.5256228628827672,
+    "peak": [
+     359,
+     927
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1294392402.0,
+    "maxScaled": 0.004711272271636712,
+    "frobeniusRelative": 0.5375882252264718,
+    "peak": [
+     146,
+     703
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 574668389.0,
+    "maxScaled": 0.002091652610366481,
+    "frobeniusRelative": 0.5188052415106094,
+    "peak": [
+     728,
+     871
+    ]
+   },
+   "dalberto": {
+    "maxError": 76083282.0,
+    "maxScaled": 0.00027692456805823907,
+    "frobeniusRelative": 0.057984487683607276,
+    "peak": [
+     485,
+     61
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 734.0,
+    "maxScaled": 4.3771179302314835e-05,
+    "frobeniusRelative": 4.0432138757084627e-07,
+    "peak": [
+     939,
+     972
+    ]
+   },
+   "stationary": {
+    "maxError": 45740.0,
+    "maxScaled": 0.0027276481488935703,
+    "frobeniusRelative": 1.3708379683863783e-05,
+    "peak": [
+     284,
+     287
+    ]
+   },
+   "four_state": {
+    "maxError": 15740.0,
+    "maxScaled": 0.0009386353708698031,
+    "frobeniusRelative": 1.3796710104804434e-05,
+    "peak": [
+     737,
+     735
+    ]
+   },
+   "orthogonal": {
+    "maxError": 14694.0,
+    "maxScaled": 0.0008762584586760411,
+    "frobeniusRelative": 1.3814232594471212e-05,
+    "peak": [
+     826,
+     822
+    ]
+   },
+   "level_rotate": {
+    "maxError": 50264.0,
+    "maxScaled": 0.0029974312758195543,
+    "frobeniusRelative": 1.3870559541167864e-05,
+    "peak": [
+     501,
+     111
+    ]
+   },
+   "winograd": {
+    "maxError": 236379.0,
+    "maxScaled": 0.014096168381882667,
+    "frobeniusRelative": 0.00012284690470738192,
+    "peak": [
+     1023,
+     19
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 258499.0,
+    "maxScaled": 0.015415267136878859,
+    "frobeniusRelative": 0.00012720868693149874,
+    "peak": [
+     625,
+     541
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 199048.0,
+    "maxScaled": 0.01186998051466916,
+    "frobeniusRelative": 0.00013260775883477922,
+    "peak": [
+     173,
+     684
+    ]
+   },
+   "dalberto": {
+    "maxError": 14036.0,
+    "maxScaled": 0.0008370194450780531,
+    "frobeniusRelative": 1.3792900306063847e-05,
+    "peak": [
+     176,
+     264
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 666.0,
+    "maxScaled": 3.971608367212763e-05,
+    "frobeniusRelative": 4.034791508461003e-07,
+    "peak": [
+     454,
+     929
+    ]
+   },
+   "stationary": {
+    "maxError": 47428.0,
+    "maxScaled": 0.002828309934537041,
+    "frobeniusRelative": 1.3725457904516747e-05,
+    "peak": [
+     637,
+     639
+    ]
+   },
+   "four_state": {
+    "maxError": 15061.0,
+    "maxScaled": 0.0008981440483271985,
+    "frobeniusRelative": 1.3710725214715577e-05,
+    "peak": [
+     452,
+     349
+    ]
+   },
+   "orthogonal": {
+    "maxError": 15325.0,
+    "maxScaled": 0.0009138873607738077,
+    "frobeniusRelative": 1.3767243612405262e-05,
+    "peak": [
+     496,
+     101
+    ]
+   },
+   "level_rotate": {
+    "maxError": 45472.0,
+    "maxScaled": 0.002711666301409891,
+    "frobeniusRelative": 1.3739024897122484e-05,
+    "peak": [
+     44,
+     437
+    ]
+   },
+   "winograd": {
+    "maxError": 290044.0,
+    "maxScaled": 0.01729641407297085,
+    "frobeniusRelative": 0.00012456396707239773,
+    "peak": [
+     955,
+     110
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 267615.0,
+    "maxScaled": 0.015958888486361015,
+    "frobeniusRelative": 0.00012074876871274251,
+    "peak": [
+     1011,
+     693
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 147198.0,
+    "maxScaled": 0.008777970096651416,
+    "frobeniusRelative": 0.0001304381503015655,
+    "peak": [
+     657,
+     583
+    ]
+   },
+   "dalberto": {
+    "maxError": 16274.0,
+    "maxScaled": 0.0009704797983186262,
+    "frobeniusRelative": 1.3715981622339836e-05,
+    "peak": [
+     301,
+     292
+    ]
+   }
+  }
+ },
+ {
+  "depth": 8,
+  "n": 1024,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 683.0,
+    "maxScaled": 4.072985757967443e-05,
+    "frobeniusRelative": 4.0410002936922883e-07,
+    "peak": [
+     776,
+     424
+    ]
+   },
+   "stationary": {
+    "maxError": 41721.0,
+    "maxScaled": 0.002487980070397653,
+    "frobeniusRelative": 1.3778270261134204e-05,
+    "peak": [
+     260,
+     263
+    ]
+   },
+   "four_state": {
+    "maxError": 14632.0,
+    "maxScaled": 0.0008725611656014586,
+    "frobeniusRelative": 1.3809291652147182e-05,
+    "peak": [
+     259,
+     377
+    ]
+   },
+   "orthogonal": {
+    "maxError": 15253.0,
+    "maxScaled": 0.0009095937301065506,
+    "frobeniusRelative": 1.3725156116468374e-05,
+    "peak": [
+     521,
+     686
+    ]
+   },
+   "level_rotate": {
+    "maxError": 41489.0,
+    "maxScaled": 0.002474145038247602,
+    "frobeniusRelative": 1.3684293861711272e-05,
+    "peak": [
+     381,
+     231
+    ]
+   },
+   "winograd": {
+    "maxError": 298262.0,
+    "maxScaled": 0.017786484306630827,
+    "frobeniusRelative": 0.00012469303198931367,
+    "peak": [
+     1021,
+     866
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 296813.0,
+    "maxScaled": 0.01770007498945228,
+    "frobeniusRelative": 0.00011928069275946056,
+    "peak": [
+     527,
+     554
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 135053.0,
+    "maxScaled": 0.008053718090348126,
+    "frobeniusRelative": 0.00012688218185803144,
+    "peak": [
+     910,
+     870
+    ]
+   },
+   "dalberto": {
+    "maxError": 14730.0,
+    "maxScaled": 0.0008784052740096696,
+    "frobeniusRelative": 1.37935597897852e-05,
+    "peak": [
+     880,
+     1003
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2.0,
+    "maxScaled": 1.1915110319921308e-07,
+    "frobeniusRelative": 2.295352149380991e-07,
+    "peak": [
+     156,
+     1460
+    ]
+   },
+   "stationary": {
+    "maxError": 92235.0,
+    "maxScaled": 0.0054949510017897095,
+    "frobeniusRelative": 0.024020900913799922,
+    "peak": [
+     97,
+     98
+    ]
+   },
+   "four_state": {
+    "maxError": 23237.0,
+    "maxScaled": 0.001384357092520057,
+    "frobeniusRelative": 0.024083750499598093,
+    "peak": [
+     366,
+     101
+    ]
+   },
+   "orthogonal": {
+    "maxError": 23790.0,
+    "maxScaled": 0.0014173023725546395,
+    "frobeniusRelative": 0.02410068239293208,
+    "peak": [
+     541,
+     746
+    ]
+   },
+   "level_rotate": {
+    "maxError": 80326.0,
+    "maxScaled": 0.004785465757789995,
+    "frobeniusRelative": 0.024009444132867094,
+    "peak": [
+     846,
+     124
+    ]
+   },
+   "winograd": {
+    "maxError": 628903.0,
+    "maxScaled": 0.03746724312764735,
+    "frobeniusRelative": 0.287251661177182,
+    "peak": [
+     1659,
+     997
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 721303.0,
+    "maxScaled": 0.042972024095451,
+    "frobeniusRelative": 0.31828477940743904,
+    "peak": [
+     1176,
+     1110
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 307455.0,
+    "maxScaled": 0.01831680121705703,
+    "frobeniusRelative": 0.29360561887885983,
+    "peak": [
+     1440,
+     1450
+    ]
+   },
+   "dalberto": {
+    "maxError": 22438.0,
+    "maxScaled": 0.0013367562267919716,
+    "frobeniusRelative": 0.02406293681368515,
+    "peak": [
+     1377,
+     1956
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2.0,
+    "maxScaled": 1.1915110319921308e-07,
+    "frobeniusRelative": 2.2981456849433665e-07,
+    "peak": [
+     996,
+     1812
+    ]
+   },
+   "stationary": {
+    "maxError": 86092.0,
+    "maxScaled": 0.005128978388313326,
+    "frobeniusRelative": 0.02403663620701376,
+    "peak": [
+     1172,
+     1175
+    ]
+   },
+   "four_state": {
+    "maxError": 24358.0,
+    "maxScaled": 0.001451141285863216,
+    "frobeniusRelative": 0.024093100636760286,
+    "peak": [
+     232,
+     295
+    ]
+   },
+   "orthogonal": {
+    "maxError": 22566.0,
+    "maxScaled": 0.0013443818973967211,
+    "frobeniusRelative": 0.024068907362235145,
+    "peak": [
+     1337,
+     1048
+    ]
+   },
+   "level_rotate": {
+    "maxError": 83779.0,
+    "maxScaled": 0.004991180137463436,
+    "frobeniusRelative": 0.024156166971963256,
+    "peak": [
+     1276,
+     1999
+    ]
+   },
+   "winograd": {
+    "maxError": 686908.0,
+    "maxScaled": 0.04092292299818253,
+    "frobeniusRelative": 0.29412545290657766,
+    "peak": [
+     1654,
+     1480
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 703868.0,
+    "maxScaled": 0.04193332435331185,
+    "frobeniusRelative": 0.30484663111362664,
+    "peak": [
+     94,
+     1494
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 332911.0,
+    "maxScaled": 0.019833356458576614,
+    "frobeniusRelative": 0.295251129032224,
+    "peak": [
+     1412,
+     617
+    ]
+   },
+   "dalberto": {
+    "maxError": 22690.0,
+    "maxScaled": 0.0013517692657950724,
+    "frobeniusRelative": 0.024092008102132682,
+    "peak": [
+     360,
+     159
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2.0,
+    "maxScaled": 1.1915110319921308e-07,
+    "frobeniusRelative": 2.3590144940355662e-07,
+    "peak": [
+     463,
+     300
+    ]
+   },
+   "stationary": {
+    "maxError": 106247.0,
+    "maxScaled": 0.006329723630803396,
+    "frobeniusRelative": 0.02404347073475632,
+    "peak": [
+     444,
+     446
+    ]
+   },
+   "four_state": {
+    "maxError": 25349.0,
+    "maxScaled": 0.0015101806574984262,
+    "frobeniusRelative": 0.024145559983915023,
+    "peak": [
+     242,
+     18
+    ]
+   },
+   "orthogonal": {
+    "maxError": 21930.0,
+    "maxScaled": 0.0013064918465793714,
+    "frobeniusRelative": 0.0240842786671986,
+    "peak": [
+     601,
+     738
+    ]
+   },
+   "level_rotate": {
+    "maxError": 94199.0,
+    "maxScaled": 0.005611957385131336,
+    "frobeniusRelative": 0.023955338609638475,
+    "peak": [
+     1466,
+     1673
+    ]
+   },
+   "winograd": {
+    "maxError": 541456.0,
+    "maxScaled": 0.03225753986691656,
+    "frobeniusRelative": 0.27109386307497596,
+    "peak": [
+     950,
+     1898
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 737240.0,
+    "maxScaled": 0.04392147966129392,
+    "frobeniusRelative": 0.3063805312060641,
+    "peak": [
+     1654,
+     2042
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 318575.0,
+    "maxScaled": 0.018979281350844653,
+    "frobeniusRelative": 0.3051654367897949,
+    "peak": [
+     905,
+     1746
+    ]
+   },
+   "dalberto": {
+    "maxError": 22441.0,
+    "maxScaled": 0.0013369349534467704,
+    "frobeniusRelative": 0.024037573214067944,
+    "peak": [
+     1077,
+     1933
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 8933.0,
+    "maxScaled": 0.0005327083715362103,
+    "frobeniusRelative": 1.9349145121321878e-07,
+    "peak": [
+     1832,
+     1103
+    ]
+   },
+   "stationary": {
+    "maxError": 2090470.0,
+    "maxScaled": 0.12466258473584481,
+    "frobeniusRelative": 6.679643446129731e-06,
+    "peak": [
+     952,
+     953
+    ]
+   },
+   "four_state": {
+    "maxError": 1855974.0,
+    "maxScaled": 0.11067870672266276,
+    "frobeniusRelative": 6.692870243164064e-06,
+    "peak": [
+     952,
+     953
+    ]
+   },
+   "orthogonal": {
+    "maxError": 647227.0,
+    "maxScaled": 0.03859657910939962,
+    "frobeniusRelative": 6.75200230632439e-06,
+    "peak": [
+     1493,
+     1494
+    ]
+   },
+   "level_rotate": {
+    "maxError": 2343039.0,
+    "maxScaled": 0.13972422368026763,
+    "frobeniusRelative": 7.222760003546258e-06,
+    "peak": [
+     111,
+     863
+    ]
+   },
+   "winograd": {
+    "maxError": 292584.0,
+    "maxScaled": 0.017447883821510194,
+    "frobeniusRelative": 2.4863250226745124e-06,
+    "peak": [
+     1651,
+     1983
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 296316.0,
+    "maxScaled": 0.01767043701109635,
+    "frobeniusRelative": 2.3862073623875175e-06,
+    "peak": [
+     1287,
+     1473
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 151402.0,
+    "maxScaled": 0.009028670420611812,
+    "frobeniusRelative": 2.5147018323955764e-06,
+    "peak": [
+     1350,
+     1365
+    ]
+   },
+   "dalberto": {
+    "maxError": 1022084.0,
+    "maxScaled": 0.060950711207121464,
+    "frobeniusRelative": 6.698197619294085e-06,
+    "peak": [
+     666,
+     664
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 8857.0,
+    "maxScaled": 0.0005281762058318835,
+    "frobeniusRelative": 1.9346477537476538e-07,
+    "peak": [
+     72,
+     32
+    ]
+   },
+   "stationary": {
+    "maxError": 2185550.0,
+    "maxScaled": 0.1303325625669948,
+    "frobeniusRelative": 6.676704956511765e-06,
+    "peak": [
+     1325,
+     1325
+    ]
+   },
+   "four_state": {
+    "maxError": 2040530.0,
+    "maxScaled": 0.12168447479802791,
+    "frobeniusRelative": 6.6855909424815225e-06,
+    "peak": [
+     301,
+     301
+    ]
+   },
+   "orthogonal": {
+    "maxError": 680988.0,
+    "maxScaled": 0.0406098744560283,
+    "frobeniusRelative": 6.6656178363665045e-06,
+    "peak": [
+     246,
+     245
+    ]
+   },
+   "level_rotate": {
+    "maxError": 2277636.0,
+    "maxScaled": 0.135823996922898,
+    "frobeniusRelative": 7.158914454859505e-06,
+    "peak": [
+     1446,
+     1686
+    ]
+   },
+   "winograd": {
+    "maxError": 310309.0,
+    "maxScaled": 0.018504892204525905,
+    "frobeniusRelative": 2.6816080260413835e-06,
+    "peak": [
+     2029,
+     498
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 286704.0,
+    "maxScaled": 0.01709723731701754,
+    "frobeniusRelative": 2.487472363329534e-06,
+    "peak": [
+     1091,
+     140
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 144016.0,
+    "maxScaled": 0.008588215474662361,
+    "frobeniusRelative": 2.524533373362689e-06,
+    "peak": [
+     1347,
+     653
+    ]
+   },
+   "dalberto": {
+    "maxError": 906271.0,
+    "maxScaled": 0.05404434664507925,
+    "frobeniusRelative": 6.743505842693498e-06,
+    "peak": [
+     547,
+     547
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 9495.0,
+    "maxScaled": 0.0005662225442445223,
+    "frobeniusRelative": 1.9335667509031067e-07,
+    "peak": [
+     1469,
+     632
+    ]
+   },
+   "stationary": {
+    "maxError": 2030423.0,
+    "maxScaled": 0.12108175639311171,
+    "frobeniusRelative": 6.357329964349706e-06,
+    "peak": [
+     649,
+     648
+    ]
+   },
+   "four_state": {
+    "maxError": 1837911.0,
+    "maxScaled": 0.10960154212901466,
+    "frobeniusRelative": 6.368324060660167e-06,
+    "peak": [
+     649,
+     648
+    ]
+   },
+   "orthogonal": {
+    "maxError": 546197.0,
+    "maxScaled": 0.03257178041060825,
+    "frobeniusRelative": 6.7305371954924155e-06,
+    "peak": [
+     1004,
+     1000
+    ]
+   },
+   "level_rotate": {
+    "maxError": 2549434.0,
+    "maxScaled": 0.15203233342427483,
+    "frobeniusRelative": 6.794937739655511e-06,
+    "peak": [
+     497,
+     704
+    ]
+   },
+   "winograd": {
+    "maxError": 337081.0,
+    "maxScaled": 0.020101407207634314,
+    "frobeniusRelative": 2.6033655180938767e-06,
+    "peak": [
+     1009,
+     1774
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 334085.0,
+    "maxScaled": 0.019922744464869007,
+    "frobeniusRelative": 2.5173600798550014e-06,
+    "peak": [
+     1621,
+     1809
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 159445.0,
+    "maxScaled": 0.009508304746399984,
+    "frobeniusRelative": 2.6292610814932e-06,
+    "peak": [
+     1449,
+     1109
+    ]
+   },
+   "dalberto": {
+    "maxError": 821195.0,
+    "maxScaled": 0.04897094494164091,
+    "frobeniusRelative": 6.7053049559145934e-06,
+    "peak": [
+     288,
+     289
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 887.0,
+    "maxScaled": 3.2284634076071807e-09,
+    "frobeniusRelative": 4.179933215229617e-07,
+    "peak": [
+     2006,
+     958
+    ]
+   },
+   "stationary": {
+    "maxError": 713826737.0,
+    "maxScaled": 0.002598155016658551,
+    "frobeniusRelative": 0.11734244192688806,
+    "peak": [
+     416,
+     417
+    ]
+   },
+   "four_state": {
+    "maxError": 204919319.0,
+    "maxScaled": 0.0007458562828672862,
+    "frobeniusRelative": 0.11730172321440754,
+    "peak": [
+     269,
+     315
+    ]
+   },
+   "orthogonal": {
+    "maxError": 186916705.0,
+    "maxScaled": 0.0006803311638816303,
+    "frobeniusRelative": 0.11743636910953552,
+    "peak": [
+     419,
+     526
+    ]
+   },
+   "level_rotate": {
+    "maxError": 722107091.0,
+    "maxScaled": 0.002628293483277529,
+    "frobeniusRelative": 0.11636338893969332,
+    "peak": [
+     1167,
+     1983
+    ]
+   },
+   "winograd": {
+    "maxError": 5277576293.0,
+    "maxScaled": 0.019209088999780893,
+    "frobeniusRelative": 1.3526668641720223,
+    "peak": [
+     887,
+     1978
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 5295131934.0,
+    "maxScaled": 0.0192729872461908,
+    "frobeniusRelative": 1.3968696195900479,
+    "peak": [
+     97,
+     1143
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2604043023.0,
+    "maxScaled": 0.009478080734600094,
+    "frobeniusRelative": 1.4698801998596949,
+    "peak": [
+     290,
+     1439
+    ]
+   },
+   "dalberto": {
+    "maxError": 198137899.0,
+    "maxScaled": 0.0007211735699906058,
+    "frobeniusRelative": 0.11761054467776812,
+    "peak": [
+     777,
+     410
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 938.0,
+    "maxScaled": 3.414090954155057e-09,
+    "frobeniusRelative": 4.1811903624437534e-07,
+    "peak": [
+     1506,
+     661
+    ]
+   },
+   "stationary": {
+    "maxError": 724760142.0,
+    "maxScaled": 0.00263794994108138,
+    "frobeniusRelative": 0.11647496431396404,
+    "peak": [
+     466,
+     465
+    ]
+   },
+   "four_state": {
+    "maxError": 196222578.0,
+    "maxScaled": 0.0007142022692439073,
+    "frobeniusRelative": 0.11621237804266214,
+    "peak": [
+     101,
+     134
+    ]
+   },
+   "orthogonal": {
+    "maxError": 194800477.0,
+    "maxScaled": 0.0007090261688601175,
+    "frobeniusRelative": 0.11661886172900113,
+    "peak": [
+     756,
+     9
+    ]
+   },
+   "level_rotate": {
+    "maxError": 739817379.0,
+    "maxScaled": 0.0026927546070049076,
+    "frobeniusRelative": 0.1157022617288262,
+    "peak": [
+     1124,
+     1877
+    ]
+   },
+   "winograd": {
+    "maxError": 4921620991.0,
+    "maxScaled": 0.017913498619565826,
+    "frobeniusRelative": 1.319883925823129,
+    "peak": [
+     958,
+     1495
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 5191922061.0,
+    "maxScaled": 0.018897328510808293,
+    "frobeniusRelative": 1.4688089742214427,
+    "peak": [
+     366,
+     1382
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2661623925.0,
+    "maxScaled": 0.009687661157468205,
+    "frobeniusRelative": 1.41152145967784,
+    "peak": [
+     416,
+     1224
+    ]
+   },
+   "dalberto": {
+    "maxError": 181706845.0,
+    "maxScaled": 0.0006613685456530438,
+    "frobeniusRelative": 0.11640341346892151,
+    "peak": [
+     382,
+     935
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 909.0,
+    "maxScaled": 3.3085380355297937e-09,
+    "frobeniusRelative": 4.1813055792148975e-07,
+    "peak": [
+     236,
+     703
+    ]
+   },
+   "stationary": {
+    "maxError": 741812243.0,
+    "maxScaled": 0.002700015424848372,
+    "frobeniusRelative": 0.11551948084064972,
+    "peak": [
+     1250,
+     1249
+    ]
+   },
+   "four_state": {
+    "maxError": 190182726.0,
+    "maxScaled": 0.0006922186828071959,
+    "frobeniusRelative": 0.11584106449665169,
+    "peak": [
+     1791,
+     1234
+    ]
+   },
+   "orthogonal": {
+    "maxError": 186663329.0,
+    "maxScaled": 0.000679408937112334,
+    "frobeniusRelative": 0.11532150376433388,
+    "peak": [
+     1327,
+     1886
+    ]
+   },
+   "level_rotate": {
+    "maxError": 734143683.0,
+    "maxScaled": 0.0026721037389982705,
+    "frobeniusRelative": 0.1160361468901651,
+    "peak": [
+     1501,
+     1775
+    ]
+   },
+   "winograd": {
+    "maxError": 5654024574.0,
+    "maxScaled": 0.020579268819471,
+    "frobeniusRelative": 1.4928995446680113,
+    "peak": [
+     2046,
+     1896
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 5840742059.0,
+    "maxScaled": 0.02125887487119923,
+    "frobeniusRelative": 1.513818954016053,
+    "peak": [
+     1980,
+     1362
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2511251839.0,
+    "maxScaled": 0.009140343483086516,
+    "frobeniusRelative": 1.4476491337457038,
+    "peak": [
+     336,
+     1449
+    ]
+   },
+   "dalberto": {
+    "maxError": 195913683.0,
+    "maxScaled": 0.0007130779668715366,
+    "frobeniusRelative": 0.11562175154525856,
+    "peak": [
+     1326,
+     1464
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1045.0,
+    "maxScaled": 6.231727843449456e-05,
+    "frobeniusRelative": 4.182151503123036e-07,
+    "peak": [
+     1736,
+     841
+    ]
+   },
+   "stationary": {
+    "maxError": 164514.0,
+    "maxScaled": 0.009810588272126733,
+    "frobeniusRelative": 2.7536491772748715e-05,
+    "peak": [
+     816,
+     816
+    ]
+   },
+   "four_state": {
+    "maxError": 44847.0,
+    "maxScaled": 0.0026743952018677295,
+    "frobeniusRelative": 2.75617176670836e-05,
+    "peak": [
+     982,
+     959
+    ]
+   },
+   "orthogonal": {
+    "maxError": 44793.0,
+    "maxScaled": 0.0026711749788672864,
+    "frobeniusRelative": 2.756154582608859e-05,
+    "peak": [
+     1785,
+     1258
+    ]
+   },
+   "level_rotate": {
+    "maxError": 167105.0,
+    "maxScaled": 0.00996509934238872,
+    "frobeniusRelative": 2.7528181141869053e-05,
+    "peak": [
+     1210,
+     1931
+    ]
+   },
+   "winograd": {
+    "maxError": 1202520.0,
+    "maxScaled": 0.07171078819430468,
+    "frobeniusRelative": 0.00033666165759916266,
+    "peak": [
+     700,
+     1496
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1209931.0,
+    "maxScaled": 0.07215273398423581,
+    "frobeniusRelative": 0.00033792476570284274,
+    "peak": [
+     769,
+     1871
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 558562.0,
+    "maxScaled": 0.03330915184395038,
+    "frobeniusRelative": 0.00033450312656047157,
+    "peak": [
+     7,
+     1371
+    ]
+   },
+   "dalberto": {
+    "maxError": 41405.0,
+    "maxScaled": 0.0024691358024691358,
+    "frobeniusRelative": 2.7531461743777624e-05,
+    "peak": [
+     340,
+     920
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1046.0,
+    "maxScaled": 6.237691219376201e-05,
+    "frobeniusRelative": 4.184265272613739e-07,
+    "peak": [
+     200,
+     1762
+    ]
+   },
+   "stationary": {
+    "maxError": 158244.0,
+    "maxScaled": 0.009436684601519767,
+    "frobeniusRelative": 2.7521069324228964e-05,
+    "peak": [
+     1096,
+     1098
+    ]
+   },
+   "four_state": {
+    "maxError": 47078.0,
+    "maxScaled": 0.00280743811879343,
+    "frobeniusRelative": 2.76115580472012e-05,
+    "peak": [
+     474,
+     370
+    ]
+   },
+   "orthogonal": {
+    "maxError": 45088.0,
+    "maxScaled": 0.002688766937851187,
+    "frobeniusRelative": 2.757412897494064e-05,
+    "peak": [
+     613,
+     824
+    ]
+   },
+   "level_rotate": {
+    "maxError": 177538.0,
+    "maxScaled": 0.010587258352826118,
+    "frobeniusRelative": 2.7661418437650897e-05,
+    "peak": [
+     431,
+     669
+    ]
+   },
+   "winograd": {
+    "maxError": 1277929.0,
+    "maxScaled": 0.07620771034690449,
+    "frobeniusRelative": 0.00034616090265319197,
+    "peak": [
+     253,
+     1865
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1209196.0,
+    "maxScaled": 0.07210890317117423,
+    "frobeniusRelative": 0.00031555230754344544,
+    "peak": [
+     1134,
+     435
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 581750.0,
+    "maxScaled": 0.03469193945384422,
+    "frobeniusRelative": 0.0003381835473028368,
+    "peak": [
+     403,
+     1198
+    ]
+   },
+   "dalberto": {
+    "maxError": 52276.0,
+    "maxScaled": 0.0031174143994656817,
+    "frobeniusRelative": 2.757185566225677e-05,
+    "peak": [
+     996,
+     900
+    ]
+   }
+  }
+ },
+ {
+  "depth": 9,
+  "n": 2048,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 942.0,
+    "maxScaled": 5.617500122994628e-05,
+    "frobeniusRelative": 4.181796482615268e-07,
+    "peak": [
+     551,
+     626
+    ]
+   },
+   "stationary": {
+    "maxError": 165097.0,
+    "maxScaled": 0.009845354753779663,
+    "frobeniusRelative": 2.7503400976799708e-05,
+    "peak": [
+     639,
+     637
+    ]
+   },
+   "four_state": {
+    "maxError": 48150.0,
+    "maxScaled": 0.0028713655087281463,
+    "frobeniusRelative": 2.753142473282223e-05,
+    "peak": [
+     279,
+     395
+    ]
+   },
+   "orthogonal": {
+    "maxError": 45394.0,
+    "maxScaled": 0.0027070148681870294,
+    "frobeniusRelative": 2.748535869838491e-05,
+    "peak": [
+     517,
+     111
+    ]
+   },
+   "level_rotate": {
+    "maxError": 173852.0,
+    "maxScaled": 0.010367448316166265,
+    "frobeniusRelative": 2.7554675086976278e-05,
+    "peak": [
+     1555,
+     1313
+    ]
+   },
+   "winograd": {
+    "maxError": 1348715.0,
+    "maxScaled": 0.08042894563041084,
+    "frobeniusRelative": 0.00034165198877870854,
+    "peak": [
+     1497,
+     1902
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1092061.0,
+    "maxScaled": 0.06512370277938044,
+    "frobeniusRelative": 0.000316731561485061,
+    "peak": [
+     1767,
+     1287
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 532190.0,
+    "maxScaled": 0.03173649034454895,
+    "frobeniusRelative": 0.00033679418046102727,
+    "peak": [
+     469,
+     1426
+    ]
+   },
+   "dalberto": {
+    "maxError": 48303.0,
+    "maxScaled": 0.0028804894738960673,
+    "frobeniusRelative": 2.7546094234641564e-05,
+    "peak": [
+     1172,
+     1194
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2.0,
+    "maxScaled": 1.1915110319921308e-07,
+    "frobeniusRelative": 2.428386284992297e-07,
+    "peak": [
+     235,
+     2131
+    ]
+   },
+   "stationary": {
+    "maxError": 308957.0,
+    "maxScaled": 0.018406283695559637,
+    "frobeniusRelative": 0.048234042134705495,
+    "peak": [
+     3605,
+     3605
+    ]
+   },
+   "four_state": {
+    "maxError": 72290.0,
+    "maxScaled": 0.0043067166251355565,
+    "frobeniusRelative": 0.04826875993712004,
+    "peak": [
+     1730,
+     1847
+    ]
+   },
+   "orthogonal": {
+    "maxError": 71337.0,
+    "maxScaled": 0.004249941124461132,
+    "frobeniusRelative": 0.04835765175663511,
+    "peak": [
+     2466,
+     3697
+    ]
+   },
+   "level_rotate": {
+    "maxError": 303077.0,
+    "maxScaled": 0.01805597945215395,
+    "frobeniusRelative": 0.04829045670715232,
+    "peak": [
+     1299,
+     885
+    ]
+   },
+   "winograd": {
+    "maxError": 3154857.0,
+    "maxScaled": 0.18795234599287988,
+    "frobeniusRelative": 0.761247758037972,
+    "peak": [
+     3921,
+     3054
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 2874477.0,
+    "maxScaled": 0.1712485528353822,
+    "frobeniusRelative": 0.7674474784111593,
+    "peak": [
+     4045,
+     1769
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 1237793.0,
+    "maxScaled": 0.07374220074113177,
+    "frobeniusRelative": 0.7930790984685157,
+    "peak": [
+     2583,
+     2985
+    ]
+   },
+   "dalberto": {
+    "maxError": 68590.0,
+    "maxScaled": 0.004086287084217013,
+    "frobeniusRelative": 0.04828227306654251,
+    "peak": [
+     169,
+     1913
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2.0,
+    "maxScaled": 1.1915110319921308e-07,
+    "frobeniusRelative": 2.430391910526715e-07,
+    "peak": [
+     92,
+     1218
+    ]
+   },
+   "stationary": {
+    "maxError": 321698.0,
+    "maxScaled": 0.019165335798490224,
+    "frobeniusRelative": 0.048325255072894015,
+    "peak": [
+     3865,
+     3866
+    ]
+   },
+   "four_state": {
+    "maxError": 73432.0,
+    "maxScaled": 0.004374751905062308,
+    "frobeniusRelative": 0.04822766715074697,
+    "peak": [
+     686,
+     679
+    ]
+   },
+   "orthogonal": {
+    "maxError": 65232.0,
+    "maxScaled": 0.0038862323819455337,
+    "frobeniusRelative": 0.04814797319993348,
+    "peak": [
+     2075,
+     2324
+    ]
+   },
+   "level_rotate": {
+    "maxError": 314241.0,
+    "maxScaled": 0.01872108091021196,
+    "frobeniusRelative": 0.048290502854037805,
+    "peak": [
+     2172,
+     3610
+    ]
+   },
+   "winograd": {
+    "maxError": 3453116.0,
+    "maxScaled": 0.20572129043742693,
+    "frobeniusRelative": 0.8300783431331531,
+    "peak": [
+     3943,
+     924
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 2720688.0,
+    "maxScaled": 0.16208648833043032,
+    "frobeniusRelative": 0.7739233903472134,
+    "peak": [
+     3273,
+     1427
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 1373821.0,
+    "maxScaled": 0.08184614387412306,
+    "frobeniusRelative": 0.7882938047084322,
+    "peak": [
+     2972,
+     2911
+    ]
+   },
+   "dalberto": {
+    "maxError": 66175.0,
+    "maxScaled": 0.003942412127103963,
+    "frobeniusRelative": 0.048120715027197634,
+    "peak": [
+     1536,
+     1295
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "cancellation",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 2.0,
+    "maxScaled": 1.1915110319921308e-07,
+    "frobeniusRelative": 2.434625214993435e-07,
+    "peak": [
+     30,
+     3659
+    ]
+   },
+   "stationary": {
+    "maxError": 357093.0,
+    "maxScaled": 0.021274012447358298,
+    "frobeniusRelative": 0.04824554670620887,
+    "peak": [
+     2028,
+     2029
+    ]
+   },
+   "four_state": {
+    "maxError": 73673.0,
+    "maxScaled": 0.004389109612997813,
+    "frobeniusRelative": 0.04821463755962616,
+    "peak": [
+     1138,
+     1451
+    ]
+   },
+   "orthogonal": {
+    "maxError": 69096.0,
+    "maxScaled": 0.004116432313326413,
+    "frobeniusRelative": 0.04808907056244092,
+    "peak": [
+     3453,
+     4085
+    ]
+   },
+   "level_rotate": {
+    "maxError": 342857.0,
+    "maxScaled": 0.0204258948947863,
+    "frobeniusRelative": 0.048307597608653864,
+    "peak": [
+     3151,
+     2602
+    ]
+   },
+   "winograd": {
+    "maxError": 3058677.0,
+    "maxScaled": 0.18222236944002973,
+    "frobeniusRelative": 0.8006414100525608,
+    "peak": [
+     2930,
+     3261
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 2902814.0,
+    "maxScaled": 0.17293674524106026,
+    "frobeniusRelative": 0.7326028317946134,
+    "peak": [
+     3916,
+     3736
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 1281754.0,
+    "maxScaled": 0.07636120156500208,
+    "frobeniusRelative": 0.8019666620163989,
+    "peak": [
+     158,
+     3674
+    ]
+   },
+   "dalberto": {
+    "maxError": 71445.0,
+    "maxScaled": 0.004256375284033889,
+    "frobeniusRelative": 0.04810335263331615,
+    "peak": [
+     1175,
+     1291
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 14293.0,
+    "maxScaled": 0.0008523453212097901,
+    "frobeniusRelative": 1.5059358003666384e-07,
+    "peak": [
+     2606,
+     1393
+    ]
+   },
+   "stationary": {
+    "maxError": 9262549.0,
+    "maxScaled": 0.5523606172690422,
+    "frobeniusRelative": 1.1309415186325352e-05,
+    "peak": [
+     3026,
+     3027
+    ]
+   },
+   "four_state": {
+    "maxError": 8471093.0,
+    "maxScaled": 0.5051631206942562,
+    "frobeniusRelative": 1.13197747554473e-05,
+    "peak": [
+     2054,
+     2053
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2598003.0,
+    "maxScaled": 0.15492868547813604,
+    "frobeniusRelative": 1.1659433686861933e-05,
+    "peak": [
+     3834,
+     3832
+    ]
+   },
+   "level_rotate": {
+    "maxError": 9892272.0,
+    "maxScaled": 0.5899133670562242,
+    "frobeniusRelative": 1.1603728999337422e-05,
+    "peak": [
+     1891,
+     263
+    ]
+   },
+   "winograd": {
+    "maxError": 1471046.0,
+    "maxScaled": 0.08772400303535835,
+    "frobeniusRelative": 4.6274907115624045e-06,
+    "peak": [
+     4095,
+     809
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1419902.0,
+    "maxScaled": 0.08467409405138343,
+    "frobeniusRelative": 4.720244705774375e-06,
+    "peak": [
+     3546,
+     1762
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 581531.0,
+    "maxScaled": 0.03467887966056464,
+    "frobeniusRelative": 4.65454857160695e-06,
+    "peak": [
+     672,
+     2600
+    ]
+   },
+   "dalberto": {
+    "maxError": 3776251.0,
+    "maxScaled": 0.22519204306750093,
+    "frobeniusRelative": 1.1524781715895913e-05,
+    "peak": [
+     468,
+     468
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 13437.0,
+    "maxScaled": 0.0008012988232768452,
+    "frobeniusRelative": 1.5052768835996197e-07,
+    "peak": [
+     218,
+     209
+    ]
+   },
+   "stationary": {
+    "maxError": 9334786.0,
+    "maxScaled": 0.5566683811372456,
+    "frobeniusRelative": 1.1564370293376458e-05,
+    "peak": [
+     3668,
+     3671
+    ]
+   },
+   "four_state": {
+    "maxError": 9232463.0,
+    "maxScaled": 0.5505664759877215,
+    "frobeniusRelative": 1.1557593164462453e-05,
+    "peak": [
+     809,
+     811
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2226243.0,
+    "maxScaled": 0.1327592391328655,
+    "frobeniusRelative": 1.1613003380311299e-05,
+    "peak": [
+     4073,
+     4041
+    ]
+   },
+   "level_rotate": {
+    "maxError": 9476410.0,
+    "maxScaled": 0.5651139526597402,
+    "frobeniusRelative": 1.133794924432513e-05,
+    "peak": [
+     3480,
+     3068
+    ]
+   },
+   "winograd": {
+    "maxError": 1569273.0,
+    "maxScaled": 0.09358164830692303,
+    "frobeniusRelative": 4.885510419646352e-06,
+    "peak": [
+     3581,
+     3965
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1382963.0,
+    "maxScaled": 0.08247128261780276,
+    "frobeniusRelative": 4.830958199235725e-06,
+    "peak": [
+     202,
+     3040
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 578033.0,
+    "maxScaled": 0.03447028077064707,
+    "frobeniusRelative": 4.724669015039679e-06,
+    "peak": [
+     2728,
+     3416
+    ]
+   },
+   "dalberto": {
+    "maxError": 3625093.0,
+    "maxScaled": 0.2161779232841504,
+    "frobeniusRelative": 1.1641765118614542e-05,
+    "peak": [
+     3907,
+     3906
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "positive",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 13810.0,
+    "maxScaled": 0.0008235422154836074,
+    "frobeniusRelative": 1.5058050246277074e-07,
+    "peak": [
+     3497,
+     2928
+    ]
+   },
+   "stationary": {
+    "maxError": 8168195.0,
+    "maxScaled": 0.48710017427966146,
+    "frobeniusRelative": 1.1265218599903136e-05,
+    "peak": [
+     611,
+     609
+    ]
+   },
+   "four_state": {
+    "maxError": 7534576.0,
+    "maxScaled": 0.44931509136637343,
+    "frobeniusRelative": 1.1208401451957694e-05,
+    "peak": [
+     1403,
+     1400
+    ]
+   },
+   "orthogonal": {
+    "maxError": 2737178.0,
+    "maxScaled": 0.16322821392418463,
+    "frobeniusRelative": 1.1603523490120539e-05,
+    "peak": [
+     2974,
+     2972
+    ]
+   },
+   "level_rotate": {
+    "maxError": 8720774.0,
+    "maxScaled": 0.5200525373419146,
+    "frobeniusRelative": 1.1100130749117347e-05,
+    "peak": [
+     3942,
+     2307
+    ]
+   },
+   "winograd": {
+    "maxError": 1493642.0,
+    "maxScaled": 0.08907148745976584,
+    "frobeniusRelative": 4.948633079228995e-06,
+    "peak": [
+     3744,
+     991
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 1412489.0,
+    "maxScaled": 0.08423202899393376,
+    "frobeniusRelative": 4.5635747609453165e-06,
+    "peak": [
+     3246,
+     1591
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 576011.0,
+    "maxScaled": 0.034349701309408266,
+    "frobeniusRelative": 4.693557879086988e-06,
+    "peak": [
+     2849,
+     1237
+    ]
+   },
+   "dalberto": {
+    "maxError": 3967185.0,
+    "maxScaled": 0.23657815525947395,
+    "frobeniusRelative": 1.1665746242935231e-05,
+    "peak": [
+     505,
+     505
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1185.0,
+    "maxScaled": 4.313110640377124e-09,
+    "frobeniusRelative": 4.398017069182153e-07,
+    "peak": [
+     3927,
+     3468
+    ]
+   },
+   "stationary": {
+    "maxError": 2618502493.0,
+    "maxScaled": 0.009530709674609558,
+    "frobeniusRelative": 0.236143088281055,
+    "peak": [
+     812,
+     815
+    ]
+   },
+   "four_state": {
+    "maxError": 566824611.0,
+    "maxScaled": 0.0020631031737820458,
+    "frobeniusRelative": 0.23731444216596798,
+    "peak": [
+     27,
+     175
+    ]
+   },
+   "orthogonal": {
+    "maxError": 586254257.0,
+    "maxScaled": 0.0021338223407874135,
+    "frobeniusRelative": 0.23577925025615395,
+    "peak": [
+     2956,
+     3417
+    ]
+   },
+   "level_rotate": {
+    "maxError": 2599116602.0,
+    "maxScaled": 0.00946014976511986,
+    "frobeniusRelative": 0.23578461852069496,
+    "peak": [
+     3104,
+     2628
+    ]
+   },
+   "winograd": {
+    "maxError": 24070976706.0,
+    "maxScaled": 0.08761247743031096,
+    "frobeniusRelative": 3.784278903228439,
+    "peak": [
+     93,
+     4073
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 22191596566.0,
+    "maxScaled": 0.08077199263778147,
+    "frobeniusRelative": 3.885015128878946,
+    "peak": [
+     2111,
+     2726
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 11358967992.0,
+    "maxScaled": 0.04134386979746698,
+    "frobeniusRelative": 3.8377160516772646,
+    "peak": [
+     2632,
+     1440
+    ]
+   },
+   "dalberto": {
+    "maxError": 547229017.0,
+    "maxScaled": 0.001991779996578746,
+    "frobeniusRelative": 0.2361423467023765,
+    "peak": [
+     2918,
+     3978
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1221.0,
+    "maxScaled": 4.444141849705036e-09,
+    "frobeniusRelative": 4.397673684174875e-07,
+    "peak": [
+     1987,
+     3444
+    ]
+   },
+   "stationary": {
+    "maxError": 2594159374.0,
+    "maxScaled": 0.009442106665682244,
+    "frobeniusRelative": 0.2342949884820919,
+    "peak": [
+     1295,
+     1294
+    ]
+   },
+   "four_state": {
+    "maxError": 572716254.0,
+    "maxScaled": 0.0020845473156492216,
+    "frobeniusRelative": 0.23475490848821898,
+    "peak": [
+     1703,
+     1734
+    ]
+   },
+   "orthogonal": {
+    "maxError": 548219653.0,
+    "maxScaled": 0.001995385669719962,
+    "frobeniusRelative": 0.23431985000656552,
+    "peak": [
+     306,
+     480
+    ]
+   },
+   "level_rotate": {
+    "maxError": 2448986419.0,
+    "maxScaled": 0.008913712558589004,
+    "frobeniusRelative": 0.23557298301555515,
+    "peak": [
+     2496,
+     4006
+    ]
+   },
+   "winograd": {
+    "maxError": 23853853201.0,
+    "maxScaled": 0.08682220089048694,
+    "frobeniusRelative": 3.5666025442897618,
+    "peak": [
+     1933,
+     4084
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 23784008952.0,
+    "maxScaled": 0.08656798487906833,
+    "frobeniusRelative": 3.6019975884750406,
+    "peak": [
+     718,
+     2871
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 9986542387.0,
+    "maxScaled": 0.036348575721474145,
+    "frobeniusRelative": 3.7551465279261658,
+    "peak": [
+     555,
+     3409
+    ]
+   },
+   "dalberto": {
+    "maxError": 569112961.0,
+    "maxScaled": 0.002071432209000533,
+    "frobeniusRelative": 0.23436191604816048,
+    "peak": [
+     1575,
+     1215
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "scaled",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1259.0,
+    "maxScaled": 4.582452570662277e-09,
+    "frobeniusRelative": 4.399139084653291e-07,
+    "peak": [
+     2488,
+     558
+    ]
+   },
+   "stationary": {
+    "maxError": 2617887423.0,
+    "maxScaled": 0.009528470970000633,
+    "frobeniusRelative": 0.22562666608423146,
+    "peak": [
+     4061,
+     4061
+    ]
+   },
+   "four_state": {
+    "maxError": 576117202.0,
+    "maxScaled": 0.0020969259359075922,
+    "frobeniusRelative": 0.22657647471516193,
+    "peak": [
+     4,
+     211
+    ]
+   },
+   "orthogonal": {
+    "maxError": 547917278.0,
+    "maxScaled": 0.0019942850985555025,
+    "frobeniusRelative": 0.22620818018208236,
+    "peak": [
+     2764,
+     3636
+    ]
+   },
+   "level_rotate": {
+    "maxError": 2480725039.0,
+    "maxScaled": 0.009029233385283423,
+    "frobeniusRelative": 0.22615876891141196,
+    "peak": [
+     2678,
+     3091
+    ]
+   },
+   "winograd": {
+    "maxError": 24855223515.0,
+    "maxScaled": 0.0904669443135006,
+    "frobeniusRelative": 3.813850319730884,
+    "peak": [
+     3727,
+     4086
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 22423502632.0,
+    "maxScaled": 0.08161607408996088,
+    "frobeniusRelative": 3.627221511195265,
+    "peak": [
+     1166,
+     3510
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 9178799744.0,
+    "maxScaled": 0.03340858973986263,
+    "frobeniusRelative": 3.6681744939829004,
+    "peak": [
+     1021,
+     2315
+    ]
+   },
+   "dalberto": {
+    "maxError": 577309840.0,
+    "maxScaled": 0.002101266847002882,
+    "frobeniusRelative": 0.22632040627097427,
+    "peak": [
+     540,
+     178
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 721543,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1333.0,
+    "maxScaled": 7.949180110352271e-05,
+    "frobeniusRelative": 4.397202480063143e-07,
+    "peak": [
+     3177,
+     2596
+    ]
+   },
+   "stationary": {
+    "maxError": 616319.0,
+    "maxScaled": 0.036753418877961005,
+    "frobeniusRelative": 5.5017120028030347e-05,
+    "peak": [
+     561,
+     561
+    ]
+   },
+   "four_state": {
+    "maxError": 149298.0,
+    "maxScaled": 0.008903200991113079,
+    "frobeniusRelative": 5.512043967332863e-05,
+    "peak": [
+     3524,
+     2798
+    ]
+   },
+   "orthogonal": {
+    "maxError": 129978.0,
+    "maxScaled": 0.007751076762065773,
+    "frobeniusRelative": 5.5206892510282835e-05,
+    "peak": [
+     1878,
+     1574
+    ]
+   },
+   "level_rotate": {
+    "maxError": 589791.0,
+    "maxScaled": 0.035171454512113856,
+    "frobeniusRelative": 5.50642599712752e-05,
+    "peak": [
+     1070,
+     586
+    ]
+   },
+   "winograd": {
+    "maxError": 6728597.0,
+    "maxScaled": 0.4012515337057462,
+    "frobeniusRelative": 0.0009125170161200754,
+    "peak": [
+     3007,
+     1111
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 5156537.0,
+    "maxScaled": 0.3075036861117447,
+    "frobeniusRelative": 0.0009070282920762728,
+    "peak": [
+     684,
+     2988
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2509739.0,
+    "maxScaled": 0.14966517135015303,
+    "frobeniusRelative": 0.0008963950831442151,
+    "peak": [
+     340,
+     2473
+    ]
+   },
+   "dalberto": {
+    "maxError": 127461.0,
+    "maxScaled": 0.007600978589989579,
+    "frobeniusRelative": 5.5180024203264396e-05,
+    "peak": [
+     2344,
+     3103
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 2683901,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1212.0,
+    "maxScaled": 7.227611623216019e-05,
+    "frobeniusRelative": 4.397709770132651e-07,
+    "peak": [
+     368,
+     1713
+    ]
+   },
+   "stationary": {
+    "maxError": 572613.0,
+    "maxScaled": 0.034147065795417444,
+    "frobeniusRelative": 5.5020769539486094e-05,
+    "peak": [
+     3337,
+     3336
+    ]
+   },
+   "four_state": {
+    "maxError": 133244.0,
+    "maxScaled": 0.007945840619833293,
+    "frobeniusRelative": 5.510325628433005e-05,
+    "peak": [
+     1076,
+     1224
+    ]
+   },
+   "orthogonal": {
+    "maxError": 123336.0,
+    "maxScaled": 0.007354989333011311,
+    "frobeniusRelative": 5.510921115402635e-05,
+    "peak": [
+     513,
+     510
+    ]
+   },
+   "level_rotate": {
+    "maxError": 669666.0,
+    "maxScaled": 0.03993470103360213,
+    "frobeniusRelative": 5.522294561142201e-05,
+    "peak": [
+     4068,
+     2435
+    ]
+   },
+   "winograd": {
+    "maxError": 5711044.0,
+    "maxScaled": 0.34057102306186554,
+    "frobeniusRelative": 0.0009195305713924529,
+    "peak": [
+     3733,
+     2538
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 5384665.0,
+    "maxScaled": 0.32110781634591157,
+    "frobeniusRelative": 0.0008758799832181875,
+    "peak": [
+     1095,
+     3049
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2196192.0,
+    "maxScaled": 0.1309671850331191,
+    "frobeniusRelative": 0.0008920100204636604,
+    "peak": [
+     681,
+     2390
+    ]
+   },
+   "dalberto": {
+    "maxError": 131818.0,
+    "maxScaled": 0.007860802879117897,
+    "frobeniusRelative": 5.510320645885012e-05,
+    "peak": [
+     2664,
+     3146
+    ]
+   }
+  }
+ },
+ {
+  "depth": 10,
+  "n": 4096,
+  "leaf": 4,
+  "seed": 6146071,
+  "panel": "signed",
+  "metrics": {
+   "classical_blas": {
+    "maxError": 1212.0,
+    "maxScaled": 7.227611623216019e-05,
+    "frobeniusRelative": 4.397671169380927e-07,
+    "peak": [
+     467,
+     2631
+    ]
+   },
+   "stationary": {
+    "maxError": 705902.0,
+    "maxScaled": 0.042095589934417775,
+    "frobeniusRelative": 5.4949569724787785e-05,
+    "peak": [
+     877,
+     877
+    ]
+   },
+   "four_state": {
+    "maxError": 137892.0,
+    "maxScaled": 0.008223018332908442,
+    "frobeniusRelative": 5.5059322660119234e-05,
+    "peak": [
+     1498,
+     1244
+    ]
+   },
+   "orthogonal": {
+    "maxError": 122365.0,
+    "maxScaled": 0.007297084952762608,
+    "frobeniusRelative": 5.496451955732323e-05,
+    "peak": [
+     1243,
+     505
+    ]
+   },
+   "level_rotate": {
+    "maxError": 619165.0,
+    "maxScaled": 0.03692313655683619,
+    "frobeniusRelative": 5.492040792653224e-05,
+    "peak": [
+     3243,
+     2766
+    ]
+   },
+   "winograd": {
+    "maxError": 5670283.0,
+    "maxScaled": 0.33814029140036467,
+    "frobeniusRelative": 0.0008973444178889293,
+    "peak": [
+     3903,
+     2038
+    ]
+   },
+   "winograd_rotate": {
+    "maxError": 5582443.0,
+    "maxScaled": 0.33290206198631106,
+    "frobeniusRelative": 0.0008983267589070188,
+    "peak": [
+     3098,
+     2720
+    ]
+   },
+   "winograd_breadth_cycle": {
+    "maxError": 2437999.0,
+    "maxScaled": 0.14538704546030554,
+    "frobeniusRelative": 0.00090378342313451,
+    "peak": [
+     2695,
+     1386
+    ]
+   },
+   "dalberto": {
+    "maxError": 134582.0,
+    "maxScaled": 0.008025630589733154,
+    "frobeniusRelative": 5.494773923861574e-05,
+    "peak": [
+     2724,
+     3701
+    ]
+   }
+  }
+ }
+]

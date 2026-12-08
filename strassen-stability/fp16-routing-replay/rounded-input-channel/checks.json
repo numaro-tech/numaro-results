@@ -1,0 +1,30 @@
+{
+  "cycle_max_coordinate_edges": 3,
+  "attained_raw_entries_by_operand": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "finite_floats": 63487,
+  "full_alphabet": 6145,
+  "zero_and_normals": 4099,
+  "minimum_side_bits_8192_including_subnormals": 103098,
+  "minimum_side_bits_8192_zero_and_normals": 98313,
+  "exhaustive_fiber_tests": 330,
+  "exact_round_tests": 34,
+  "exhaustive_output_cells": 200,
+  "ambiguous_cells": 76,
+  "example_lossless_side_bits_32x32": {
+    "all_one": 0,
+    "random_normal": 268,
+    "full_finite_grid": 1220,
+    "random_integer": 552
+  }
+}

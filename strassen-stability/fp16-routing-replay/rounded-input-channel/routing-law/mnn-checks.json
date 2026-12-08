@@ -1,0 +1,127 @@
+{
+  "release": "3.6.2",
+  "platform": "macOS arm64",
+  "threads": 1,
+  "rows": [
+    {
+      "n": 256,
+      "mode": "Low",
+      "signed": false,
+      "total": 65536,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 256,
+      "mode": "Low",
+      "signed": true,
+      "total": 65536,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 256,
+      "mode": "High",
+      "signed": true,
+      "total": 65536,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 768,
+      "mode": "Low",
+      "signed": false,
+      "total": 589824,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 768,
+      "mode": "Low",
+      "signed": true,
+      "total": 589824,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 768,
+      "mode": "High",
+      "signed": true,
+      "total": 589824,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 1024,
+      "mode": "Low",
+      "signed": false,
+      "total": 1048576,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 1024,
+      "mode": "Low",
+      "signed": true,
+      "total": 1048576,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 1024,
+      "mode": "High",
+      "signed": true,
+      "total": 1048576,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 1536,
+      "mode": "Low",
+      "signed": false,
+      "total": 2359296,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 1536,
+      "mode": "Low",
+      "signed": true,
+      "total": 2359296,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    },
+    {
+      "n": 1536,
+      "mode": "High",
+      "signed": true,
+      "total": 2359296,
+      "wrong": 0,
+      "small_wrong": 0,
+      "max_abs": 0.0,
+      "nonfinite": 0
+    }
+  ]
+}

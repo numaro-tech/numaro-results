@@ -1,0 +1,32 @@
+{
+ "n": 12,
+ "d": 9,
+ "w": 6,
+ "nl": true,
+ "rc": false,
+ "M": 20,
+ "best_known_prev": 9,
+ "beats_band_too": true,
+ "words": [
+  "ACGTGCATGATG",
+  "ACTCTACATGCG",
+  "AGACACTGCTCT",
+  "AGCACTATCGAC",
+  "ATGCATGCACGA",
+  "CACAGATATCGC",
+  "CATGCTCTACTG",
+  "CGTATGACGTCA",
+  "CTATGAGTCGCA",
+  "CTGTCGAGTCAT",
+  "GACTCTGAGACT",
+  "GATCGCACAGAT",
+  "GCAGAGATATGC",
+  "GCGACATGAGTA",
+  "GTACGTCGTATC",
+  "GTGATCGACTAG",
+  "TACGTCAGCAGA",
+  "TAGTAGCACGTC",
+  "TCAGTAGCGCAT",
+  "TGCTGACGATAG"
+ ]
+}

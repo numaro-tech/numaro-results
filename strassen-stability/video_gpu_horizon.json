@@ -1,0 +1,2996 @@
+{
+  "metadata": {
+    "device": "Apple M4 Max",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "torch": "2.9.1",
+    "numpy": "2.2.6",
+    "horizon": "three-level rank23, six Metal dispatches",
+    "horizonWitnessSHA256": "1483dbfcade11bb832fda65d8321fc3f8067dc83db369b983604b6999467dd49",
+    "termsSHA256": "b7153886c2f73e4027fdd0e8e409ec0100b773029b64129e19a338b09c2fa2ef",
+    "sourceSHA256": {
+      "py": "30be2b6da5dd3df67f6acee6c4665c22df759cc1798816b7ad9be843e08d6e47",
+      "mm": "788607a98af7370bd53d95fef3925362aa81964bc1bac673b880925fe406cc6e",
+      "metal": "bea3799020bcdcdf183ecbf88933b2f8688dd54d9424f6ae54949131e21bd6d8",
+      "dylib": "a8916a10affaaa734142e8332bca9afaf493802b266e40b47f83b81acd2faf7f"
+    },
+    "reference": "shared exact product checked in binary64 before and after shear",
+    "precision": "FP32 linear order for Horizon and MPS batched FP32 matmul",
+    "normalization": "max(abs(A))*max(abs(B)) per case",
+    "timing": "packed host FP32 inputs to host FP32 output, 36-case batch; shared input and returned output copied for Metal, torch CPU-MPS transfers for GEMM; fresh CPU neighbor_pairs and prepare plus wide restoration in sheared methods; reusable GPU pipelines and scratch; MPS synchronized before and after each invocation",
+    "warmups": 2,
+    "repetitions": 7,
+    "schedule": "shuffled interleaved order, seed 20261118"
+  },
+  "panels": {
+    "original": {
+      "fixture": {
+        "frames": [
+          13,
+          20,
+          27,
+          34,
+          41,
+          48,
+          55,
+          62,
+          69,
+          76,
+          83,
+          90,
+          97,
+          104,
+          111,
+          118,
+          125,
+          132,
+          139,
+          146,
+          153,
+          160,
+          167,
+          174,
+          181,
+          188,
+          195,
+          202,
+          209,
+          216,
+          223,
+          230,
+          237,
+          244,
+          251,
+          258
+        ],
+        "positions": [
+          [
+            534,
+            549
+          ],
+          [
+            123,
+            58
+          ],
+          [
+            309,
+            461
+          ],
+          [
+            384,
+            675
+          ],
+          [
+            79,
+            186
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            450,
+            653
+          ],
+          [
+            548,
+            626
+          ],
+          [
+            557,
+            131
+          ],
+          [
+            117,
+            277
+          ],
+          [
+            313,
+            219
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            454,
+            547
+          ],
+          [
+            199,
+            653
+          ],
+          [
+            469,
+            48
+          ],
+          [
+            396,
+            307
+          ],
+          [
+            183,
+            680
+          ],
+          [
+            270,
+            275
+          ],
+          [
+            405,
+            598
+          ],
+          [
+            350,
+            85
+          ],
+          [
+            130,
+            396
+          ],
+          [
+            190,
+            12
+          ],
+          [
+            4,
+            658
+          ],
+          [
+            256,
+            153
+          ],
+          [
+            561,
+            691
+          ],
+          [
+            397,
+            40
+          ],
+          [
+            417,
+            446
+          ],
+          [
+            24,
+            662
+          ],
+          [
+            114,
+            727
+          ],
+          [
+            322,
+            140
+          ],
+          [
+            279,
+            437
+          ],
+          [
+            67,
+            478
+          ],
+          [
+            266,
+            74
+          ],
+          [
+            341,
+            546
+          ],
+          [
+            93,
+            320
+          ],
+          [
+            287,
+            425
+          ]
+        ],
+        "changed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "pixel_sha256": "21733b53e27931ea28e925776e1e816283643784946b6160b9c331c2e8b2b0b6"
+      },
+      "cpuParity": {
+        "raw": {
+          "entries": 26244,
+          "bitwiseMatches": 26244,
+          "valueMatches": 26244,
+          "maxAbsDelta": 0.0
+        },
+        "prepared": {
+          "entries": 26244,
+          "bitwiseMatches": 26244,
+          "valueMatches": 26244,
+          "maxAbsDelta": 0.0
+        }
+      },
+      "cases": [
+        {
+          "index": 0,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.4596058307026561e-06,
+              "frobenius": 7.277266920863636e-06,
+              "correctlyRoundedFraction": 0.012345679012345678,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.0405673620020686e-07,
+              "frobenius": 1.5315599224607757e-06,
+              "correctlyRoundedFraction": 0.023319615912208505,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.0646397638239654e-06,
+              "frobenius": 5.380847707167244e-06,
+              "correctlyRoundedFraction": 0.0205761316872428,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.674840674878536e-08,
+              "frobenius": 6.931984703288398e-08,
+              "correctlyRoundedFraction": 0.551440329218107,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 5.439220837522049e-06,
+              "frobenius": 2.2702173812857967e-05,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 6.205928410186173e-07,
+              "frobenius": 3.7303597371612224e-06,
+              "correctlyRoundedFraction": 0.00823045267489712,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.7702594315400186e-06,
+              "frobenius": 9.005589162497274e-06,
+              "correctlyRoundedFraction": 0.00411522633744856,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.946964520316643e-08,
+              "frobenius": 7.1853215411677e-08,
+              "correctlyRoundedFraction": 0.3113854595336077,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 2,
+          "changed": true,
+          "acceptedPairs": 1,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.2645021323156153e-06,
+              "frobenius": 6.063645976832439e-06,
+              "correctlyRoundedFraction": 0.05761316872427984,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.2844544559943484e-07,
+              "frobenius": 1.9544463299874084e-06,
+              "correctlyRoundedFraction": 0.0850480109739369,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.4249746965587358e-06,
+              "frobenius": 6.313040399091963e-06,
+              "correctlyRoundedFraction": 0.04938271604938271,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.2470954620084786e-07,
+              "frobenius": 1.8259897665554147e-06,
+              "correctlyRoundedFraction": 0.11934156378600823,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 3,
+          "changed": true,
+          "acceptedPairs": 1,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.4736329259697747e-06,
+              "frobenius": 1.0004276841681784e-05,
+              "correctlyRoundedFraction": 0.03292181069958848,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 5.412173532300097e-07,
+              "frobenius": 2.4838497741120576e-06,
+              "correctlyRoundedFraction": 0.06995884773662552,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.3997000514569218e-06,
+              "frobenius": 9.388012883220434e-06,
+              "correctlyRoundedFraction": 0.023319615912208505,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.5100170521150497e-07,
+              "frobenius": 1.9576631742388603e-06,
+              "correctlyRoundedFraction": 0.09876543209876543,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "changed": true,
+          "acceptedPairs": 7,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.0044309082399851e-06,
+              "frobenius": 5.022490290965176e-06,
+              "correctlyRoundedFraction": 0.013717421124828532,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 1.531708937805505e-07,
+              "frobenius": 7.540272290871715e-07,
+              "correctlyRoundedFraction": 0.11248285322359397,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 8.980113571174377e-07,
+              "frobenius": 2.9361578748843886e-06,
+              "correctlyRoundedFraction": 0.02880658436213992,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 5.687276735715846e-08,
+              "frobenius": 2.493244051298222e-07,
+              "correctlyRoundedFraction": 0.25651577503429357,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 5,
+          "changed": true,
+          "acceptedPairs": 6,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.381367997260137e-06,
+              "frobenius": 1.3984131353815813e-05,
+              "correctlyRoundedFraction": 0.01646090534979424,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.681921094038301e-07,
+              "frobenius": 2.9392786430001576e-06,
+              "correctlyRoundedFraction": 0.11248285322359397,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 2.624814536315338e-06,
+              "frobenius": 1.056754344930159e-05,
+              "correctlyRoundedFraction": 0.03566529492455418,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.0971800620941888e-07,
+              "frobenius": 1.192363697561208e-06,
+              "correctlyRoundedFraction": 0.18106995884773663,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 6,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.9230163471386897e-06,
+              "frobenius": 1.704136977144657e-05,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 5.006037106776033e-07,
+              "frobenius": 3.0747631141243453e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.90960204088269e-06,
+              "frobenius": 8.940900690478967e-06,
+              "correctlyRoundedFraction": 0.0013717421124828531,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 4.039136783927348e-09,
+              "frobenius": 2.1222637804828135e-08,
+              "correctlyRoundedFraction": 0.2935528120713306,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 7,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.6798729039300693e-06,
+              "frobenius": 9.476450580209053e-06,
+              "correctlyRoundedFraction": 0.010973936899862825,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.778183146741595e-07,
+              "frobenius": 1.770590092969517e-06,
+              "correctlyRoundedFraction": 0.03429355281207133,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 7.863383819740809e-07,
+              "frobenius": 4.366249950171651e-06,
+              "correctlyRoundedFraction": 0.01783264746227709,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.787126468119227e-08,
+              "frobenius": 1.6658254040953522e-07,
+              "correctlyRoundedFraction": 0.3100137174211248,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 8,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.9741791715239865e-06,
+              "frobenius": 9.332041775783424e-06,
+              "correctlyRoundedFraction": 0.056241426611796985,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.88184547056987e-07,
+              "frobenius": 2.386172533911757e-06,
+              "correctlyRoundedFraction": 0.006858710562414266,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.264708531757554e-06,
+              "frobenius": 5.290730859195167e-06,
+              "correctlyRoundedFraction": 0.053497942386831275,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 9,
+          "changed": true,
+          "acceptedPairs": 4,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.8171630323854772e-06,
+              "frobenius": 1.3063225936199171e-05,
+              "correctlyRoundedFraction": 0.0205761316872428,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 5.038366182003613e-07,
+              "frobenius": 3.560534899487057e-06,
+              "correctlyRoundedFraction": 0.053497942386831275,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 2.4850932280731122e-06,
+              "frobenius": 1.2935633087510839e-05,
+              "correctlyRoundedFraction": 0.009602194787379973,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 5.54104721163012e-07,
+              "frobenius": 2.5481426048244284e-06,
+              "correctlyRoundedFraction": 0.06858710562414266,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 10,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.7277652326804253e-06,
+              "frobenius": 8.058407231710143e-06,
+              "correctlyRoundedFraction": 0.08367626886145405,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.2125254508169847e-07,
+              "frobenius": 1.5842384241024572e-06,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 7.512022750784457e-07,
+              "frobenius": 3.5904124591575455e-06,
+              "correctlyRoundedFraction": 0.09465020576131687,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 11,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 3.0316494541028454e-06,
+              "frobenius": 1.793618447199567e-05,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.5878016819186885e-07,
+              "frobenius": 3.504482261208931e-06,
+              "correctlyRoundedFraction": 0.0205761316872428,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.5540946344286706e-06,
+              "frobenius": 8.50617898372165e-06,
+              "correctlyRoundedFraction": 0.009602194787379973,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.611259217809607e-08,
+              "frobenius": 1.6073936806821326e-07,
+              "correctlyRoundedFraction": 0.38820301783264743,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 12,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 3.60970228283528e-06,
+              "frobenius": 1.0895948850387121e-05,
+              "correctlyRoundedFraction": 0.09053497942386832,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.0011146991991546e-07,
+              "frobenius": 1.7088184313490177e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.0094930113013919e-06,
+              "frobenius": 3.636724784470725e-06,
+              "correctlyRoundedFraction": 0.04938271604938271,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 13,
+          "changed": true,
+          "acceptedPairs": 10,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 3.5192748987997818e-06,
+              "frobenius": 1.9165685286648527e-05,
+              "correctlyRoundedFraction": 0.013717421124828532,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 6.087296335523689e-07,
+              "frobenius": 3.912470242322264e-06,
+              "correctlyRoundedFraction": 0.0438957475994513,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.6611711883176428e-06,
+              "frobenius": 8.903579820351779e-06,
+              "correctlyRoundedFraction": 0.03155006858710562,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.0033418473421476e-07,
+              "frobenius": 4.999472699236815e-07,
+              "correctlyRoundedFraction": 0.2935528120713306,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 14,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.90237650283904e-06,
+              "frobenius": 9.641188480420266e-06,
+              "correctlyRoundedFraction": 0.04526748971193416,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.0356905378736844e-07,
+              "frobenius": 2.21723213302245e-06,
+              "correctlyRoundedFraction": 0.40329218106995884,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.243861559548603e-06,
+              "frobenius": 5.709543689501376e-06,
+              "correctlyRoundedFraction": 0.05212620027434842,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 15,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.4742841012153455e-06,
+              "frobenius": 9.791590342253719e-06,
+              "correctlyRoundedFraction": 0.0013717421124828531,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.9557443586850633e-07,
+              "frobenius": 2.021457382904565e-06,
+              "correctlyRoundedFraction": 0.019204389574759947,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.3062944433910651e-06,
+              "frobenius": 5.364902611961276e-06,
+              "correctlyRoundedFraction": 0.009602194787379973,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.5860345344809013e-08,
+              "frobenius": 1.0144464998446301e-07,
+              "correctlyRoundedFraction": 0.4375857338820302,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 16,
+          "changed": true,
+          "acceptedPairs": 8,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.058998927738106e-06,
+              "frobenius": 9.903074865293914e-06,
+              "correctlyRoundedFraction": 0.019204389574759947,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.350959755947445e-07,
+              "frobenius": 2.4688437253532857e-06,
+              "correctlyRoundedFraction": 0.14814814814814814,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 8.775332751792717e-07,
+              "frobenius": 6.3456678841268746e-06,
+              "correctlyRoundedFraction": 0.04801097393689986,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.6790879254617524e-07,
+              "frobenius": 1.5904358984743768e-06,
+              "correctlyRoundedFraction": 0.17832647462277093,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 17,
+          "changed": true,
+          "acceptedPairs": 9,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 5.088406701231196e-06,
+              "frobenius": 1.7356971692288136e-05,
+              "correctlyRoundedFraction": 0.00411522633744856,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.101479899966149e-07,
+              "frobenius": 3.090135749589437e-06,
+              "correctlyRoundedFraction": 0.019204389574759947,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.5301170375369556e-06,
+              "frobenius": 9.809211347826332e-06,
+              "correctlyRoundedFraction": 0.00823045267489712,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.7607760798958963e-07,
+              "frobenius": 1.0716119626123979e-06,
+              "correctlyRoundedFraction": 0.06721536351165981,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 18,
+          "changed": true,
+          "acceptedPairs": 3,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.9607372023329e-06,
+              "frobenius": 7.048328786100863e-06,
+              "correctlyRoundedFraction": 0.01783264746227709,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 1.9364834902455393e-07,
+              "frobenius": 1.1510505113538444e-06,
+              "correctlyRoundedFraction": 0.06172839506172839,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.0047748523235422e-06,
+              "frobenius": 4.40630773589599e-06,
+              "correctlyRoundedFraction": 0.03017832647462277,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 8.519307044522518e-08,
+              "frobenius": 4.6030326141252806e-07,
+              "correctlyRoundedFraction": 0.16186556927297668,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 19,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.2321592499963694e-06,
+              "frobenius": 6.724217036558247e-06,
+              "correctlyRoundedFraction": 0.03566529492455418,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.2953388900111844e-07,
+              "frobenius": 1.1536799804888088e-06,
+              "correctlyRoundedFraction": 0.0054869684499314125,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 6.993336283763178e-07,
+              "frobenius": 2.9466224535762898e-06,
+              "correctlyRoundedFraction": 0.04938271604938271,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 20,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.8516534145271268e-06,
+              "frobenius": 1.3230949867439312e-05,
+              "correctlyRoundedFraction": 0.06172839506172839,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.6048757151930484e-07,
+              "frobenius": 1.6883799521848661e-06,
+              "correctlyRoundedFraction": 0.010973936899862825,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.7617185758016143e-06,
+              "frobenius": 7.156548401048526e-06,
+              "correctlyRoundedFraction": 0.056241426611796985,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 21,
+          "changed": true,
+          "acceptedPairs": 12,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 4.5309331928682496e-07,
+              "frobenius": 2.3525900363944446e-06,
+              "correctlyRoundedFraction": 0.012345679012345678,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.163394524826808e-07,
+              "frobenius": 7.310311495690073e-07,
+              "correctlyRoundedFraction": 0.03429355281207133,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.0128410430868532e-07,
+              "frobenius": 5.512513406939593e-07,
+              "correctlyRoundedFraction": 0.019204389574759947,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 7.334157164183676e-09,
+              "frobenius": 3.3765744568959684e-08,
+              "correctlyRoundedFraction": 0.27434842249657065,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 22,
+          "changed": true,
+          "acceptedPairs": 6,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.012425542200258e-06,
+              "frobenius": 9.134774093810122e-06,
+              "correctlyRoundedFraction": 0.02194787379972565,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.60637658894165e-07,
+              "frobenius": 1.5017461240856356e-06,
+              "correctlyRoundedFraction": 0.13854595336076816,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.411228552244796e-06,
+              "frobenius": 7.820760512133032e-06,
+              "correctlyRoundedFraction": 0.0205761316872428,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.1683755439120364e-07,
+              "frobenius": 9.138565471492115e-07,
+              "correctlyRoundedFraction": 0.1906721536351166,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 23,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 6.8546582368414784e-06,
+              "frobenius": 3.1672288609917646e-05,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 1.2125899050596137e-06,
+              "frobenius": 6.594991118144571e-06,
+              "correctlyRoundedFraction": 0.0054869684499314125,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 3.5179099598125825e-06,
+              "frobenius": 1.390164182600659e-05,
+              "correctlyRoundedFraction": 0.0013717421124828531,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.5695505427916596e-08,
+              "frobenius": 6.077299427498602e-08,
+              "correctlyRoundedFraction": 0.3196159122085048,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 24,
+          "changed": true,
+          "acceptedPairs": 12,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 3.078596407696959e-06,
+              "frobenius": 1.5512243714909212e-05,
+              "correctlyRoundedFraction": 0.013717421124828532,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.125858149765921e-07,
+              "frobenius": 2.880964988130675e-06,
+              "correctlyRoundedFraction": 0.00823045267489712,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.924522847411459e-06,
+              "frobenius": 8.67828020590799e-06,
+              "correctlyRoundedFraction": 0.010973936899862825,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.479515006183973e-08,
+              "frobenius": 2.3358425629419544e-07,
+              "correctlyRoundedFraction": 0.1467764060356653,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 25,
+          "changed": true,
+          "acceptedPairs": 11,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.141709236902473e-06,
+              "frobenius": 1.5231660639905042e-05,
+              "correctlyRoundedFraction": 0.010973936899862825,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.5610497472771545e-07,
+              "frobenius": 2.5014388527285773e-06,
+              "correctlyRoundedFraction": 0.010973936899862825,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 2.0378805594717244e-06,
+              "frobenius": 1.1358266577783225e-05,
+              "correctlyRoundedFraction": 0.01646090534979424,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 9.362010243156273e-08,
+              "frobenius": 4.440001503192278e-07,
+              "correctlyRoundedFraction": 0.15775034293552812,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 26,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 9.661294716460926e-07,
+              "frobenius": 5.593308836841599e-06,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.0683659246972963e-07,
+              "frobenius": 1.089216425011922e-06,
+              "correctlyRoundedFraction": 0.02194787379972565,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 7.30580858843201e-07,
+              "frobenius": 1.9986910473887143e-06,
+              "correctlyRoundedFraction": 0.01646090534979424,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.7716792163330682e-08,
+              "frobenius": 8.35811870417535e-08,
+              "correctlyRoundedFraction": 0.2962962962962963,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 27,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.6683006451396144e-06,
+              "frobenius": 1.2076160733381994e-05,
+              "correctlyRoundedFraction": 0.010973936899862825,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.9732218406766756e-07,
+              "frobenius": 1.66385326542722e-06,
+              "correctlyRoundedFraction": 0.015089163237311385,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.3657039265615568e-06,
+              "frobenius": 6.7511370294315e-06,
+              "correctlyRoundedFraction": 0.009602194787379973,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.0766295667282832e-08,
+              "frobenius": 4.14726139220855e-08,
+              "correctlyRoundedFraction": 0.4430727023319616,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 28,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 6.411220096699828e-06,
+              "frobenius": 1.6897060400818537e-05,
+              "correctlyRoundedFraction": 0.05761316872427984,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.916492698379319e-07,
+              "frobenius": 3.236765534781492e-06,
+              "correctlyRoundedFraction": 0.013717421124828532,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 9.462342913803963e-07,
+              "frobenius": 6.079265983047172e-06,
+              "correctlyRoundedFraction": 0.07681755829903979,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 29,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 3.014679539057743e-06,
+              "frobenius": 1.7233186925647052e-05,
+              "correctlyRoundedFraction": 0.1056241426611797,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.8790446881469554e-07,
+              "frobenius": 3.2736111999831977e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.6580737464817586e-06,
+              "frobenius": 8.287503283192272e-06,
+              "correctlyRoundedFraction": 0.02880658436213992,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 30,
+          "changed": true,
+          "acceptedPairs": 10,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.653381090664764e-06,
+              "frobenius": 1.8236771398058738e-05,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.577606020973517e-07,
+              "frobenius": 2.497979554467283e-06,
+              "correctlyRoundedFraction": 0.04801097393689986,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.8464013829362477e-06,
+              "frobenius": 9.123260624452426e-06,
+              "correctlyRoundedFraction": 0.010973936899862825,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 7.531167945801441e-08,
+              "frobenius": 4.2726775123849757e-07,
+              "correctlyRoundedFraction": 0.2757201646090535,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 31,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.3053238884291556e-06,
+              "frobenius": 1.6247085541337833e-05,
+              "correctlyRoundedFraction": 0.00411522633744856,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 1.1441957983622548e-06,
+              "frobenius": 4.596412742614983e-06,
+              "correctlyRoundedFraction": 0.012345679012345678,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.2669727099239326e-06,
+              "frobenius": 8.131080411444033e-06,
+              "correctlyRoundedFraction": 0.009602194787379973,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.1223839512070053e-08,
+              "frobenius": 1.2801983274350808e-07,
+              "correctlyRoundedFraction": 0.42386831275720166,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 32,
+          "changed": true,
+          "acceptedPairs": 9,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 3.475360411580158e-06,
+              "frobenius": 1.7957631552162727e-05,
+              "correctlyRoundedFraction": 0.019204389574759947,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 5.833555569386923e-07,
+              "frobenius": 2.9602989422199046e-06,
+              "correctlyRoundedFraction": 0.0850480109739369,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 2.498960290959361e-06,
+              "frobenius": 1.0968965661686675e-05,
+              "correctlyRoundedFraction": 0.02606310013717421,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.625352791224646e-07,
+              "frobenius": 1.3968316460876308e-06,
+              "correctlyRoundedFraction": 0.16049382716049382,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 33,
+          "changed": true,
+          "acceptedPairs": 10,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.196975881510042e-06,
+              "frobenius": 1.058428086230056e-05,
+              "correctlyRoundedFraction": 0.053497942386831275,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.965462415003439e-07,
+              "frobenius": 2.7131506176790837e-06,
+              "correctlyRoundedFraction": 0.03429355281207133,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 1.6313570358224074e-06,
+              "frobenius": 7.4979199411976755e-06,
+              "correctlyRoundedFraction": 0.0411522633744856,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.6423273956360865e-07,
+              "frobenius": 1.096476027452711e-06,
+              "correctlyRoundedFraction": 0.07133058984910837,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 34,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 2.4556732165682684e-06,
+              "frobenius": 1.0663962646617008e-05,
+              "correctlyRoundedFraction": 0.006858710562414266,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.3213409989576195e-07,
+              "frobenius": 1.8623075645276791e-06,
+              "correctlyRoundedFraction": 0.027434842249657063,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 8.304031816481678e-07,
+              "frobenius": 4.7087569026580034e-06,
+              "correctlyRoundedFraction": 0.00411522633744856,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.5873128603406777e-08,
+              "frobenius": 1.0053803504739111e-07,
+              "correctlyRoundedFraction": 0.3278463648834019,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 35,
+          "changed": true,
+          "acceptedPairs": 9,
+          "methods": {
+            "gpu_horizon_raw": {
+              "peak": 1.8755373005974389e-06,
+              "frobenius": 9.488362432372503e-06,
+              "correctlyRoundedFraction": 0.0013717421124828531,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.417950740962832e-07,
+              "frobenius": 1.4976159860285328e-06,
+              "correctlyRoundedFraction": 0.039780521262002745,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_shear": {
+              "peak": 9.433885707776848e-07,
+              "frobenius": 4.4090478193920615e-06,
+              "correctlyRoundedFraction": 0.015089163237311385,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.618324936132732e-08,
+              "frobenius": 2.05941098668309e-07,
+              "correctlyRoundedFraction": 0.2345679012345679,
+              "nonfiniteEntries": 0
+            }
+          }
+        }
+      ],
+      "aggregates": {
+        "all": {
+          "count": 36,
+          "methods": {
+            "gpu_gemm_raw": {
+              "meanPeak": 4.0557798182225844e-07,
+              "maxPeak": 1.2125899050596137e-06,
+              "meanFrobenius": 2.452437642655032e-06,
+              "meanCorrectlyRoundedFraction": 0.04823959762231367,
+              "lowerPeakVsRawHorizon": 36,
+              "lowerPeakVsShearedGemm": 1
+            },
+            "gpu_gemm_shear": {
+              "meanPeak": 8.967075738125931e-08,
+              "maxPeak": 5.54104721163012e-07,
+              "meanFrobenius": 4.764736717847996e-07,
+              "meanCorrectlyRoundedFraction": 0.41777168114616675,
+              "lowerPeakVsRawHorizon": 36,
+              "lowerPeakVsShearedGemm": 0
+            },
+            "gpu_horizon_raw": {
+              "meanPeak": 2.5676962316696655e-06,
+              "maxPeak": 6.8546582368414784e-06,
+              "meanFrobenius": 1.2572249683228499e-05,
+              "meanCorrectlyRoundedFraction": 0.02549154092363969,
+              "lowerPeakVsRawHorizon": 0,
+              "lowerPeakVsShearedGemm": 0
+            },
+            "gpu_horizon_shear": {
+              "meanPeak": 1.4371844033157593e-06,
+              "maxPeak": 3.5179099598125825e-06,
+              "meanFrobenius": 6.993506538932589e-06,
+              "meanCorrectlyRoundedFraction": 0.027511050144795,
+              "lowerPeakVsRawHorizon": 33,
+              "lowerPeakVsShearedGemm": 0
+            }
+          }
+        },
+        "changed": {
+          "count": 28,
+          "methods": {
+            "gpu_gemm_raw": {
+              "meanPeak": 4.292183760922244e-07,
+              "maxPeak": 1.2125899050596137e-06,
+              "meanFrobenius": 2.53710203377704e-06,
+              "meanCorrectlyRoundedFraction": 0.046198314716833236,
+              "lowerPeakVsRawHorizon": 28,
+              "lowerPeakVsShearedGemm": 1
+            },
+            "gpu_gemm_shear": {
+              "meanPeak": 1.1529097377590483e-07,
+              "maxPeak": 5.54104721163012e-07,
+              "meanFrobenius": 6.126090065804566e-07,
+              "meanCorrectlyRoundedFraction": 0.2514207329022144,
+              "lowerPeakVsRawHorizon": 28,
+              "lowerPeakVsShearedGemm": 0
+            },
+            "gpu_horizon_raw": {
+              "meanPeak": 2.4897617446410057e-06,
+              "maxPeak": 6.8546582368414784e-06,
+              "meanFrobenius": 1.287814242955221e-05,
+              "meanCorrectlyRoundedFraction": 0.013619439545365472,
+              "lowerPeakVsRawHorizon": 0,
+              "lowerPeakVsShearedGemm": 0
+            },
+            "gpu_horizon_shear": {
+              "meanPeak": 1.5144290321300449e-06,
+              "maxPeak": 3.5179099598125825e-06,
+              "meanFrobenius": 7.466745838870862e-06,
+              "meanCorrectlyRoundedFraction": 0.018910444836370763,
+              "lowerPeakVsRawHorizon": 25,
+              "lowerPeakVsShearedGemm": 0
+            }
+          }
+        }
+      },
+      "batchTimingsMS": {
+        "gpu_gemm_raw": {
+          "samples": [
+            0.847125,
+            0.566208,
+            0.768167,
+            0.73775,
+            0.689042,
+            0.671917,
+            0.584208
+          ],
+          "median": 0.689042
+        },
+        "gpu_gemm_shear": {
+          "samples": [
+            80.587584,
+            81.957667,
+            82.594291,
+            81.392042,
+            81.770208,
+            80.321709,
+            83.320125
+          ],
+          "median": 81.770208
+        },
+        "gpu_horizon_raw": {
+          "samples": [
+            0.914792,
+            0.511667,
+            0.50125,
+            0.509666,
+            0.472084,
+            0.854875,
+            0.7595
+          ],
+          "median": 0.511667
+        },
+        "gpu_horizon_shear": {
+          "samples": [
+            81.540834,
+            80.820667,
+            80.563334,
+            81.2225,
+            82.757792,
+            80.401417,
+            82.104708
+          ],
+          "median": 81.2225
+        }
+      }
+    },
+    "fresh": {
+      "fixture": {
+        "frames": [
+          16,
+          23,
+          30,
+          37,
+          44,
+          51,
+          58,
+          65,
+          72,
+          79,
+          86,
+          93,
+          100,
+          107,
+          114,
+          121,
+          128,
+          135,
+          142,
+          149,
+          156,
+          163,
+          170,
+          177,
+          184,
+          191,
+          198,
+          205,
+          212,
+          219,
+          226,
+          233,
+          240,
+          247,
+          254,
+          261
+        ],
+        "positions": [
+          [
+            465,
+            191
+          ],
+          [
+            296,
+            308
+          ],
+          [
+            375,
+            514
+          ],
+          [
+            549,
+            236
+          ],
+          [
+            202,
+            369
+          ],
+          [
+            94,
+            230
+          ],
+          [
+            112,
+            350
+          ],
+          [
+            361,
+            476
+          ],
+          [
+            518,
+            475
+          ],
+          [
+            403,
+            322
+          ],
+          [
+            347,
+            435
+          ],
+          [
+            403,
+            2
+          ],
+          [
+            352,
+            713
+          ],
+          [
+            275,
+            6
+          ],
+          [
+            191,
+            587
+          ],
+          [
+            329,
+            86
+          ],
+          [
+            175,
+            0
+          ],
+          [
+            512,
+            518
+          ],
+          [
+            181,
+            144
+          ],
+          [
+            154,
+            527
+          ],
+          [
+            44,
+            477
+          ],
+          [
+            37,
+            255
+          ],
+          [
+            361,
+            498
+          ],
+          [
+            26,
+            642
+          ],
+          [
+            447,
+            382
+          ],
+          [
+            119,
+            129
+          ],
+          [
+            444,
+            287
+          ],
+          [
+            415,
+            741
+          ],
+          [
+            347,
+            465
+          ],
+          [
+            66,
+            226
+          ],
+          [
+            529,
+            749
+          ],
+          [
+            371,
+            125
+          ],
+          [
+            340,
+            633
+          ],
+          [
+            205,
+            412
+          ],
+          [
+            334,
+            301
+          ],
+          [
+            485,
+            90
+          ]
+        ],
+        "changed": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "pixel_sha256": "e95aea3974c143255f37ce2d5b95a2544c6caa492b7ad009224735c076106af3"
+      },
+      "cpuParity": {
+        "raw": {
+          "entries": 26244,
+          "bitwiseMatches": 26244,
+          "valueMatches": 26244,
+          "maxAbsDelta": 0.0
+        },
+        "prepared": {
+          "entries": 26244,
+          "bitwiseMatches": 26244,
+          "valueMatches": 26244,
+          "maxAbsDelta": 0.0
+        }
+      },
+      "cases": [
+        {
+          "index": 0,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 2.4751491489517883e-06,
+              "frobenius": 1.1876629869129049e-05,
+              "correctlyRoundedFraction": 0.03017832647462277,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 7.031799284215154e-07,
+              "frobenius": 4.430036027386317e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 4.525987015226128e-06,
+              "frobenius": 2.1780635342895087e-05,
+              "correctlyRoundedFraction": 0.07270233196159122,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.361274749870069e-06,
+              "frobenius": 6.9761462424114766e-06,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.3852492592988437e-07,
+              "frobenius": 4.024931958843273e-06,
+              "correctlyRoundedFraction": 0.00411522633744856,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.09944834461697e-06,
+              "frobenius": 1.8505144558460203e-05,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.205948028206297e-08,
+              "frobenius": 6.15715540986455e-08,
+              "correctlyRoundedFraction": 0.40329218106995884,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 2,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 4.1644436282577494e-07,
+              "frobenius": 2.0642962651429535e-06,
+              "correctlyRoundedFraction": 0.013717421124828532,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.157843584770115e-07,
+              "frobenius": 1.7572039467742502e-06,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.283457865025471e-06,
+              "frobenius": 8.518719798324416e-06,
+              "correctlyRoundedFraction": 0.03429355281207133,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 6.669297966255451e-09,
+              "frobenius": 1.6528816926680037e-08,
+              "correctlyRoundedFraction": 0.7297668038408779,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 3,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.2534955042368176e-06,
+              "frobenius": 6.085298314641865e-06,
+              "correctlyRoundedFraction": 0.056241426611796985,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.4439263294229477e-07,
+              "frobenius": 1.8618028542074404e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.785545564970706e-06,
+              "frobenius": 1.14742268333304e-05,
+              "correctlyRoundedFraction": 0.11934156378600823,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "changed": true,
+          "acceptedPairs": 11,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 4.237513203558274e-06,
+              "frobenius": 1.4497628906325557e-05,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 6.299333703287466e-07,
+              "frobenius": 6.0728794623519195e-06,
+              "correctlyRoundedFraction": 0.019204389574759947,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 6.402173222724844e-06,
+              "frobenius": 3.444693980039065e-05,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 4.21260671771975e-08,
+              "frobenius": 2.1108436311248868e-07,
+              "correctlyRoundedFraction": 0.32098765432098764,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 5,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.0890530825466993e-06,
+              "frobenius": 4.636626935748862e-06,
+              "correctlyRoundedFraction": 0.024691358024691357,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 5.281734550930769e-07,
+              "frobenius": 2.4614510453338096e-06,
+              "correctlyRoundedFraction": 0.024691358024691357,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.369390790589153e-06,
+              "frobenius": 1.2353128219016693e-05,
+              "correctlyRoundedFraction": 0.006858710562414266,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.840198239941269e-08,
+              "frobenius": 6.240055690066103e-08,
+              "correctlyRoundedFraction": 0.50480109739369,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 6,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.9151771824129988e-06,
+              "frobenius": 7.424392646892813e-06,
+              "correctlyRoundedFraction": 0.0205761316872428,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 7.292895085167557e-07,
+              "frobenius": 4.356942116152732e-06,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.415730096300463e-06,
+              "frobenius": 1.6467132757481674e-05,
+              "correctlyRoundedFraction": 0.038408779149519894,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.218925334892526e-08,
+              "frobenius": 1.1604679390419977e-07,
+              "correctlyRoundedFraction": 0.7530864197530864,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 7,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 8.328338829929534e-07,
+              "frobenius": 4.439981962436882e-06,
+              "correctlyRoundedFraction": 0.00411522633744856,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.7506816005108374e-07,
+              "frobenius": 2.521215260706404e-06,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.1077745603467554e-06,
+              "frobenius": 1.1950358682565917e-05,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.4543625813245275e-08,
+              "frobenius": 5.355053586223939e-08,
+              "correctlyRoundedFraction": 0.345679012345679,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 8,
+          "changed": true,
+          "acceptedPairs": 12,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.2661622674572992e-06,
+              "frobenius": 5.007025083345445e-06,
+              "correctlyRoundedFraction": 0.012345679012345678,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.1413016650596864e-07,
+              "frobenius": 1.1983137817106403e-06,
+              "correctlyRoundedFraction": 0.06858710562414266,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.4171893675305154e-06,
+              "frobenius": 9.562190766007726e-06,
+              "correctlyRoundedFraction": 0.013717421124828532,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.862427834591607e-08,
+              "frobenius": 1.702422749365641e-07,
+              "correctlyRoundedFraction": 0.2880658436213992,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 9,
+          "changed": true,
+          "acceptedPairs": 11,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 3.3290785825338836e-06,
+              "frobenius": 1.2274110819533064e-05,
+              "correctlyRoundedFraction": 0.03429355281207133,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.876168113846675e-07,
+              "frobenius": 2.2489165701806454e-06,
+              "correctlyRoundedFraction": 0.07407407407407407,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 1.92736128462488e-06,
+              "frobenius": 1.5539129837285886e-05,
+              "correctlyRoundedFraction": 0.04663923182441701,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.7167842882104902e-07,
+              "frobenius": 7.460232951428497e-07,
+              "correctlyRoundedFraction": 0.12208504801097393,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 10,
+          "changed": true,
+          "acceptedPairs": 11,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.5539986878110796e-06,
+              "frobenius": 4.176504862213121e-06,
+              "correctlyRoundedFraction": 0.01646090534979424,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.6242145434746183e-07,
+              "frobenius": 2.2733489057813084e-06,
+              "correctlyRoundedFraction": 0.03429355281207133,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.2763319846962654e-06,
+              "frobenius": 1.2630358635591715e-05,
+              "correctlyRoundedFraction": 0.00411522633744856,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.480660470210213e-08,
+              "frobenius": 1.6532808011391496e-07,
+              "correctlyRoundedFraction": 0.37997256515775035,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 11,
+          "changed": true,
+          "acceptedPairs": 3,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 3.30279255899673e-06,
+              "frobenius": 1.6997143375106658e-05,
+              "correctlyRoundedFraction": 0.01783264746227709,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 6.250747313264695e-07,
+              "frobenius": 3.2186175962156007e-06,
+              "correctlyRoundedFraction": 0.05486968449931413,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.5585244363878407e-06,
+              "frobenius": 2.2270826708065796e-05,
+              "correctlyRoundedFraction": 0.006858710562414266,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 5.204668887725198e-07,
+              "frobenius": 2.572755102254681e-06,
+              "correctlyRoundedFraction": 0.05761316872427984,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 12,
+          "changed": true,
+          "acceptedPairs": 8,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.7916056284721222e-06,
+              "frobenius": 1.06548878162856e-05,
+              "correctlyRoundedFraction": 0.03292181069958848,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.07073933010757e-07,
+              "frobenius": 3.093275377149578e-06,
+              "correctlyRoundedFraction": 0.09739368998628258,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.392970305911022e-06,
+              "frobenius": 1.2910860470834147e-05,
+              "correctlyRoundedFraction": 0.012345679012345678,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.764260158674816e-07,
+              "frobenius": 1.3397445414293665e-06,
+              "correctlyRoundedFraction": 0.16323731138545952,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 13,
+          "changed": true,
+          "acceptedPairs": 3,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 3.808607373147054e-06,
+              "frobenius": 1.29471502489178e-05,
+              "correctlyRoundedFraction": 0.03017832647462277,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.039550003238944e-07,
+              "frobenius": 2.165178282705261e-06,
+              "correctlyRoundedFraction": 0.12757201646090535,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.70870261312032e-06,
+              "frobenius": 1.3700990824406082e-05,
+              "correctlyRoundedFraction": 0.02880658436213992,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.958590798586629e-07,
+              "frobenius": 2.0336854488194195e-06,
+              "correctlyRoundedFraction": 0.12208504801097393,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 14,
+          "changed": true,
+          "acceptedPairs": 0,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.4532080788010596e-06,
+              "frobenius": 9.05075344805782e-06,
+              "correctlyRoundedFraction": 0.04663923182441701,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.949273564742666e-07,
+              "frobenius": 1.92334353315366e-06,
+              "correctlyRoundedFraction": 0.2085048010973937,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 1.4532080788010596e-06,
+              "frobenius": 9.05075344805782e-06,
+              "correctlyRoundedFraction": 0.04663923182441701,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.949273564742666e-07,
+              "frobenius": 1.92334353315366e-06,
+              "correctlyRoundedFraction": 0.2085048010973937,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 15,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.9493973289370886e-06,
+              "frobenius": 8.384196712816497e-06,
+              "correctlyRoundedFraction": 0.08367626886145405,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.9145002515887586e-07,
+              "frobenius": 2.6920443897847487e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.883483549052777e-06,
+              "frobenius": 1.53123028259502e-05,
+              "correctlyRoundedFraction": 0.10150891632373114,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 16,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 3.0783273371780004e-06,
+              "frobenius": 8.779345600292391e-06,
+              "correctlyRoundedFraction": 0.006858710562414266,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.1781731867203613e-07,
+              "frobenius": 2.8980144808819905e-06,
+              "correctlyRoundedFraction": 0.03155006858710562,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.3059264631371308e-06,
+              "frobenius": 1.767158882258971e-05,
+              "correctlyRoundedFraction": 0.0054869684499314125,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.158396289205953e-08,
+              "frobenius": 1.7066321464428315e-07,
+              "correctlyRoundedFraction": 0.2812071330589849,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 17,
+          "changed": true,
+          "acceptedPairs": 11,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 7.501423943671237e-07,
+              "frobenius": 3.6472073002039293e-06,
+              "correctlyRoundedFraction": 0.0205761316872428,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.201785376434146e-07,
+              "frobenius": 1.644459101377506e-06,
+              "correctlyRoundedFraction": 0.03566529492455418,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 1.3979489014159265e-06,
+              "frobenius": 7.975861561610916e-06,
+              "correctlyRoundedFraction": 0.012345679012345678,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 6.366740072315288e-08,
+              "frobenius": 2.8953478361709835e-07,
+              "correctlyRoundedFraction": 0.2962962962962963,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 18,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 5.542214880436352e-07,
+              "frobenius": 1.5410172977653564e-06,
+              "correctlyRoundedFraction": 0.07681755829903979,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.685665190633921e-07,
+              "frobenius": 1.0144541965875978e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.5504778669523974e-06,
+              "frobenius": 6.595572510244397e-06,
+              "correctlyRoundedFraction": 0.05212620027434842,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 19,
+          "changed": true,
+          "acceptedPairs": 5,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 2.8580180523075245e-06,
+              "frobenius": 9.48624026658957e-06,
+              "correctlyRoundedFraction": 0.03292181069958848,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.8081128063383737e-07,
+              "frobenius": 1.7598215798950154e-06,
+              "correctlyRoundedFraction": 0.19478737997256515,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 1.6270896475527037e-06,
+              "frobenius": 8.83186413567253e-06,
+              "correctlyRoundedFraction": 0.039780521262002745,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.061378689639781e-07,
+              "frobenius": 1.6025400126267821e-06,
+              "correctlyRoundedFraction": 0.2222222222222222,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 20,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 3.382939505762222e-06,
+              "frobenius": 1.5727257611111574e-05,
+              "correctlyRoundedFraction": 0.010973936899862825,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 1.1027092498365e-06,
+              "frobenius": 6.915648891632199e-06,
+              "correctlyRoundedFraction": 0.0054869684499314125,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 4.810833380914996e-06,
+              "frobenius": 2.937464412240327e-05,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.4159203467795134e-08,
+              "frobenius": 1.1213880846143183e-07,
+              "correctlyRoundedFraction": 0.29766803840877915,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 21,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 2.400873335383004e-06,
+              "frobenius": 1.259193083322782e-05,
+              "correctlyRoundedFraction": 0.00823045267489712,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 1.0613211268420087e-06,
+              "frobenius": 5.324972970092526e-06,
+              "correctlyRoundedFraction": 0.023319615912208505,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 5.325339775659507e-06,
+              "frobenius": 2.775624633764124e-05,
+              "correctlyRoundedFraction": 0.0013717421124828531,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.3914989332697577e-08,
+              "frobenius": 1.3912406764494425e-07,
+              "correctlyRoundedFraction": 0.35939643347050754,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 22,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.632796086898415e-06,
+              "frobenius": 5.530276967724726e-06,
+              "correctlyRoundedFraction": 0.00823045267489712,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.931556795276372e-07,
+              "frobenius": 1.8535810630704968e-06,
+              "correctlyRoundedFraction": 0.05212620027434842,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 4.826304268903039e-06,
+              "frobenius": 1.497504190549312e-05,
+              "correctlyRoundedFraction": 0.0027434842249657062,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 8.234506226066683e-09,
+              "frobenius": 4.0885235007603905e-08,
+              "correctlyRoundedFraction": 0.3223593964334705,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 23,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.1596765352398416e-06,
+              "frobenius": 5.740226696538732e-06,
+              "correctlyRoundedFraction": 0.015089163237311385,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.093639945656289e-07,
+              "frobenius": 2.3039751379639872e-06,
+              "correctlyRoundedFraction": 0.0438957475994513,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.4773336221416027e-06,
+              "frobenius": 1.1221249465000748e-05,
+              "correctlyRoundedFraction": 0.012345679012345678,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 3.449283758564288e-08,
+              "frobenius": 1.6633354063128268e-07,
+              "correctlyRoundedFraction": 0.33607681755829905,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 24,
+          "changed": true,
+          "acceptedPairs": 12,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.0543870876103208e-06,
+              "frobenius": 5.265944432773486e-06,
+              "correctlyRoundedFraction": 0.03566529492455418,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.9352233902173493e-07,
+              "frobenius": 2.5215466574626956e-06,
+              "correctlyRoundedFraction": 0.01646090534979424,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.7335557062760006e-06,
+              "frobenius": 1.2943602197592612e-05,
+              "correctlyRoundedFraction": 0.03566529492455418,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.238278408316166e-07,
+              "frobenius": 3.8559472250256135e-07,
+              "correctlyRoundedFraction": 0.2194787379972565,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 25,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 7.11456591910311e-07,
+              "frobenius": 2.969987079730246e-06,
+              "correctlyRoundedFraction": 0.03155006858710562,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.7830846666630025e-07,
+              "frobenius": 1.4391231552491545e-06,
+              "correctlyRoundedFraction": 0.00823045267489712,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 1.4381857740888543e-06,
+              "frobenius": 7.410298222021761e-06,
+              "correctlyRoundedFraction": 0.013717421124828532,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 2.8168320461607152e-08,
+              "frobenius": 8.988669297709214e-08,
+              "correctlyRoundedFraction": 0.6310013717421125,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 26,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.5392698800049029e-06,
+              "frobenius": 6.719394865990829e-06,
+              "correctlyRoundedFraction": 0.039780521262002745,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.3315091425017776e-07,
+              "frobenius": 2.1435632846386424e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.0785397600098057e-06,
+              "frobenius": 1.3698238755746824e-05,
+              "correctlyRoundedFraction": 0.10699588477366255,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 27,
+          "changed": true,
+          "acceptedPairs": 3,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 2.6950776690719983e-06,
+              "frobenius": 1.3556109311207459e-05,
+              "correctlyRoundedFraction": 0.023319615912208505,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 6.456370825177699e-07,
+              "frobenius": 3.880906731246479e-06,
+              "correctlyRoundedFraction": 0.07544581618655692,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.002084489724675e-06,
+              "frobenius": 1.5365630878611782e-05,
+              "correctlyRoundedFraction": 0.0205761316872428,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 5.040376642749474e-07,
+              "frobenius": 2.654009547981659e-06,
+              "correctlyRoundedFraction": 0.11385459533607682,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 28,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 2.3061547969428633e-07,
+              "frobenius": 7.924898811882031e-07,
+              "correctlyRoundedFraction": 0.023319615912208505,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 1.2859228364556175e-07,
+              "frobenius": 3.7506965023422847e-07,
+              "correctlyRoundedFraction": 0.06584362139917696,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 4.589337309649331e-07,
+              "frobenius": 2.0772591447662904e-06,
+              "correctlyRoundedFraction": 0.012345679012345678,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.948706054224545e-08,
+              "frobenius": 5.4314623026453305e-08,
+              "correctlyRoundedFraction": 0.6899862825788752,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 29,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 7.974939038908703e-07,
+              "frobenius": 3.6367206863660437e-06,
+              "correctlyRoundedFraction": 0.01646090534979424,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 1.9451899898835334e-07,
+              "frobenius": 8.753718865765751e-07,
+              "correctlyRoundedFraction": 0.05761316872427984,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 7.882098494393728e-07,
+              "frobenius": 5.791084070373687e-06,
+              "correctlyRoundedFraction": 0.00823045267489712,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.3504722989325392e-08,
+              "frobenius": 7.305321782343533e-08,
+              "correctlyRoundedFraction": 0.3717421124828532,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 30,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.908564333708841e-06,
+              "frobenius": 7.638726351440895e-06,
+              "correctlyRoundedFraction": 0.024691358024691357,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.3036960941314246e-07,
+              "frobenius": 1.6307848796852626e-06,
+              "correctlyRoundedFraction": 0.07544581618655692,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.2114081269398527e-06,
+              "frobenius": 1.3199800824907271e-05,
+              "correctlyRoundedFraction": 0.00823045267489712,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 7.420993823027959e-08,
+              "frobenius": 3.11773794013813e-07,
+              "correctlyRoundedFraction": 0.4458161865569273,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 31,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.453738220143413e-06,
+              "frobenius": 7.0882197483033685e-06,
+              "correctlyRoundedFraction": 0.06721536351165981,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 5.936728695021429e-07,
+              "frobenius": 3.649494235554762e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.2290652708865665e-06,
+              "frobenius": 1.4435583790770003e-05,
+              "correctlyRoundedFraction": 0.023319615912208505,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 32,
+          "changed": true,
+          "acceptedPairs": 10,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 5.128304063164006e-07,
+              "frobenius": 2.2371819386979398e-06,
+              "correctlyRoundedFraction": 0.056241426611796985,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 2.929590579668705e-07,
+              "frobenius": 1.0912220797216062e-06,
+              "correctlyRoundedFraction": 0.1550068587105624,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 1.1887650078814847e-06,
+              "frobenius": 6.471274755751783e-06,
+              "correctlyRoundedFraction": 0.0205761316872428,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 5.111296443881809e-08,
+              "frobenius": 3.436971162924869e-07,
+              "correctlyRoundedFraction": 0.3196159122085048,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 33,
+          "changed": true,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.4092137019665256e-06,
+              "frobenius": 5.6722385227470215e-06,
+              "correctlyRoundedFraction": 0.0054869684499314125,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.9973940004281545e-07,
+              "frobenius": 1.913528592049233e-06,
+              "correctlyRoundedFraction": 0.02880658436213992,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.0967277703517945e-06,
+              "frobenius": 1.1343627142660635e-05,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 1.348090103861336e-08,
+              "frobenius": 6.952931805347507e-08,
+              "correctlyRoundedFraction": 0.3223593964334705,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 34,
+          "changed": false,
+          "acceptedPairs": 13,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 1.6239968370124104e-06,
+              "frobenius": 6.655438488191071e-06,
+              "correctlyRoundedFraction": 0.05486968449931413,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 3.519751209250688e-07,
+              "frobenius": 1.995881245115554e-06,
+              "correctlyRoundedFraction": 0.0,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 3.143219684540149e-06,
+              "frobenius": 1.569383181869419e-05,
+              "correctlyRoundedFraction": 0.05486968449931413,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 0.0,
+              "frobenius": 0.0,
+              "correctlyRoundedFraction": 1.0,
+              "nonfiniteEntries": 0
+            }
+          }
+        },
+        {
+          "index": 35,
+          "changed": true,
+          "acceptedPairs": 9,
+          "methods": {
+            "gpu_horizon_shear": {
+              "peak": 2.651812869329227e-06,
+              "frobenius": 6.046026541234696e-06,
+              "correctlyRoundedFraction": 0.02194787379972565,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_raw": {
+              "peak": 4.567842583629124e-07,
+              "frobenius": 1.717439541888813e-06,
+              "correctlyRoundedFraction": 0.03566529492455418,
+              "nonfiniteEntries": 0
+            },
+            "gpu_horizon_raw": {
+              "peak": 2.5059248299699635e-06,
+              "frobenius": 1.0322363887738601e-05,
+              "correctlyRoundedFraction": 0.013717421124828532,
+              "nonfiniteEntries": 0
+            },
+            "gpu_gemm_shear": {
+              "peak": 6.525489405184462e-08,
+              "frobenius": 3.791015243623971e-07,
+              "correctlyRoundedFraction": 0.1646090534979424,
+              "nonfiniteEntries": 0
+            }
+          }
+        }
+      ],
+      "aggregates": {
+        "all": {
+          "count": 36,
+          "methods": {
+            "gpu_gemm_raw": {
+              "meanPeak": 4.362263868438899e-07,
+              "maxPeak": 1.1027092498365e-06,
+              "meanFrobenius": 2.590232235260053e-06,
+              "meanCorrectlyRoundedFraction": 0.04519128181679622,
+              "lowerPeakVsRawHorizon": 36,
+              "lowerPeakVsShearedGemm": 1
+            },
+            "gpu_gemm_shear": {
+              "meanPeak": 8.761259544110521e-08,
+              "maxPeak": 5.204668887725198e-07,
+              "meanFrobenius": 4.5429125323117135e-07,
+              "meanCorrectlyRoundedFraction": 0.466468526139308,
+              "lowerPeakVsRawHorizon": 36,
+              "lowerPeakVsShearedGemm": 0
+            },
+            "gpu_horizon_raw": {
+              "meanPeak": 2.827865361324331e-06,
+              "maxPeak": 6.402173222724844e-06,
+              "meanFrobenius": 1.3878565662748772e-05,
+              "meanCorrectlyRoundedFraction": 0.02735863435451913,
+              "lowerPeakVsRawHorizon": 0,
+              "lowerPeakVsShearedGemm": 0
+            },
+            "gpu_horizon_shear": {
+              "meanPeak": 1.7900345372053045e-06,
+              "maxPeak": 4.237513203558274e-06,
+              "meanFrobenius": 7.467076498064745e-06,
+              "meanCorrectlyRoundedFraction": 0.028044505410760555,
+              "lowerPeakVsRawHorizon": 29,
+              "lowerPeakVsShearedGemm": 0
+            }
+          }
+        },
+        "changed": {
+          "count": 29,
+          "methods": {
+            "gpu_gemm_raw": {
+              "meanPeak": 4.385435143488472e-07,
+              "maxPeak": 1.1027092498365e-06,
+              "meanFrobenius": 2.602106352968512e-06,
+              "meanCorrectlyRoundedFraction": 0.05609952225533324,
+              "lowerPeakVsRawHorizon": 29,
+              "lowerPeakVsShearedGemm": 1
+            },
+            "gpu_gemm_shear": {
+              "meanPeak": 1.0876046330619958e-07,
+              "maxPeak": 5.204668887725198e-07,
+              "meanFrobenius": 5.63947762631799e-07,
+              "meanCorrectlyRoundedFraction": 0.3376850669315548,
+              "lowerPeakVsRawHorizon": 29,
+              "lowerPeakVsShearedGemm": 0
+            },
+            "gpu_horizon_raw": {
+              "meanPeak": 2.779546010208186e-06,
+              "maxPeak": 6.402173222724844e-06,
+              "meanFrobenius": 1.3815102482114645e-05,
+              "meanCorrectlyRoundedFraction": 0.01565678066316636,
+              "lowerPeakVsRawHorizon": 0,
+              "lowerPeakVsShearedGemm": 0
+            },
+            "gpu_horizon_shear": {
+              "meanPeak": 1.8479991355883072e-06,
+              "maxPeak": 4.237513203558274e-06,
+              "meanFrobenius": 7.602226159775613e-06,
+              "meanCorrectlyRoundedFraction": 0.02071803604370654,
+              "lowerPeakVsRawHorizon": 22,
+              "lowerPeakVsShearedGemm": 0
+            }
+          }
+        }
+      },
+      "batchTimingsMS": {
+        "gpu_gemm_raw": {
+          "samples": [
+            1.486833,
+            1.307791,
+            0.557291,
+            0.592792,
+            0.570792,
+            1.45,
+            1.48875
+          ],
+          "median": 1.307791
+        },
+        "gpu_gemm_shear": {
+          "samples": [
+            82.181833,
+            80.04,
+            82.027958,
+            81.482958,
+            81.724375,
+            80.102583,
+            81.310917
+          ],
+          "median": 81.482958
+        },
+        "gpu_horizon_raw": {
+          "samples": [
+            0.522375,
+            0.588583,
+            0.532709,
+            0.5345,
+            0.817833,
+            0.888792,
+            0.532
+          ],
+          "median": 0.5345
+        },
+        "gpu_horizon_shear": {
+          "samples": [
+            82.694792,
+            81.63825,
+            81.21475,
+            81.737834,
+            80.619583,
+            81.379542,
+            80.925
+          ],
+          "median": 81.379542
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+729 words; 265356 pairs; 33834 conflicts
+All 265356 pair decisions agree; common-prefix distances independently checked.
+Words 35 pairwise distances [(3, 277), (4, 221), (5, 73), (6, 24)] received lengths [(5, 152), (6, 455), (7, 525)]
+length 5 target 16 exists False nodes 3203794
+length 5 target 15 exists True nodes 10454
+target=36 largest=15 shard=0/1 full_seeds=78 checked=39 found=false
+target=36 largest=14 shard=0/1 full_seeds=5628 checked=2814 found=false
+Restricted replay complete for multiplicities [15, 14]

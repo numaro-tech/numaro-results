@@ -1,0 +1,4613 @@
+{
+  "metadata": {
+    "device": "Apple M4 Max, PyTorch MPS",
+    "precision": "FP32 scores and exact FP32 differences guaranteed only for fixed-point fixture",
+    "detection": "fully GPU resident sampled nearest-four candidates, full scoring and greedy non-overlap, no temporal labels",
+    "differences_from_cpu": "float32 scores rather than float64; tie handling may differ; no generic exact-difference guard, relies on fixture fixed-point bound",
+    "timing": "separate interleaved 2-warmup 7-repeat batch timings for direct and GPU detector; host FP32 input transfer and output transfer included; detection pairs copied back to host for diagnostics",
+    "scope": "36 cases batched"
+  },
+  "panels": {
+    "original": {
+      "cases": [
+        {
+          "index": 0,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              5,
+              18
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              11,
+              24
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.674840674878536e-08,
+              "correctly_rounded_fraction": 0.551440329218107
+            },
+            "direct": {
+              "peak_normalized": 2.0405673620020686e-07,
+              "correctly_rounded_fraction": 0.023319615912208505
+            }
+          }
+        },
+        {
+          "index": 1,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              10,
+              23
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.946964520316643e-08,
+              "correctly_rounded_fraction": 0.3113854595336077
+            },
+            "direct": {
+              "peak_normalized": 6.205928410186173e-07,
+              "correctly_rounded_fraction": 0.00823045267489712
+            }
+          }
+        },
+        {
+          "index": 2,
+          "changed": true,
+          "cpu_pairs": 1,
+          "gpu_pairs": 1,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.2470954620084786e-07,
+              "correctly_rounded_fraction": 0.11934156378600823
+            },
+            "direct": {
+              "peak_normalized": 3.2844544559943484e-07,
+              "correctly_rounded_fraction": 0.0850480109739369
+            }
+          }
+        },
+        {
+          "index": 3,
+          "changed": true,
+          "cpu_pairs": 1,
+          "gpu_pairs": 1,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.5100170521150497e-07,
+              "correctly_rounded_fraction": 0.09876543209876543
+            },
+            "direct": {
+              "peak_normalized": 5.412173532300097e-07,
+              "correctly_rounded_fraction": 0.06995884773662552
+            }
+          }
+        },
+        {
+          "index": 4,
+          "changed": true,
+          "cpu_pairs": 7,
+          "gpu_pairs": 7,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              2,
+              15
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 5.687276735715846e-08,
+              "correctly_rounded_fraction": 0.25651577503429357
+            },
+            "direct": {
+              "peak_normalized": 1.531708937805505e-07,
+              "correctly_rounded_fraction": 0.11248285322359397
+            }
+          }
+        },
+        {
+          "index": 5,
+          "changed": true,
+          "cpu_pairs": 6,
+          "gpu_pairs": 6,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              10,
+              23
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.0971800620941888e-07,
+              "correctly_rounded_fraction": 0.18106995884773663
+            },
+            "direct": {
+              "peak_normalized": 4.681921094038301e-07,
+              "correctly_rounded_fraction": 0.11248285322359397
+            }
+          }
+        },
+        {
+          "index": 6,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              5,
+              18
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 4.039136783927348e-09,
+              "correctly_rounded_fraction": 0.2935528120713306
+            },
+            "direct": {
+              "peak_normalized": 5.006037106776033e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 7,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              12,
+              25
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.787126468119227e-08,
+              "correctly_rounded_fraction": 0.3100137174211248
+            },
+            "direct": {
+              "peak_normalized": 2.778183146741595e-07,
+              "correctly_rounded_fraction": 0.03429355281207133
+            }
+          }
+        },
+        {
+          "index": 8,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 3.88184547056987e-07,
+              "correctly_rounded_fraction": 0.006858710562414266
+            }
+          }
+        },
+        {
+          "index": 9,
+          "changed": true,
+          "cpu_pairs": 4,
+          "gpu_pairs": 4,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              11,
+              24
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 5.54104721163012e-07,
+              "correctly_rounded_fraction": 0.06858710562414266
+            },
+            "direct": {
+              "peak_normalized": 5.038366182003613e-07,
+              "correctly_rounded_fraction": 0.053497942386831275
+            }
+          }
+        },
+        {
+          "index": 10,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 2.2125254508169847e-07,
+              "correctly_rounded_fraction": 0.0027434842249657062
+            }
+          }
+        },
+        {
+          "index": 11,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              8,
+              21
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.611259217809607e-08,
+              "correctly_rounded_fraction": 0.38820301783264743
+            },
+            "direct": {
+              "peak_normalized": 4.5878016819186885e-07,
+              "correctly_rounded_fraction": 0.0205761316872428
+            }
+          }
+        },
+        {
+          "index": 12,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 3.0011146991991546e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 13,
+          "changed": true,
+          "cpu_pairs": 10,
+          "gpu_pairs": 10,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.0033418473421476e-07,
+              "correctly_rounded_fraction": 0.2935528120713306
+            },
+            "direct": {
+              "peak_normalized": 6.087296335523689e-07,
+              "correctly_rounded_fraction": 0.0438957475994513
+            }
+          }
+        },
+        {
+          "index": 14,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 4.0356905378736844e-07,
+              "correctly_rounded_fraction": 0.40329218106995884
+            }
+          }
+        },
+        {
+          "index": 15,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.5860345344809013e-08,
+              "correctly_rounded_fraction": 0.4375857338820302
+            },
+            "direct": {
+              "peak_normalized": 2.9557443586850633e-07,
+              "correctly_rounded_fraction": 0.019204389574759947
+            }
+          }
+        },
+        {
+          "index": 16,
+          "changed": true,
+          "cpu_pairs": 8,
+          "gpu_pairs": 8,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              8,
+              21
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.6790879254617524e-07,
+              "correctly_rounded_fraction": 0.17832647462277093
+            },
+            "direct": {
+              "peak_normalized": 4.350959755947445e-07,
+              "correctly_rounded_fraction": 0.14814814814814814
+            }
+          }
+        },
+        {
+          "index": 17,
+          "changed": true,
+          "cpu_pairs": 9,
+          "gpu_pairs": 9,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              11,
+              24
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.7607760798958963e-07,
+              "correctly_rounded_fraction": 0.06721536351165981
+            },
+            "direct": {
+              "peak_normalized": 4.101479899966149e-07,
+              "correctly_rounded_fraction": 0.019204389574759947
+            }
+          }
+        },
+        {
+          "index": 18,
+          "changed": true,
+          "cpu_pairs": 3,
+          "gpu_pairs": 3,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 8.519307044522518e-08,
+              "correctly_rounded_fraction": 0.16186556927297668
+            },
+            "direct": {
+              "peak_normalized": 1.9364834902455393e-07,
+              "correctly_rounded_fraction": 0.06172839506172839
+            }
+          }
+        },
+        {
+          "index": 19,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 2.2953388900111844e-07,
+              "correctly_rounded_fraction": 0.0054869684499314125
+            }
+          }
+        },
+        {
+          "index": 20,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 2.6048757151930484e-07,
+              "correctly_rounded_fraction": 0.010973936899862825
+            }
+          }
+        },
+        {
+          "index": 21,
+          "changed": true,
+          "cpu_pairs": 12,
+          "gpu_pairs": 12,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              8,
+              21
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 7.334157164183676e-09,
+              "correctly_rounded_fraction": 0.27434842249657065
+            },
+            "direct": {
+              "peak_normalized": 2.163394524826808e-07,
+              "correctly_rounded_fraction": 0.03429355281207133
+            }
+          }
+        },
+        {
+          "index": 22,
+          "changed": true,
+          "cpu_pairs": 6,
+          "gpu_pairs": 6,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              2,
+              15
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              9,
+              22
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.1683755439120364e-07,
+              "correctly_rounded_fraction": 0.1906721536351166
+            },
+            "direct": {
+              "peak_normalized": 2.60637658894165e-07,
+              "correctly_rounded_fraction": 0.13854595336076816
+            }
+          }
+        },
+        {
+          "index": 23,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              12,
+              25
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.5695505427916596e-08,
+              "correctly_rounded_fraction": 0.3196159122085048
+            },
+            "direct": {
+              "peak_normalized": 1.2125899050596137e-06,
+              "correctly_rounded_fraction": 0.0054869684499314125
+            }
+          }
+        },
+        {
+          "index": 24,
+          "changed": true,
+          "cpu_pairs": 12,
+          "gpu_pairs": 12,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              11,
+              24
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.479515006183973e-08,
+              "correctly_rounded_fraction": 0.1467764060356653
+            },
+            "direct": {
+              "peak_normalized": 4.125858149765921e-07,
+              "correctly_rounded_fraction": 0.00823045267489712
+            }
+          }
+        },
+        {
+          "index": 25,
+          "changed": true,
+          "cpu_pairs": 11,
+          "gpu_pairs": 11,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 9.362010243156273e-08,
+              "correctly_rounded_fraction": 0.15775034293552812
+            },
+            "direct": {
+              "peak_normalized": 3.5610497472771545e-07,
+              "correctly_rounded_fraction": 0.010973936899862825
+            }
+          }
+        },
+        {
+          "index": 26,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              4,
+              17
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.7716792163330682e-08,
+              "correctly_rounded_fraction": 0.2962962962962963
+            },
+            "direct": {
+              "peak_normalized": 2.0683659246972963e-07,
+              "correctly_rounded_fraction": 0.02194787379972565
+            }
+          }
+        },
+        {
+          "index": 27,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              4,
+              17
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.0766295667282832e-08,
+              "correctly_rounded_fraction": 0.4430727023319616
+            },
+            "direct": {
+              "peak_normalized": 2.9732218406766756e-07,
+              "correctly_rounded_fraction": 0.015089163237311385
+            }
+          }
+        },
+        {
+          "index": 28,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 3.916492698379319e-07,
+              "correctly_rounded_fraction": 0.013717421124828532
+            }
+          }
+        },
+        {
+          "index": 29,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 3.8790446881469554e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 30,
+          "changed": true,
+          "cpu_pairs": 10,
+          "gpu_pairs": 10,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              5,
+              18
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 7.531167945801441e-08,
+              "correctly_rounded_fraction": 0.2757201646090535
+            },
+            "direct": {
+              "peak_normalized": 3.577606020973517e-07,
+              "correctly_rounded_fraction": 0.04801097393689986
+            }
+          }
+        },
+        {
+          "index": 31,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.1223839512070053e-08,
+              "correctly_rounded_fraction": 0.42386831275720166
+            },
+            "direct": {
+              "peak_normalized": 1.1441957983622548e-06,
+              "correctly_rounded_fraction": 0.012345679012345678
+            }
+          }
+        },
+        {
+          "index": 32,
+          "changed": true,
+          "cpu_pairs": 9,
+          "gpu_pairs": 9,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              10,
+              23
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              5,
+              18
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.625352791224646e-07,
+              "correctly_rounded_fraction": 0.16049382716049382
+            },
+            "direct": {
+              "peak_normalized": 5.833555569386923e-07,
+              "correctly_rounded_fraction": 0.0850480109739369
+            }
+          }
+        },
+        {
+          "index": 33,
+          "changed": true,
+          "cpu_pairs": 10,
+          "gpu_pairs": 10,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              4,
+              17
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.6423273956360865e-07,
+              "correctly_rounded_fraction": 0.07133058984910837
+            },
+            "direct": {
+              "peak_normalized": 3.965462415003439e-07,
+              "correctly_rounded_fraction": 0.03429355281207133
+            }
+          }
+        },
+        {
+          "index": 34,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              11,
+              24
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.5873128603406777e-08,
+              "correctly_rounded_fraction": 0.3278463648834019
+            },
+            "direct": {
+              "peak_normalized": 3.3213409989576195e-07,
+              "correctly_rounded_fraction": 0.027434842249657063
+            }
+          }
+        },
+        {
+          "index": 35,
+          "changed": true,
+          "cpu_pairs": 9,
+          "gpu_pairs": 9,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.618324936132732e-08,
+              "correctly_rounded_fraction": 0.2345679012345679
+            },
+            "direct": {
+              "peak_normalized": 2.417950740962832e-07,
+              "correctly_rounded_fraction": 0.039780521262002745
+            }
+          }
+        }
+      ],
+      "changed": {
+        "n": 28,
+        "mean_peaks": {
+          "direct": 4.292183760922244e-07,
+          "gpu_blind": 1.1529097377590483e-07
+        },
+        "wins": 27,
+        "losses": 1,
+        "parity_cases": 28
+      },
+      "all_parity_cases": 36,
+      "timings_ms_36_case_batch": {
+        "direct": {
+          "median": 0.473084,
+          "samples": [
+            0.489917,
+            0.486208,
+            0.473084,
+            0.449459,
+            0.458375,
+            0.563417,
+            0.473
+          ]
+        },
+        "gpu_blind": {
+          "median": 6.139667,
+          "samples": [
+            6.139667,
+            5.975208,
+            6.010916,
+            5.947042,
+            6.552834,
+            6.686583,
+            7.56325
+          ]
+        }
+      }
+    },
+    "fresh": {
+      "cases": [
+        {
+          "index": 0,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 7.031799284215154e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              4,
+              17
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.205948028206297e-08,
+              "correctly_rounded_fraction": 0.40329218106995884
+            },
+            "direct": {
+              "peak_normalized": 4.3852492592988437e-07,
+              "correctly_rounded_fraction": 0.00411522633744856
+            }
+          }
+        },
+        {
+          "index": 2,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              5,
+              18
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 6.669297966255451e-09,
+              "correctly_rounded_fraction": 0.7297668038408779
+            },
+            "direct": {
+              "peak_normalized": 2.157843584770115e-07,
+              "correctly_rounded_fraction": 0.0027434842249657062
+            }
+          }
+        },
+        {
+          "index": 3,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 2.4439263294229477e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "changed": true,
+          "cpu_pairs": 11,
+          "gpu_pairs": 11,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              12,
+              25
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              5,
+              18
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 4.21260671771975e-08,
+              "correctly_rounded_fraction": 0.32098765432098764
+            },
+            "direct": {
+              "peak_normalized": 6.299333703287466e-07,
+              "correctly_rounded_fraction": 0.019204389574759947
+            }
+          }
+        },
+        {
+          "index": 5,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.840198239941269e-08,
+              "correctly_rounded_fraction": 0.50480109739369
+            },
+            "direct": {
+              "peak_normalized": 5.281734550930769e-07,
+              "correctly_rounded_fraction": 0.024691358024691357
+            }
+          }
+        },
+        {
+          "index": 6,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.218925334892526e-08,
+              "correctly_rounded_fraction": 0.7530864197530864
+            },
+            "direct": {
+              "peak_normalized": 7.292895085167557e-07,
+              "correctly_rounded_fraction": 0.0027434842249657062
+            }
+          }
+        },
+        {
+          "index": 7,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.4543625813245275e-08,
+              "correctly_rounded_fraction": 0.345679012345679
+            },
+            "direct": {
+              "peak_normalized": 3.7506816005108374e-07,
+              "correctly_rounded_fraction": 0.0027434842249657062
+            }
+          }
+        },
+        {
+          "index": 8,
+          "changed": true,
+          "cpu_pairs": 12,
+          "gpu_pairs": 12,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              9,
+              22
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              3,
+              16
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.862427834591607e-08,
+              "correctly_rounded_fraction": 0.2880658436213992
+            },
+            "direct": {
+              "peak_normalized": 2.1413016650596864e-07,
+              "correctly_rounded_fraction": 0.06858710562414266
+            }
+          }
+        },
+        {
+          "index": 9,
+          "changed": true,
+          "cpu_pairs": 11,
+          "gpu_pairs": 11,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              12,
+              25
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              2,
+              15
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.7167842882104902e-07,
+              "correctly_rounded_fraction": 0.12208504801097393
+            },
+            "direct": {
+              "peak_normalized": 3.876168113846675e-07,
+              "correctly_rounded_fraction": 0.07407407407407407
+            }
+          }
+        },
+        {
+          "index": 10,
+          "changed": true,
+          "cpu_pairs": 11,
+          "gpu_pairs": 11,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              11,
+              24
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.480660470210213e-08,
+              "correctly_rounded_fraction": 0.37997256515775035
+            },
+            "direct": {
+              "peak_normalized": 3.6242145434746183e-07,
+              "correctly_rounded_fraction": 0.03429355281207133
+            }
+          }
+        },
+        {
+          "index": 11,
+          "changed": true,
+          "cpu_pairs": 3,
+          "gpu_pairs": 3,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 5.204668887725198e-07,
+              "correctly_rounded_fraction": 0.05761316872427984
+            },
+            "direct": {
+              "peak_normalized": 6.250747313264695e-07,
+              "correctly_rounded_fraction": 0.05486968449931413
+            }
+          }
+        },
+        {
+          "index": 12,
+          "changed": true,
+          "cpu_pairs": 8,
+          "gpu_pairs": 8,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              4,
+              17
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.764260158674816e-07,
+              "correctly_rounded_fraction": 0.16323731138545952
+            },
+            "direct": {
+              "peak_normalized": 4.07073933010757e-07,
+              "correctly_rounded_fraction": 0.09739368998628258
+            }
+          }
+        },
+        {
+          "index": 13,
+          "changed": true,
+          "cpu_pairs": 3,
+          "gpu_pairs": 3,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              11,
+              24
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              3,
+              16
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.958590798586629e-07,
+              "correctly_rounded_fraction": 0.12208504801097393
+            },
+            "direct": {
+              "peak_normalized": 3.039550003238944e-07,
+              "correctly_rounded_fraction": 0.12757201646090535
+            }
+          }
+        },
+        {
+          "index": 14,
+          "changed": true,
+          "cpu_pairs": 0,
+          "gpu_pairs": 0,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.949273564742666e-07,
+              "correctly_rounded_fraction": 0.2085048010973937
+            },
+            "direct": {
+              "peak_normalized": 2.949273564742666e-07,
+              "correctly_rounded_fraction": 0.2085048010973937
+            }
+          }
+        },
+        {
+          "index": 15,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 3.9145002515887586e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 16,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              7,
+              20
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              1,
+              14
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.158396289205953e-08,
+              "correctly_rounded_fraction": 0.2812071330589849
+            },
+            "direct": {
+              "peak_normalized": 4.1781731867203613e-07,
+              "correctly_rounded_fraction": 0.03155006858710562
+            }
+          }
+        },
+        {
+          "index": 17,
+          "changed": true,
+          "cpu_pairs": 11,
+          "gpu_pairs": 11,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              9,
+              22
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 6.366740072315288e-08,
+              "correctly_rounded_fraction": 0.2962962962962963
+            },
+            "direct": {
+              "peak_normalized": 2.201785376434146e-07,
+              "correctly_rounded_fraction": 0.03566529492455418
+            }
+          }
+        },
+        {
+          "index": 18,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 2.685665190633921e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 19,
+          "changed": true,
+          "cpu_pairs": 5,
+          "gpu_pairs": 5,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              7,
+              20
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.061378689639781e-07,
+              "correctly_rounded_fraction": 0.2222222222222222
+            },
+            "direct": {
+              "peak_normalized": 2.8081128063383737e-07,
+              "correctly_rounded_fraction": 0.19478737997256515
+            }
+          }
+        },
+        {
+          "index": 20,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              7,
+              20
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              5,
+              18
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.4159203467795134e-08,
+              "correctly_rounded_fraction": 0.29766803840877915
+            },
+            "direct": {
+              "peak_normalized": 1.1027092498365e-06,
+              "correctly_rounded_fraction": 0.0054869684499314125
+            }
+          }
+        },
+        {
+          "index": 21,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              9,
+              22
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.3914989332697577e-08,
+              "correctly_rounded_fraction": 0.35939643347050754
+            },
+            "direct": {
+              "peak_normalized": 1.0613211268420087e-06,
+              "correctly_rounded_fraction": 0.023319615912208505
+            }
+          }
+        },
+        {
+          "index": 22,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              9,
+              22
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              7,
+              20
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 8.234506226066683e-09,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "direct": {
+              "peak_normalized": 4.931556795276372e-07,
+              "correctly_rounded_fraction": 0.05212620027434842
+            }
+          }
+        },
+        {
+          "index": 23,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              11,
+              24
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              9,
+              22
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 3.449283758564288e-08,
+              "correctly_rounded_fraction": 0.33607681755829905
+            },
+            "direct": {
+              "peak_normalized": 4.093639945656289e-07,
+              "correctly_rounded_fraction": 0.0438957475994513
+            }
+          }
+        },
+        {
+          "index": 24,
+          "changed": true,
+          "cpu_pairs": 12,
+          "gpu_pairs": 12,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              11,
+              24
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.238278408316166e-07,
+              "correctly_rounded_fraction": 0.2194787379972565
+            },
+            "direct": {
+              "peak_normalized": 2.9352233902173493e-07,
+              "correctly_rounded_fraction": 0.01646090534979424
+            }
+          }
+        },
+        {
+          "index": 25,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              3,
+              16
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 2.8168320461607152e-08,
+              "correctly_rounded_fraction": 0.6310013717421125
+            },
+            "direct": {
+              "peak_normalized": 3.7830846666630025e-07,
+              "correctly_rounded_fraction": 0.00823045267489712
+            }
+          }
+        },
+        {
+          "index": 26,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 4.3315091425017776e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 27,
+          "changed": true,
+          "cpu_pairs": 3,
+          "gpu_pairs": 3,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              7,
+              20
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              11,
+              24
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 5.040376642749474e-07,
+              "correctly_rounded_fraction": 0.11385459533607682
+            },
+            "direct": {
+              "peak_normalized": 6.456370825177699e-07,
+              "correctly_rounded_fraction": 0.07544581618655692
+            }
+          }
+        },
+        {
+          "index": 28,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              7,
+              20
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              11,
+              24
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.948706054224545e-08,
+              "correctly_rounded_fraction": 0.6899862825788752
+            },
+            "direct": {
+              "peak_normalized": 1.2859228364556175e-07,
+              "correctly_rounded_fraction": 0.06584362139917696
+            }
+          }
+        },
+        {
+          "index": 29,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.3504722989325392e-08,
+              "correctly_rounded_fraction": 0.3717421124828532
+            },
+            "direct": {
+              "peak_normalized": 1.9451899898835334e-07,
+              "correctly_rounded_fraction": 0.05761316872427984
+            }
+          }
+        },
+        {
+          "index": 30,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              12,
+              25
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 7.420993823027959e-08,
+              "correctly_rounded_fraction": 0.4458161865569273
+            },
+            "direct": {
+              "peak_normalized": 4.3036960941314246e-07,
+              "correctly_rounded_fraction": 0.07544581618655692
+            }
+          }
+        },
+        {
+          "index": 31,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 5.936728695021429e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 32,
+          "changed": true,
+          "cpu_pairs": 10,
+          "gpu_pairs": 10,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              0,
+              13
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 5.111296443881809e-08,
+              "correctly_rounded_fraction": 0.3196159122085048
+            },
+            "direct": {
+              "peak_normalized": 2.929590579668705e-07,
+              "correctly_rounded_fraction": 0.1550068587105624
+            }
+          }
+        },
+        {
+          "index": 33,
+          "changed": true,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              5,
+              18
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 1.348090103861336e-08,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "direct": {
+              "peak_normalized": 3.9973940004281545e-07,
+              "correctly_rounded_fraction": 0.02880658436213992
+            }
+          }
+        },
+        {
+          "index": 34,
+          "changed": false,
+          "cpu_pairs": 13,
+          "gpu_pairs": 13,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              4,
+              17
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              8,
+              21
+            ],
+            [
+              9,
+              22
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              12,
+              25
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct": {
+              "peak_normalized": 3.519751209250688e-07,
+              "correctly_rounded_fraction": 0.0
+            }
+          }
+        },
+        {
+          "index": 35,
+          "changed": true,
+          "cpu_pairs": 9,
+          "gpu_pairs": 9,
+          "same_unordered_pairs": true,
+          "symmetric_difference_count": 0,
+          "pairs": [
+            [
+              10,
+              23
+            ],
+            [
+              7,
+              20
+            ],
+            [
+              6,
+              19
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              12,
+              25
+            ],
+            [
+              1,
+              14
+            ],
+            [
+              11,
+              24
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              3,
+              16
+            ]
+          ],
+          "scores": {
+            "gpu_blind": {
+              "peak_normalized": 6.525489405184462e-08,
+              "correctly_rounded_fraction": 0.1646090534979424
+            },
+            "direct": {
+              "peak_normalized": 4.567842583629124e-07,
+              "correctly_rounded_fraction": 0.03566529492455418
+            }
+          }
+        }
+      ],
+      "changed": {
+        "n": 29,
+        "mean_peaks": {
+          "direct": 4.385435143488472e-07,
+          "gpu_blind": 1.0876046330619958e-07
+        },
+        "wins": 27,
+        "losses": 1,
+        "parity_cases": 29
+      },
+      "all_parity_cases": 36,
+      "timings_ms_36_case_batch": {
+        "direct": {
+          "median": 0.437,
+          "samples": [
+            0.431958,
+            0.398,
+            0.404417,
+            0.437,
+            0.470084,
+            0.487625,
+            0.475333
+          ]
+        },
+        "gpu_blind": {
+          "median": 5.942583,
+          "samples": [
+            5.942583,
+            5.752666,
+            6.024959,
+            5.550625,
+            5.886959,
+            6.826,
+            6.720791
+          ]
+        }
+      }
+    }
+  }
+}

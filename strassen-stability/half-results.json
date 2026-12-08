@@ -1,0 +1,3788 @@
+{
+  "hardware": {
+    "arch": "aarch64",
+    "system": "Linux",
+    "numpy": "2.3.4",
+    "binarySHA256": "a38ad06e569c2b0a932d36b49acb88cb7b639bd49c2535ffe4e826b3884f158f",
+    "exactChecks": 36
+  },
+  "receipts": [
+    {
+      "job": 589,
+      "agent": "runtime",
+      "sourceSHA256": "5bea6687611f77f4af33f701372add2dd3971052924df7ff4712e91e48e1c03d",
+      "image": "sha256:252306b4c454e84a1a41543face381835167898d61d5ba038de11c25ac593fa9",
+      "status": "completed",
+      "exitCode": 0,
+      "elapsed": 1.2654337882995605,
+      "limits": {
+        "Memory": 805306368,
+        "MemorySwap": 805306368,
+        "NanoCpus": 2000000000,
+        "PidsLimit": 24,
+        "NetworkMode": "none",
+        "ReadonlyRootfs": true
+      },
+      "outputSHA256": "7bc401153865ed697e7b65c46f1f1d7c7d3b4a7e0788dab35bf40c260d2fb0e8",
+      "correctness": {
+        "status": "unreviewed"
+      },
+      "proof": {
+        "status": "unreviewed"
+      },
+      "novelty": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "job": 590,
+      "agent": "runtime",
+      "sourceSHA256": "f3823cc4cc88d889b5c69cbc979fcd7761223cbb7d4e52231a7feb797d1c6b7f",
+      "image": "sha256:252306b4c454e84a1a41543face381835167898d61d5ba038de11c25ac593fa9",
+      "status": "completed",
+      "exitCode": 0,
+      "elapsed": 1.252037763595581,
+      "limits": {
+        "Memory": 805306368,
+        "MemorySwap": 805306368,
+        "NanoCpus": 2000000000,
+        "PidsLimit": 24,
+        "NetworkMode": "none",
+        "ReadonlyRootfs": true
+      },
+      "outputSHA256": "198ee6a3911bcfa7b3ecfe1f5a39a88d97e0266f6ed717edbdfea45a31a38683",
+      "correctness": {
+        "status": "unreviewed"
+      },
+      "proof": {
+        "status": "unreviewed"
+      },
+      "novelty": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "job": 591,
+      "agent": "runtime",
+      "sourceSHA256": "43b423d5cb36a9fc9868b8121648b66aaab8c2dc5ddc27d7c9aca501a59ad0d8",
+      "image": "sha256:252306b4c454e84a1a41543face381835167898d61d5ba038de11c25ac593fa9",
+      "status": "completed",
+      "exitCode": 0,
+      "elapsed": 4.3627119064331055,
+      "limits": {
+        "Memory": 805306368,
+        "MemorySwap": 805306368,
+        "NanoCpus": 2000000000,
+        "PidsLimit": 24,
+        "NetworkMode": "none",
+        "ReadonlyRootfs": true
+      },
+      "outputSHA256": "ba5fa4b764aff75c7ca65e3a0285acb71c9acea31c9a0fbd37f5fa256a813e99",
+      "correctness": {
+        "status": "unreviewed"
+      },
+      "proof": {
+        "status": "unreviewed"
+      },
+      "novelty": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "job": 592,
+      "agent": "runtime",
+      "sourceSHA256": "9ce5beec3ff8805d97e218d938e0ec1763b4d0c18e38991481ff0fe386094209",
+      "image": "sha256:252306b4c454e84a1a41543face381835167898d61d5ba038de11c25ac593fa9",
+      "status": "completed",
+      "exitCode": 0,
+      "elapsed": 20.96909499168396,
+      "limits": {
+        "Memory": 805306368,
+        "MemorySwap": 805306368,
+        "NanoCpus": 2000000000,
+        "PidsLimit": 24,
+        "NetworkMode": "none",
+        "ReadonlyRootfs": true
+      },
+      "outputSHA256": "f80ac007dd14d058a3d1449bd95d82267df6484d8c8bdc0831e48e789583574c",
+      "correctness": {
+        "status": "unreviewed"
+      },
+      "proof": {
+        "status": "unreviewed"
+      },
+      "novelty": {
+        "status": "unreviewed"
+      }
+    },
+    {
+      "job": 593,
+      "agent": "runtime",
+      "sourceSHA256": "4784064ee0dcaa2704e99f99fe334b915a3ebc38b4ff3354aa762521f13e1725",
+      "image": "sha256:252306b4c454e84a1a41543face381835167898d61d5ba038de11c25ac593fa9",
+      "status": "completed",
+      "exitCode": 0,
+      "elapsed": 185.98529505729675,
+      "limits": {
+        "Memory": 805306368,
+        "MemorySwap": 805306368,
+        "NanoCpus": 2000000000,
+        "PidsLimit": 24,
+        "NetworkMode": "none",
+        "ReadonlyRootfs": true
+      },
+      "outputSHA256": "29c2de4012ed8d3a7515b5d73a9fa8d96091eedd4a31c6221fdea3274c3920f1",
+      "correctness": {
+        "status": "unreviewed"
+      },
+      "proof": {
+        "status": "unreviewed"
+      },
+      "novelty": {
+        "status": "unreviewed"
+      }
+    }
+  ],
+  "replay": {
+    "bitwiseChecks": 108,
+    "subnormalEntries": 125
+  },
+  "replayReceipt": {
+    "job": 594,
+    "agent": "runtime",
+    "sourceSHA256": "d03ad2202d7fad4d1e90fe4e7ae719eb0f8128ed58f9151041f40311c19f78ec",
+    "image": "sha256:252306b4c454e84a1a41543face381835167898d61d5ba038de11c25ac593fa9",
+    "status": "completed",
+    "exitCode": 0,
+    "elapsed": 1.2334558963775635,
+    "limits": {
+      "Memory": 805306368,
+      "MemorySwap": 805306368,
+      "NanoCpus": 2000000000,
+      "PidsLimit": 24,
+      "NetworkMode": "none",
+      "ReadonlyRootfs": true
+    },
+    "outputSHA256": "d451060ba9c03c6ca796014324601d043494a3fd66952f20cceb5bef054fc887",
+    "correctness": {
+      "status": "unreviewed"
+    },
+    "proof": {
+      "status": "unreviewed"
+    },
+    "novelty": {
+      "status": "unreviewed"
+    }
+  },
+  "cases": 108,
+  "depths": {
+    "2": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0,
+          "medianFrobRelFinite": 0.0
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0,
+          "medianFrobRelFinite": 0.0
+        },
+        "stationary": {
+          "passes": 11,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0006798111157722633,
+          "medianFrobRelFinite": 0.0004449138644247657
+        },
+        "four_state": {
+          "passes": 11,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0014344391592222379,
+          "medianFrobRelFinite": 0.0008567250154591941
+        },
+        "orthogonal_absolute": {
+          "passes": 10,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0007505213102816731,
+          "medianFrobRelFinite": 0.0006398800582206012
+        },
+        "strassen_level": {
+          "passes": 11,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0006900683243472787,
+          "medianFrobRelFinite": 0.00044279668648810634
+        },
+        "winograd_stationary": {
+          "passes": 10,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0010114050852727285,
+          "medianFrobRelFinite": 0.0007636500816010209
+        },
+        "winograd_level": {
+          "passes": 9,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0008250673680418922,
+          "medianFrobRelFinite": 0.001032332913632
+        },
+        "winograd_breadth": {
+          "passes": 9,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0014712673958363824,
+          "medianFrobRelFinite": 0.0012498794506674436
+        },
+        "dalberto": {
+          "passes": 10,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0007505213102816731,
+          "medianFrobRelFinite": 0.0006398800582206012
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "four_state": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.001583531274742676,
+            "medianFrobRelFinite": 0.0009998377617126573
+          },
+          "orthogonal_absolute": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0011025358324145535,
+            "medianFrobRelFinite": 0.0007452350672202462
+          },
+          "strassen_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0011025358324145535,
+            "medianFrobRelFinite": 0.0007847501208290277
+          },
+          "winograd_stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.001583531274742676,
+            "medianFrobRelFinite": 0.0013741455666741425
+          },
+          "winograd_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.000791765637371338,
+            "medianFrobRelFinite": 0.0008821787084639157
+          },
+          "winograd_breadth": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.002205071664829107,
+            "medianFrobRelFinite": 0.0019222373716185628
+          },
+          "dalberto": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0011025358324145535,
+            "medianFrobRelFinite": 0.0007452350672202462
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0005012531328320802,
+            "medianFrobRelFinite": 0.0002927768687608228
+          },
+          "four_state": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0005012531328320802,
+            "medianFrobRelFinite": 0.0002927768687608228
+          },
+          "orthogonal_absolute": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0005012531328320802,
+            "medianFrobRelFinite": 0.0004140490185506833
+          },
+          "strassen_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0005012531328320802,
+            "medianFrobRelFinite": 0.0003908615371564279
+          },
+          "winograd_stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0005012531328320802,
+            "medianFrobRelFinite": 0.000358576968476906
+          },
+          "winograd_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0005012531328320802,
+            "medianFrobRelFinite": 0.000358576968476906
+          },
+          "winograd_breadth": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0005012531328320802,
+            "medianFrobRelFinite": 0.000358576968476906
+          },
+          "dalberto": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0005012531328320802,
+            "medianFrobRelFinite": 0.0004140490185506833
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "four_state": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "orthogonal_absolute": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "strassen_level": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "winograd_stationary": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "winograd_level": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.034482758620689655,
+            "medianFrobRelFinite": 0.026590068675225963
+          },
+          "winograd_breadth": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.016129032258064516,
+            "medianFrobRelFinite": 0.01984580179179854
+          },
+          "dalberto": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0009319664492078285,
+            "medianFrobRelFinite": 0.0009393792622467565
+          },
+          "four_state": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.001863932898415657,
+            "medianFrobRelFinite": 0.0012772320660251264
+          },
+          "orthogonal_absolute": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.004659832246039142,
+            "medianFrobRelFinite": 0.002520619064444819
+          },
+          "strassen_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0036231884057971015,
+            "medianFrobRelFinite": 0.0031717094351575727
+          },
+          "winograd_stationary": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.003727865796831314,
+            "medianFrobRelFinite": 0.002730670653148554
+          },
+          "winograd_level": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.003727865796831314,
+            "medianFrobRelFinite": 0.0024853639146762436
+          },
+          "winograd_breadth": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0065237651444548,
+            "medianFrobRelFinite": 0.006502275770676741
+          },
+          "dalberto": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.004659832246039142,
+            "medianFrobRelFinite": 0.002520619064444819
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "losses": 3,
+        "ties": 7,
+        "baselineZeroCases": 4,
+        "wins": 2,
+        "medianPeakRatio": 1.0
+      },
+      "fourVsStationary": {
+        "losses": 3,
+        "baselineZeroCases": 5,
+        "ties": 8,
+        "wins": 1,
+        "medianPeakRatio": 1.0
+      },
+      "dalbertoVsStationary": {
+        "losses": 3,
+        "baselineZeroCases": 5,
+        "ties": 8,
+        "wins": 1,
+        "medianPeakRatio": 1.0
+      }
+    },
+    "3": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.00012742099898063202,
+          "medianFrobRelFinite": 6.482251425720894e-05
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0004453195556834788,
+          "medianFrobRelFinite": 0.00018009736215123006
+        },
+        "stationary": {
+          "passes": 7,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.006836967350120254,
+          "medianFrobRelFinite": 0.004570023031096969
+        },
+        "four_state": {
+          "passes": 6,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.00880578467356125,
+          "medianFrobRelFinite": 0.00633722012375251
+        },
+        "orthogonal_absolute": {
+          "passes": 7,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.005189014710437169,
+          "medianFrobRelFinite": 0.004489165472663317
+        },
+        "strassen_level": {
+          "passes": 7,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.007191619261067797,
+          "medianFrobRelFinite": 0.005271068971031565
+        },
+        "winograd_stationary": {
+          "passes": 6,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.024235366994704417,
+          "medianFrobRelFinite": 0.021767141108532884
+        },
+        "winograd_level": {
+          "passes": 6,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.014624506675328965,
+          "medianFrobRelFinite": 0.012111169163315299
+        },
+        "winograd_breadth": {
+          "passes": 5,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.021591803820728797,
+          "medianFrobRelFinite": 0.016285427984696114
+        },
+        "dalberto": {
+          "passes": 7,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.00539093295096613,
+          "medianFrobRelFinite": 0.0043831694897782545
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0004363001745200698,
+            "medianFrobRelFinite": 0.00018334575761933642
+          },
+          "stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0029691211401425177,
+            "medianFrobRelFinite": 0.0018920743515616725
+          },
+          "four_state": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.003098373353989156,
+            "medianFrobRelFinite": 0.0022633347593186215
+          },
+          "orthogonal_absolute": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.003098373353989156,
+            "medianFrobRelFinite": 0.0017777923408797134
+          },
+          "strassen_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0034904013961605585,
+            "medianFrobRelFinite": 0.0016501118185740277
+          },
+          "winograd_stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.006196746707978312,
+            "medianFrobRelFinite": 0.005088355044712314
+          },
+          "winograd_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.004260263361735089,
+            "medianFrobRelFinite": 0.0038871895044151504
+          },
+          "winograd_breadth": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.004156769596199525,
+            "medianFrobRelFinite": 0.0035555846817594268
+          },
+          "dalberto": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.002711076684740511,
+            "medianFrobRelFinite": 0.0014895170877793778
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00031525851197982345,
+            "medianFrobRelFinite": 0.00022043223023214274
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0006305170239596469,
+            "medianFrobRelFinite": 0.00029207864822571045
+          },
+          "stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.002875399361022364,
+            "medianFrobRelFinite": 0.0014126254614716647
+          },
+          "four_state": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0025559105431309905,
+            "medianFrobRelFinite": 0.0013356984750934678
+          },
+          "orthogonal_absolute": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0025559105431309905,
+            "medianFrobRelFinite": 0.0012673011826313386
+          },
+          "strassen_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0030581039755351682,
+            "medianFrobRelFinite": 0.0014325058716553858
+          },
+          "winograd_stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0010193679918450561,
+            "medianFrobRelFinite": 0.0005210896373091144
+          },
+          "winograd_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0009457755359394704,
+            "medianFrobRelFinite": 0.0006917206599006261
+          },
+          "winograd_breadth": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0019169329073482429,
+            "medianFrobRelFinite": 0.0008846614841187807
+          },
+          "dalberto": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.002875399361022364,
+            "medianFrobRelFinite": 0.0017268869848785088
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.07142857142857142,
+            "medianFrobRelFinite": 0.03857721369991998
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04819277108433735,
+            "medianFrobRelFinite": 0.03575957523774469
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.03669724770642202,
+            "medianFrobRelFinite": 0.03979546771745319
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.11009174311926606,
+            "medianFrobRelFinite": 0.06345311933864715
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.14285714285714285,
+            "medianFrobRelFinite": 0.14630665336099832
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.16666666666666666,
+            "medianFrobRelFinite": 0.12467786328696268
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.1834862385321101,
+            "medianFrobRelFinite": 0.17794310467093447
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.07228915662650602,
+            "medianFrobRelFinite": 0.04160801614041832
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00042319085907744394,
+            "medianFrobRelFinite": 0.00015043499775279324
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00045433893684688776,
+            "medianFrobRelFinite": 0.00017684896668312367
+          },
+          "stationary": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.03046974185357596,
+            "medianFrobRelFinite": 0.019593157596564135
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04189589504866695,
+            "medianFrobRelFinite": 0.03262156442107187
+          },
+          "orthogonal_absolute": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.044821583986074845,
+            "medianFrobRelFinite": 0.02804711552453967
+          },
+          "strassen_level": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04351610095735422,
+            "medianFrobRelFinite": 0.03309926599447884
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.060516292848074485,
+            "medianFrobRelFinite": 0.053268174053791056
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.08336859923825646,
+            "medianFrobRelFinite": 0.058951068493665035
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.09965187119234116,
+            "medianFrobRelFinite": 0.06705607470262638
+          },
+          "dalberto": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04046997389033943,
+            "medianFrobRelFinite": 0.027253575004893418
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "ties": 2,
+        "losses": 6,
+        "wins": 4,
+        "medianPeakRatio": 1.0416666666666665
+      },
+      "fourVsStationary": {
+        "losses": 5,
+        "ties": 2,
+        "wins": 5,
+        "medianPeakRatio": 1.0
+      },
+      "dalbertoVsStationary": {
+        "losses": 3,
+        "ties": 3,
+        "wins": 6,
+        "medianPeakRatio": 0.9375
+      }
+    },
+    "4": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0002906802517231046,
+          "medianFrobRelFinite": 0.0001957736379229416
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0009283641313309895,
+          "medianFrobRelFinite": 0.00039690373605864296
+        },
+        "stationary": {
+          "passes": 5,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.03821290711791469,
+          "medianFrobRelFinite": 0.024741756940366386
+        },
+        "four_state": {
+          "passes": 6,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.03321324221927309,
+          "medianFrobRelFinite": 0.023794015228454035
+        },
+        "orthogonal_absolute": {
+          "passes": 5,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0320178886071347,
+          "medianFrobRelFinite": 0.023129760822424236
+        },
+        "strassen_level": {
+          "passes": 5,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0716033194832323,
+          "medianFrobRelFinite": 0.027464883185709915
+        },
+        "winograd_stationary": {
+          "passes": 3,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.07947539335206319,
+          "medianFrobRelFinite": 0.05751518516087106
+        },
+        "winograd_level": {
+          "passes": 5,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0894018116431811,
+          "medianFrobRelFinite": 0.06470418232169521
+        },
+        "winograd_breadth": {
+          "passes": 4,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.06673995706874129,
+          "medianFrobRelFinite": 0.057304889211961425
+        },
+        "dalberto": {
+          "passes": 5,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.03886930787912124,
+          "medianFrobRelFinite": 0.024403341202176056
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00030998140111593303,
+            "medianFrobRelFinite": 0.0001957860617923915
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0008375209380234506,
+            "medianFrobRelFinite": 0.0004139129222507734
+          },
+          "stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.006490787269681742,
+            "medianFrobRelFinite": 0.003964043281548767
+          },
+          "four_state": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.005716004813477738,
+            "medianFrobRelFinite": 0.0045793295391922525
+          },
+          "orthogonal_absolute": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.005862646566164154,
+            "medianFrobRelFinite": 0.004998235763116784
+          },
+          "strassen_level": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00712957222566646,
+            "medianFrobRelFinite": 0.004426092123906796
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.013237063778580024,
+            "medianFrobRelFinite": 0.009836569208044335
+          },
+          "winograd_level": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.009626955475330927,
+            "medianFrobRelFinite": 0.010235676713361444
+          },
+          "winograd_breadth": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.01109715242881072,
+            "medianFrobRelFinite": 0.010519379400658972
+          },
+          "dalberto": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.007747068676716918,
+            "medianFrobRelFinite": 0.005045813638968651
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00030892801977139327,
+            "medianFrobRelFinite": 0.0002309877286899547
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0009592326139088729,
+            "medianFrobRelFinite": 0.0004957521632133513
+          },
+          "stationary": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0092897812406353,
+            "medianFrobRelFinite": 0.0029668338652538585
+          },
+          "four_state": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.008313349320543565,
+            "medianFrobRelFinite": 0.00271704515748483
+          },
+          "orthogonal_absolute": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.006143242433323344,
+            "medianFrobRelFinite": 0.0026618514757652894
+          },
+          "strassen_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.004942848316342292,
+            "medianFrobRelFinite": 0.002172946502773009
+          },
+          "winograd_stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.002008032128514056,
+            "medianFrobRelFinite": 0.0009249925157297133
+          },
+          "winograd_level": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.002097692538207971,
+            "medianFrobRelFinite": 0.0009958947729624354
+          },
+          "winograd_breadth": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0022475277195085405,
+            "medianFrobRelFinite": 0.0011808129016011109
+          },
+          "dalberto": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.006742583158525622,
+            "medianFrobRelFinite": 0.0029786221963002788
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.16666666666666666,
+            "medianFrobRelFinite": 0.09375326054842675
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.14917127071823205,
+            "medianFrobRelFinite": 0.10118221838929227
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.10555555555555556,
+            "medianFrobRelFinite": 0.09628773926411814
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.13333333333333333,
+            "medianFrobRelFinite": 0.08656661601819658
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.40555555555555556,
+            "medianFrobRelFinite": 0.3292420294818363
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.3614457831325301,
+            "medianFrobRelFinite": 0.28882902434522534
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.5555555555555556,
+            "medianFrobRelFinite": 0.6136542304023243
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.12048192771084337,
+            "medianFrobRelFinite": 0.0989542548096631
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00024826216484607745,
+            "medianFrobRelFinite": 0.0001788052405230826
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0009930486593843098,
+            "medianFrobRelFinite": 0.00037989454986651254
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.15714995034756704,
+            "medianFrobRelFinite": 0.09790518411186647
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.13828202581926513,
+            "medianFrobRelFinite": 0.08772170740552118
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.21871896722939424,
+            "medianFrobRelFinite": 0.1156334328601792
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.14285714285714285,
+            "medianFrobRelFinite": 0.07366169906821282
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.16588345864661655,
+            "medianFrobRelFinite": 0.12787912702438012
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.39267605633802816,
+            "medianFrobRelFinite": 0.25842465514264157
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.30685203574975173,
+            "medianFrobRelFinite": 0.28463766812015723
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.11842105263157894,
+            "medianFrobRelFinite": 0.09965223251818954
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "wins": 4,
+        "losses": 8,
+        "medianPeakRatio": 1.1116352201257862
+      },
+      "fourVsStationary": {
+        "wins": 10,
+        "losses": 2,
+        "medianPeakRatio": 0.876332040787017
+      },
+      "dalbertoVsStationary": {
+        "losses": 3,
+        "wins": 9,
+        "medianPeakRatio": 0.822027972027972
+      }
+    },
+    "5": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.00033414207382678057,
+          "medianFrobRelFinite": 0.0002189987142879113
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0012158657144453126,
+          "medianFrobRelFinite": 0.000633597780737009
+        },
+        "stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.20585090181205437,
+          "medianFrobRelFinite": 0.0727721027389615
+        },
+        "four_state": {
+          "passes": 1,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.1003216689461888,
+          "medianFrobRelFinite": 0.05775631683346207
+        },
+        "orthogonal_absolute": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.12199682559646523,
+          "medianFrobRelFinite": 0.06447375034914068
+        },
+        "strassen_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.17367816982839093,
+          "medianFrobRelFinite": 0.06075325980825446
+        },
+        "winograd_stationary": {
+          "passes": 3,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.437618447033355,
+          "medianFrobRelFinite": 0.33394215829072527
+        },
+        "winograd_level": {
+          "passes": 2,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.3954431518225055,
+          "medianFrobRelFinite": 0.22432398722446276
+        },
+        "winograd_breadth": {
+          "passes": 3,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.33397525707296943,
+          "medianFrobRelFinite": 0.23840294269133216
+        },
+        "dalberto": {
+          "passes": 1,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.08537826413741029,
+          "medianFrobRelFinite": 0.05667701733031
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00033350008337502084,
+            "medianFrobRelFinite": 0.0002208949954471771
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.001167250291812573,
+            "medianFrobRelFinite": 0.0006315229646913823
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.014674003668500918,
+            "medianFrobRelFinite": 0.00842075999212633
+          },
+          "four_state": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.01056758138742117,
+            "medianFrobRelFinite": 0.008481362596494712
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.011931140276120675,
+            "medianFrobRelFinite": 0.008360290724404812
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.017842254460563617,
+            "medianFrobRelFinite": 0.008505449438763114
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.03585125896281474,
+            "medianFrobRelFinite": 0.027361996785714778
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.036816089994886655,
+            "medianFrobRelFinite": 0.027811878874370432
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.053058938821223575,
+            "medianFrobRelFinite": 0.04554502356479661
+          },
+          "dalberto": {
+            "passes": 1,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.010056246804158855,
+            "medianFrobRelFinite": 0.008287561587071333
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003390405153415833,
+            "medianFrobRelFinite": 0.0002221071547650259
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0017799627055433125,
+            "medianFrobRelFinite": 0.0006855087672738464
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.02234683629059257,
+            "medianFrobRelFinite": 0.004607698754097223
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.019410069503305646,
+            "medianFrobRelFinite": 0.004723031128155368
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.013307666555071979,
+            "medianFrobRelFinite": 0.004351856235193318
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.020172910662824207,
+            "medianFrobRelFinite": 0.004509113951700785
+          },
+          "winograd_stationary": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.008052212239362604,
+            "medianFrobRelFinite": 0.002538488402519069
+          },
+          "winograd_level": {
+            "passes": 2,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.008620689655172414,
+            "medianFrobRelFinite": 0.0027212757707081167
+          },
+          "winograd_breadth": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.005933209018477708,
+            "medianFrobRelFinite": 0.0022924573635764657
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.013900661129004916,
+            "medianFrobRelFinite": 0.004537511639037729
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.5642857142857143,
+            "medianFrobRelFinite": 0.2014325698655428
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.2701612903225806,
+            "medianFrobRelFinite": 0.19637082972124784
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.25,
+            "medianFrobRelFinite": 0.19941453838825396
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.45564516129032256,
+            "medianFrobRelFinite": 0.19694078940201862
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.6428571428571428,
+            "medianFrobRelFinite": 1.0187862736725795
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.407258064516129,
+            "medianFrobRelFinite": 0.8215090808437655
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.064516129032258,
+            "medianFrobRelFinite": 0.8598281084345678
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.3038461538461538,
+            "medianFrobRelFinite": 0.2057705922682457
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003448870494912916,
+            "medianFrobRelFinite": 0.00021799719206723448
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.001218875152359394,
+            "medianFrobRelFinite": 0.0006356725967826358
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.4252577319587629,
+            "medianFrobRelFinite": 0.1972412515803896
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.2260460885385082,
+            "medianFrobRelFinite": 0.18399769942270253
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.3161006670709521,
+            "medianFrobRelFinite": 0.1938072387941727
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.4259098032387254,
+            "medianFrobRelFinite": 0.19718204075331608
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.0205207794447317,
+            "medianFrobRelFinite": 0.6320339395008197
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.0322922983626441,
+            "medianFrobRelFinite": 0.7646731282231666
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.9528502122498483,
+            "medianFrobRelFinite": 0.670805461490903
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.23802304426925408,
+            "medianFrobRelFinite": 0.1872153240663586
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "losses": 8,
+        "wins": 4,
+        "medianPeakRatio": 1.0570692984338126
+      },
+      "fourVsStationary": {
+        "wins": 11,
+        "losses": 1,
+        "medianPeakRatio": 0.6738215488215489
+      },
+      "dalbertoVsStationary": {
+        "wins": 12,
+        "medianPeakRatio": 0.6312578222778473
+      }
+    },
+    "6": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0003169433413369903,
+          "medianFrobRelFinite": 0.00022030609308480633
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.002118612236921195,
+          "medianFrobRelFinite": 0.0009591373430361866
+        },
+        "stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.32971510160246364,
+          "medianFrobRelFinite": 0.11840274785602316
+        },
+        "four_state": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.17216292065517771,
+          "medianFrobRelFinite": 0.1132973315295042
+        },
+        "orthogonal_absolute": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.1856275665278274,
+          "medianFrobRelFinite": 0.1164684759762643
+        },
+        "strassen_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.34830491121570045,
+          "medianFrobRelFinite": 0.11415226920536664
+        },
+        "winograd_stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.7836914240011633,
+          "medianFrobRelFinite": 0.48592371900678466
+        },
+        "winograd_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.9615507452238522,
+          "medianFrobRelFinite": 0.43470331083888863
+        },
+        "winograd_breadth": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.5823203948744453,
+          "medianFrobRelFinite": 0.5441212253377417
+        },
+        "dalberto": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.18981339816841933,
+          "medianFrobRelFinite": 0.11564919128376558
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003178976369608986,
+            "medianFrobRelFinite": 0.0002204573305575532
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0024372152167002224,
+            "medianFrobRelFinite": 0.0010393762565838534
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04493401679572472,
+            "medianFrobRelFinite": 0.018474367565870474
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.024372152167002226,
+            "medianFrobRelFinite": 0.019235194248001183
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.02702129914167638,
+            "medianFrobRelFinite": 0.01832560822638583
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04755153233722325,
+            "medianFrobRelFinite": 0.018991897645329103
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.2097064745152061,
+            "medianFrobRelFinite": 0.09996947468818443
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.1601011164946282,
+            "medianFrobRelFinite": 0.08137524716758522
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.15557194017274067,
+            "medianFrobRelFinite": 0.10444428002985157
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.023775766168611625,
+            "medianFrobRelFinite": 0.018421834512187055
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003400782179901377,
+            "medianFrobRelFinite": 0.0002179047832289605
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0025930964121748004,
+            "medianFrobRelFinite": 0.0009446342910164202
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.05554614733276884,
+            "medianFrobRelFinite": 0.008083549119896737
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.05122777307366638,
+            "medianFrobRelFinite": 0.007659328594603674
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04110549943883277,
+            "medianFrobRelFinite": 0.008683357136074201
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.05088420336677436,
+            "medianFrobRelFinite": 0.007361151712320763
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.018534262880462508,
+            "medianFrobRelFinite": 0.003725734542556067
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0161727349703641,
+            "medianFrobRelFinite": 0.003600170655096805
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.012906846240179574,
+            "medianFrobRelFinite": 0.004223584166877178
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.029926883183132122,
+            "medianFrobRelFinite": 0.008094397157176574
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.7321016166281755,
+            "medianFrobRelFinite": 0.3737207760604319
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.49430523917995445,
+            "medianFrobRelFinite": 0.40093195154999894
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.5958429561200924,
+            "medianFrobRelFinite": 0.41398314547941045
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.8799076212471132,
+            "medianFrobRelFinite": 0.4231482335056073
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 4.888030888030888,
+            "medianFrobRelFinite": 2.6601903366699324
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 5.579150579150579,
+            "medianFrobRelFinite": 3.8449377211051057
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.6833976833976836,
+            "medianFrobRelFinite": 2.803500450354925
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.5535307517084282,
+            "medianFrobRelFinite": 0.41690741011108945
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003123048094940662,
+            "medianFrobRelFinite": 0.0002228527063236985
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.002051090807383927,
+            "medianFrobRelFinite": 0.0010043070034380756
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.7156442289763192,
+            "medianFrobRelFinite": 0.2831450296679229
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.3454223382435204,
+            "medianFrobRelFinite": 0.3001670243973602
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.40901519883406207,
+            "medianFrobRelFinite": 0.29178163651086186
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.7689725899683013,
+            "medianFrobRelFinite": 0.30389714211934415
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.2210516501957858,
+            "medianFrobRelFinite": 1.2349375119492243
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.9048107402573184,
+            "medianFrobRelFinite": 1.700371150626248
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.5523429710867398,
+            "medianFrobRelFinite": 1.5310441296102009
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.3465965739146198,
+            "medianFrobRelFinite": 0.29568971328742444
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "losses": 5,
+        "wins": 6,
+        "ties": 1,
+        "medianPeakRatio": 0.9655172413793103
+      },
+      "fourVsStationary": {
+        "wins": 11,
+        "losses": 1,
+        "medianPeakRatio": 0.5468422208128019
+      },
+      "dalbertoVsStationary": {
+        "wins": 12,
+        "medianPeakRatio": 0.5706892348848984
+      }
+    },
+    "7": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.000265845388157753,
+          "medianFrobRelFinite": 0.00021350821900925477
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0030117291403284232,
+          "medianFrobRelFinite": 0.0014154022537194739
+        },
+        "stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 1.1237945464726697,
+          "medianFrobRelFinite": 0.38451077264413214
+        },
+        "four_state": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.5712060261834211,
+          "medianFrobRelFinite": 0.3835356598312735
+        },
+        "orthogonal_absolute": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.4990536267046033,
+          "medianFrobRelFinite": 0.37685985040176506
+        },
+        "strassen_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.9287829636880682,
+          "medianFrobRelFinite": 0.368204946450533
+        },
+        "winograd_stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 3.8931315140676426,
+          "medianFrobRelFinite": 2.0805146308264217
+        },
+        "winograd_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 3.0710300142824023,
+          "medianFrobRelFinite": 1.8945035227257654
+        },
+        "winograd_breadth": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 2.9695482180459063,
+          "medianFrobRelFinite": 2.532816559454998
+        },
+        "dalberto": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.5289733432591749,
+          "medianFrobRelFinite": 0.38083566888562514
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003438395415472779,
+            "medianFrobRelFinite": 0.00022084986168821512
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0029467232437529467,
+            "medianFrobRelFinite": 0.001523932517981424
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.10490334747760491,
+            "medianFrobRelFinite": 0.03705385435179821
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04475644699140401,
+            "medianFrobRelFinite": 0.03729322827482515
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.039312320916905445,
+            "medianFrobRelFinite": 0.037753309546398287
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.11067892503536068,
+            "medianFrobRelFinite": 0.037398051153337185
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.4105964167845356,
+            "medianFrobRelFinite": 0.2123830605952229
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.3626904243743199,
+            "medianFrobRelFinite": 0.20415099549748544
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.2643210749646393,
+            "medianFrobRelFinite": 0.24795324232044744
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04249174917491749,
+            "medianFrobRelFinite": 0.0380515838953158
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003802010312952974,
+            "medianFrobRelFinite": 0.00020493492503069472
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00431935021948872,
+            "medianFrobRelFinite": 0.0012931483670543726
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.14195756005988167,
+            "medianFrobRelFinite": 0.014720315340503096
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.11838509611957322,
+            "medianFrobRelFinite": 0.015068939693746697
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0664919829803601,
+            "medianFrobRelFinite": 0.01710795778459142
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.1750588123470285,
+            "medianFrobRelFinite": 0.016925013618006773
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.04163201292683506,
+            "medianFrobRelFinite": 0.00769289443879959
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.05021755330656987,
+            "medianFrobRelFinite": 0.00801697620605755
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.029495901343782303,
+            "medianFrobRelFinite": 0.007165641117402627
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.08635315923294441,
+            "medianFrobRelFinite": 0.016425940160869443
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.9069767441860463,
+            "medianFrobRelFinite": 0.8520474038661416
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.0248833592534992,
+            "medianFrobRelFinite": 0.82350286573067
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.0208955223880598,
+            "medianFrobRelFinite": 0.8234625797004711
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.088646967340591,
+            "medianFrobRelFinite": 0.7778528605222729
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 11.564541213063764,
+            "medianFrobRelFinite": 6.780534239257314
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 15.006220839813375,
+            "medianFrobRelFinite": 7.847387623055058
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 9.314152410575428,
+            "medianFrobRelFinite": 7.866557969926969
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.0626865671641792,
+            "medianFrobRelFinite": 0.8362314256749691
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0002470660901791229,
+            "medianFrobRelFinite": 0.00021908080849888614
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0030586651985073715,
+            "medianFrobRelFinite": 0.0015446349987367602
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.5612463485881207,
+            "medianFrobRelFinite": 0.7901541470491803
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.9959851760345892,
+            "medianFrobRelFinite": 0.7467026505149689
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.3858200281397197,
+            "medianFrobRelFinite": 0.7947587971834051
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.2553067185978577,
+            "medianFrobRelFinite": 0.7758048440874147
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 7.732118591723286,
+            "medianFrobRelFinite": 4.614726709238563
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 7.839662447257384,
+            "medianFrobRelFinite": 4.758934642080911
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 7.498623600660672,
+            "medianFrobRelFinite": 5.907742944866223
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.1878610840636157,
+            "medianFrobRelFinite": 0.7898315393364196
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "wins": 7,
+        "losses": 5,
+        "medianPeakRatio": 0.972251636892733
+      },
+      "fourVsStationary": {
+        "wins": 12,
+        "medianPeakRatio": 0.4435399281991149
+      },
+      "dalbertoVsStationary": {
+        "wins": 12,
+        "medianPeakRatio": 0.4325346992729676
+      }
+    },
+    "8": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0003198977330132727,
+          "medianFrobRelFinite": 0.00020688552856121934
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.005266984866676158,
+          "medianFrobRelFinite": 0.002031714992461492
+        },
+        "stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 2.2047240784406976,
+          "medianFrobRelFinite": 0.6863902585846925
+        },
+        "four_state": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 1.0168133691982484,
+          "medianFrobRelFinite": 0.6858028261602915
+        },
+        "orthogonal_absolute": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.8615350618319706,
+          "medianFrobRelFinite": 0.6797871234046632
+        },
+        "strassen_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 2.2515787779760754,
+          "medianFrobRelFinite": 0.7026491352186759
+        },
+        "winograd_stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 13.248591273093876,
+          "medianFrobRelFinite": 6.745307678443376
+        },
+        "winograd_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 14.944758045288866,
+          "medianFrobRelFinite": 6.5805811480545895
+        },
+        "winograd_breadth": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 7.1373926166078885,
+          "medianFrobRelFinite": 6.579759563675095
+        },
+        "dalberto": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.8293632851817061,
+          "medianFrobRelFinite": 0.6838737042314936
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003252296934710139,
+            "medianFrobRelFinite": 0.00021639476556981605
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.005772827059110497,
+            "medianFrobRelFinite": 0.0022843504182907567
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.24927076025551084,
+            "medianFrobRelFinite": 0.0784791310585223
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.09553622245711034,
+            "medianFrobRelFinite": 0.07601391800409947
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.08089945722408891,
+            "medianFrobRelFinite": 0.07513926243656723
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.21351329376372064,
+            "medianFrobRelFinite": 0.0757387634701554
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.6076510285389056,
+            "medianFrobRelFinite": 0.7463555659521497
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.6267769449470146,
+            "medianFrobRelFinite": 0.830330924517149
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.9143589508857052,
+            "medianFrobRelFinite": 0.7086261927475913
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.093340922026181,
+            "medianFrobRelFinite": 0.07539418321547432
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0004055715390172495,
+            "medianFrobRelFinite": 0.00019721067873720784
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0072242430387447565,
+            "medianFrobRelFinite": 0.0018031348713460225
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.554717172228693,
+            "medianFrobRelFinite": 0.03223693930906074
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.48098445333468376,
+            "medianFrobRelFinite": 0.03198453026442792
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.17573555476781283,
+            "medianFrobRelFinite": 0.03295213485761459
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.4763437725757595,
+            "medianFrobRelFinite": 0.02851517588068459
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.09707803717020307,
+            "medianFrobRelFinite": 0.012083813243794388
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.1312857649263179,
+            "medianFrobRelFinite": 0.015521450835131206
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.06712208970735478,
+            "medianFrobRelFinite": 0.015282777342794136
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.23309887433775048,
+            "medianFrobRelFinite": 0.03186808968201573
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 5.858870967741935,
+            "medianFrobRelFinite": 1.6686321531197084
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.0492610837438425,
+            "medianFrobRelFinite": 1.6706445084988342
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.1684729064039407,
+            "medianFrobRelFinite": 1.6788660485789937
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 5.60383064516129,
+            "medianFrobRelFinite": 1.6301930829107103
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 47.50190114068441,
+            "medianFrobRelFinite": 18.83754802465344
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 52.63743842364532,
+            "medianFrobRelFinite": 22.645096955277097
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 28.984790874524716,
+            "medianFrobRelFinite": 23.673912654624342
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.081773399014778,
+            "medianFrobRelFinite": 1.6619170795532463
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003197186475901207,
+            "medianFrobRelFinite": 0.00021544634267860614
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.004761142674241818,
+            "medianFrobRelFinite": 0.0022628579098736075
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 4.917260142434184,
+            "medianFrobRelFinite": 1.3908940819012985
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.6762422981515563,
+            "medianFrobRelFinite": 1.4178133816976084
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.7448987757061696,
+            "medianFrobRelFinite": 1.4280224661573409
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 4.442226134272225,
+            "medianFrobRelFinite": 1.4389208916138485
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 32.448907737857084,
+            "medianFrobRelFinite": 16.27807543042172
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 29.381224522420272,
+            "medianFrobRelFinite": 14.455974500529326
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 15.532851091039884,
+            "medianFrobRelFinite": 13.720350729000382
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.8520845002800672,
+            "medianFrobRelFinite": 1.413001407080903
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "wins": 5,
+        "losses": 7,
+        "medianPeakRatio": 1.02846287858483
+      },
+      "fourVsStationary": {
+        "wins": 11,
+        "losses": 1,
+        "medianPeakRatio": 0.3848866264534298
+      },
+      "dalbertoVsStationary": {
+        "wins": 12,
+        "medianPeakRatio": 0.36849760276179494
+      }
+    },
+    "9": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.00033991021996949197,
+          "medianFrobRelFinite": 0.00019833163140276291
+        },
+        "classical_native_f16": {
+          "passes": 9,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.007558299976329822,
+          "medianFrobRelFinite": 0.003097386056222044
+        },
+        "stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 6.0677599846521915,
+          "medianFrobRelFinite": 1.4743421452558094
+        },
+        "four_state": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 2.4089906905989107,
+          "medianFrobRelFinite": 1.49703228953787
+        },
+        "orthogonal_absolute": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 2.0314965677489227,
+          "medianFrobRelFinite": 1.4889253149897312
+        },
+        "strassen_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 6.558338978666469,
+          "medianFrobRelFinite": 1.475379595718051
+        },
+        "winograd_stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 43.949685484333344,
+          "medianFrobRelFinite": 18.732482679522825
+        },
+        "winograd_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 35.403204493387406,
+          "medianFrobRelFinite": 14.00569330868856
+        },
+        "winograd_breadth": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 20.700895039683036,
+          "medianFrobRelFinite": 17.5999202540405
+        },
+        "dalberto": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 2.0290601116078077,
+          "medianFrobRelFinite": 1.484825629238836
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003574194317031036,
+            "medianFrobRelFinite": 0.00021249018274743027
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.007250372167392623,
+            "medianFrobRelFinite": 0.003289657451092179
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.49252397688687677,
+            "medianFrobRelFinite": 0.1503257478547265
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.18589072062634393,
+            "medianFrobRelFinite": 0.15162402430845764
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.18611126426641672,
+            "medianFrobRelFinite": 0.1509692251947623
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.6214366574045487,
+            "medianFrobRelFinite": 0.15091226542785616
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 4.433864475933175,
+            "medianFrobRelFinite": 1.839872817224542
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 4.431383142945354,
+            "medianFrobRelFinite": 1.91795130994607
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.6293764128576944,
+            "medianFrobRelFinite": 2.0118862294880397
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.18606659915410734,
+            "medianFrobRelFinite": 0.1509330494323968
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.00042573572454898624,
+            "medianFrobRelFinite": 0.00018407115140145464
+          },
+          "classical_native_f16": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.01135235978247926,
+            "medianFrobRelFinite": 0.0029001520202716047
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.1355835240274599,
+            "medianFrobRelFinite": 0.05539685607494241
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.191051747178449,
+            "medianFrobRelFinite": 0.05624731176410344
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.3823274092716836,
+            "medianFrobRelFinite": 0.055449534290571575
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.4748625532458968,
+            "medianFrobRelFinite": 0.05901315032806777
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.49849164450442585,
+            "medianFrobRelFinite": 0.04978955153011393
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.3006853755672872,
+            "medianFrobRelFinite": 0.028425910375758014
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.15799815616104654,
+            "medianFrobRelFinite": 0.028796250867273054
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.5514693234893291,
+            "medianFrobRelFinite": 0.05600042718534225
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0,
+            "medianFrobRelFinite": 0.0
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0012987012987012987,
+            "medianFrobRelFinite": 2.9622479692807427e-05
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 14.926538716082066,
+            "medianFrobRelFinite": 3.3753979188175114
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 4.6071665560716655,
+            "medianFrobRelFinite": 3.3623519807960225
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 4.256801592568016,
+            "medianFrobRelFinite": 3.3451690894961406
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 14.702183984116479,
+            "medianFrobRelFinite": 3.376579855447148
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 141.50496360026472,
+            "medianFrobRelFinite": 57.095290278158984
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 198.836098208361,
+            "medianFrobRelFinite": 67.79778759445855
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 84.79097544790976,
+            "medianFrobRelFinite": 68.87686352890496
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 4.386861313868613,
+            "medianFrobRelFinite": 3.3210042916911506
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003224010082358803,
+            "medianFrobRelFinite": 0.00021212639265304661
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.007672067580667498,
+            "medianFrobRelFinite": 0.003280564780262507
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 12.722586899321424,
+            "medianFrobRelFinite": 2.8468331544501533
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 3.8909208382493397,
+            "medianFrobRelFinite": 2.8745340910240365
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 3.722400134839036,
+            "medianFrobRelFinite": 2.852807196138165
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 12.958205234732032,
+            "medianFrobRelFinite": 2.842075418285013
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 99.65503679982021,
+            "medianFrobRelFinite": 38.09609720924142
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 84.76009888195966,
+            "medianFrobRelFinite": 33.39701636081726
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 44.97297600988819,
+            "medianFrobRelFinite": 33.39919066940648
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 3.629801966486636,
+            "medianFrobRelFinite": 2.867376568668338
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "wins": 4,
+        "losses": 8,
+        "medianPeakRatio": 1.050512391854888
+      },
+      "fourVsStationary": {
+        "wins": 11,
+        "losses": 1,
+        "medianPeakRatio": 0.3536654509198158
+      },
+      "dalbertoVsStationary": {
+        "wins": 12,
+        "medianPeakRatio": 0.32604328909596714
+      }
+    },
+    "10": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.00035576146189883343,
+          "medianFrobRelFinite": 0.00019065876364113998
+        },
+        "classical_native_f16": {
+          "passes": 3,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.012149282171998867,
+          "medianFrobRelFinite": 0.004706651965401806
+        },
+        "stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 17.03666234349056,
+          "medianFrobRelFinite": 3.120355327692849
+        },
+        "four_state": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 5.293985769008579,
+          "medianFrobRelFinite": 3.1450001960937746
+        },
+        "orthogonal_absolute": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 4.021111962229236,
+          "medianFrobRelFinite": 3.1561640849151242
+        },
+        "strassen_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 17.47653133435305,
+          "medianFrobRelFinite": 3.1503567286426
+        },
+        "winograd_stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 120.01063073455119,
+          "medianFrobRelFinite": 45.097995673372914
+        },
+        "winograd_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 146.40965324634567,
+          "medianFrobRelFinite": 53.2956170176456
+        },
+        "winograd_breadth": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 59.897329499598484,
+          "medianFrobRelFinite": 51.512139827817876
+        },
+        "dalberto": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 4.108800453723397,
+          "medianFrobRelFinite": 3.155759812298179
+        }
+      },
+      "byPanel": {
+        "signed": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0003032313086326163,
+            "medianFrobRelFinite": 0.00021034672208335774
+          },
+          "classical_native_f16": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.012711533962411292,
+            "medianFrobRelFinite": 0.004703714634156399
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.5412110300388515,
+            "medianFrobRelFinite": 0.30259907166128663
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.37614052873742493,
+            "medianFrobRelFinite": 0.3016317109487535
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.36385861840235006,
+            "medianFrobRelFinite": 0.3033115372879783
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.5418804058860973,
+            "medianFrobRelFinite": 0.3023982575024607
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 18.247455699801005,
+            "medianFrobRelFinite": 6.289943178768722
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 15.97411162702549,
+            "medianFrobRelFinite": 5.35710777075627
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 9.191023941355377,
+            "medianFrobRelFinite": 6.334208498001426
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.38256419975362455,
+            "medianFrobRelFinite": 0.3025454188853107
+          }
+        },
+        "nonnegative": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0004420912296698476,
+            "medianFrobRelFinite": 0.00017033948928736996
+          },
+          "classical_native_f16": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.020414110902726112,
+            "medianFrobRelFinite": 0.007878654080734964
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 3.0343793959813135,
+            "medianFrobRelFinite": 0.09179050792853927
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 2.8465917576978517,
+            "medianFrobRelFinite": 0.09281264580068165
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.8379604383390354,
+            "medianFrobRelFinite": 0.09450445210037209
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 3.163411542001702,
+            "medianFrobRelFinite": 0.09494570859901384
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.6256091419044476,
+            "medianFrobRelFinite": 0.0495094970055815
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.6993745099867718,
+            "medianFrobRelFinite": 0.04975959056515391
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.31235303311856344,
+            "medianFrobRelFinite": 0.053600307459611404
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 1.1802606450639612,
+            "medianFrobRelFinite": 0.09207185098733478
+          }
+        },
+        "cancellation": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0004108463434675431,
+            "medianFrobRelFinite": 7.105122579397045e-06
+          },
+          "classical_native_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.005959982971477224,
+            "medianFrobRelFinite": 0.00027532540992419863
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 31.078756917837378,
+            "medianFrobRelFinite": 6.7442394514912545
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 7.97822514379622,
+            "medianFrobRelFinite": 6.782222119612225
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 8.233360723089564,
+            "medianFrobRelFinite": 6.739345921645425
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 31.426990208599403,
+            "medianFrobRelFinite": 6.759682076049596
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 620.3052362707535,
+            "medianFrobRelFinite": 189.75827970163235
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 717.2391736193881,
+            "medianFrobRelFinite": 194.14800863789776
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 266.74116680361544,
+            "medianFrobRelFinite": 202.22264869741937
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 7.637222678718159,
+            "medianFrobRelFinite": 6.763514441501357
+          }
+        },
+        "scaled": {
+          "classical_f32_round_f16": {
+            "passes": 3,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.0002942312289670645,
+            "medianFrobRelFinite": 0.00021018390149324937
+          },
+          "classical_native_f16": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 0.011587030381586441,
+            "medianFrobRelFinite": 0.004709589296647215
+          },
+          "stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 34.10689106619907,
+            "medianFrobRelFinite": 6.237578955323905
+          },
+          "four_state": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 7.466086987960519,
+            "medianFrobRelFinite": 6.156325231577529
+          },
+          "orthogonal_absolute": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 7.830691883187023,
+            "medianFrobRelFinite": 6.129175575883919
+          },
+          "strassen_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 33.18150395726546,
+            "medianFrobRelFinite": 6.103887402453081
+          },
+          "winograd_stationary": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 328.0030833284236,
+            "medianFrobRelFinite": 95.72265765250982
+          },
+          "winograd_level": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 273.62469804984386,
+            "medianFrobRelFinite": 97.17139585393596
+          },
+          "winograd_breadth": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 116.76501958476618,
+            "medianFrobRelFinite": 97.45863765137113
+          },
+          "dalberto": {
+            "passes": 0,
+            "nonfiniteCases": 0,
+            "nonfiniteEntries": 0,
+            "medianPeakRelFinite": 8.136118722300889,
+            "medianFrobRelFinite": 6.140045766311897
+          }
+        }
+      },
+      "fourVsDalberto": {
+        "wins": 3,
+        "losses": 9,
+        "medianPeakRatio": 1.0412738073119407
+      },
+      "fourVsStationary": {
+        "wins": 11,
+        "losses": 1,
+        "medianPeakRatio": 0.24374542774513502
+      },
+      "dalbertoVsStationary": {
+        "wins": 12,
+        "medianPeakRatio": 0.25269355203546423
+      }
+    }
+  },
+  "sourceSHA256": {
+    "half.cpp": "ed95bcf086b725fd34204c29cd42188f13d5371d55e338a4a28d651c2c1bb40b",
+    "half.py": "49d47c6fbc63b8ceab46ab98236a4ba14578322d8683217ec70b7f0679a33169",
+    "half-build.sh": "dc0f2e10b38084f28460d83cdde1aee9e18abb44e0c7caf79f507a01f9c52f24",
+    "half-replay.py": "39bf3518adfe267e622cc287d625bfa654510647327583353f14bca7d6221ab7"
+  },
+  "scaleSensitivityReceipt": {
+    "job": 595,
+    "agent": "runtime",
+    "sourceSHA256": "f340a871295462f0622dcacd0c306fb9335c286108bec474d5874b58a4128054",
+    "image": "sha256:252306b4c454e84a1a41543face381835167898d61d5ba038de11c25ac593fa9",
+    "status": "completed",
+    "exitCode": 0,
+    "elapsed": 1.2493257522583008,
+    "limits": {
+      "Memory": 805306368,
+      "MemorySwap": 805306368,
+      "NanoCpus": 2000000000,
+      "PidsLimit": 24,
+      "NetworkMode": "none",
+      "ReadonlyRootfs": true
+    },
+    "outputSHA256": "e6219f4e85555a4800467cc8d0fd9e3ecbde87d217819ae9ae6a02f9a878601a",
+    "correctness": {
+      "status": "unreviewed"
+    },
+    "proof": {
+      "status": "unreviewed"
+    },
+    "novelty": {
+      "status": "unreviewed"
+    }
+  },
+  "scaleSensitivity": {
+    "5": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.00033414207382678057,
+          "medianFrobRelFinite": 0.0002189987142879113
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0012158657144453126,
+          "medianFrobRelFinite": 0.000633597780737009
+        },
+        "stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.20585090181205437,
+          "medianFrobRelFinite": 0.0727721027389615
+        },
+        "four_state": {
+          "passes": 1,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.1003216689461888,
+          "medianFrobRelFinite": 0.05775631683346207
+        },
+        "orthogonal_absolute": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.12199682559646523,
+          "medianFrobRelFinite": 0.06447375034914068
+        },
+        "strassen_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.17367816982839093,
+          "medianFrobRelFinite": 0.06075325980825446
+        },
+        "winograd_stationary": {
+          "passes": 3,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.437618447033355,
+          "medianFrobRelFinite": 0.33394215829072527
+        },
+        "winograd_level": {
+          "passes": 2,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.3954431518225055,
+          "medianFrobRelFinite": 0.22432398722446276
+        },
+        "winograd_breadth": {
+          "passes": 3,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.33397525707296943,
+          "medianFrobRelFinite": 0.23840294269133216
+        },
+        "dalberto": {
+          "passes": 1,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.08537826413741029,
+          "medianFrobRelFinite": 0.05667701733031
+        }
+      },
+      "fourVsDalberto": {
+        "losses": 8,
+        "wins": 4,
+        "medianPeakRatio": 1.0570692984338126
+      }
+    },
+    "6": {
+      "all": {
+        "classical_f32_round_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.0003169433413369903,
+          "medianFrobRelFinite": 0.00022030609308480633
+        },
+        "classical_native_f16": {
+          "passes": 12,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.002118612236921195,
+          "medianFrobRelFinite": 0.0009591373430361866
+        },
+        "stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.32971510160246364,
+          "medianFrobRelFinite": 0.11840274785602316
+        },
+        "four_state": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.17216292065517771,
+          "medianFrobRelFinite": 0.1132973315295042
+        },
+        "orthogonal_absolute": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.1856275665278274,
+          "medianFrobRelFinite": 0.1164684759762643
+        },
+        "strassen_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.34830491121570045,
+          "medianFrobRelFinite": 0.11415226920536664
+        },
+        "winograd_stationary": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.7836914240011633,
+          "medianFrobRelFinite": 0.48592371900678466
+        },
+        "winograd_level": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.9615507452238522,
+          "medianFrobRelFinite": 0.43470331083888863
+        },
+        "winograd_breadth": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.5823203948744453,
+          "medianFrobRelFinite": 0.5441212253377417
+        },
+        "dalberto": {
+          "passes": 0,
+          "nonfiniteCases": 0,
+          "nonfiniteEntries": 0,
+          "medianPeakRelFinite": 0.18981339816841933,
+          "medianFrobRelFinite": 0.11564919128376558
+        }
+      },
+      "fourVsDalberto": {
+        "losses": 5,
+        "wins": 6,
+        "ties": 1,
+        "medianPeakRatio": 0.9655172413793103
+      }
+    }
+  }
+}

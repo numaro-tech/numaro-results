@@ -1,0 +1,3841 @@
+{
+  "metadata": {
+    "device": "Apple M4 Max, PyTorch MPS",
+    "scope": "36-case batched end-to-end call, all inputs and outputs host resident; GPU upload and download, CPU or GPU detection, preparation and output conversion as applicable are included",
+    "precision": "CPU FP64 reference and otherwise FP32 outputs, with native FP64 output included separately",
+    "timing": "2 warmups per method, 11 repetitions shuffled and interleaved within each fixture; synchronize MPS before and after every method including CPU methods; identical host input arrays",
+    "threading": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1",
+    "blind_gpu": "GPU-resident detector returns pair indices to host for diagnostics, timing includes this download; fixed-point input guarantees exact FP32 differences on these fixtures",
+    "blind_cpu": "CPU neighbor detector and shear-only preparation"
+  },
+  "panels": {
+    "original": {
+      "cases": [
+        {
+          "index": 0,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 7.802169325302028e-08,
+              "frob_normalized": 5.269341211955623e-07,
+              "correctly_rounded_fraction": 0.09739368998628258
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 4.782579754692348e-09,
+              "frob_normalized": 2.4765534898464098e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.674840674878536e-08,
+              "frob_normalized": 6.931984703288398e-08,
+              "correctly_rounded_fraction": 0.551440329218107
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.1459436196537353e-08,
+              "frob_normalized": 6.355057761980647e-08,
+              "correctly_rounded_fraction": 0.5445816186556928
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.0405673620020686e-07,
+              "frob_normalized": 1.5315599224607757e-06,
+              "correctly_rounded_fraction": 0.023319615912208505
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.674840674878536e-08,
+              "frob_normalized": 6.931984703288398e-08,
+              "correctly_rounded_fraction": 0.551440329218107
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.674840674878536e-08,
+              "frob_normalized": 6.931984703288398e-08,
+              "correctly_rounded_fraction": 0.551440329218107
+            }
+          }
+        },
+        {
+          "index": 1,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.7260621610227356e-07,
+              "frob_normalized": 9.545935881781674e-07,
+              "correctly_rounded_fraction": 0.03292181069958848
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.74050129298682e-09,
+              "frob_normalized": 2.0295434602754085e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.946964520316643e-08,
+              "frob_normalized": 7.1853215411677e-08,
+              "correctly_rounded_fraction": 0.3113854595336077
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 8.348933275214594e-09,
+              "frob_normalized": 5.022279267749283e-08,
+              "correctly_rounded_fraction": 0.32098765432098764
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 6.205928410186173e-07,
+              "frob_normalized": 3.7303597371612224e-06,
+              "correctly_rounded_fraction": 0.00823045267489712
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.946964520316643e-08,
+              "frob_normalized": 7.1853215411677e-08,
+              "correctly_rounded_fraction": 0.3113854595336077
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.946964520316643e-08,
+              "frob_normalized": 7.1853215411677e-08,
+              "correctly_rounded_fraction": 0.3113854595336077
+            }
+          }
+        },
+        {
+          "index": 2,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 9.091639147095583e-08,
+              "frob_normalized": 6.012486611518529e-07,
+              "correctly_rounded_fraction": 0.3168724279835391
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.434471295793312e-08,
+              "frob_normalized": 1.3748004297967794e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 3.2470954620084786e-07,
+              "frob_normalized": 1.8259897665554147e-06,
+              "correctly_rounded_fraction": 0.11934156378600823
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 6.436583925657067e-08,
+              "frob_normalized": 3.3944320709630845e-07,
+              "correctly_rounded_fraction": 0.5116598079561042
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.2844544559943484e-07,
+              "frob_normalized": 1.9544463299874084e-06,
+              "correctly_rounded_fraction": 0.0850480109739369
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.2470954620084786e-07,
+              "frob_normalized": 1.8259897665554147e-06,
+              "correctly_rounded_fraction": 0.11934156378600823
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 9.804597047589277e-08,
+              "frob_normalized": 5.432088076863182e-07,
+              "correctly_rounded_fraction": 0.3168724279835391
+            }
+          }
+        },
+        {
+          "index": 3,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 9.618451635652693e-08,
+              "frob_normalized": 7.444083360167918e-07,
+              "correctly_rounded_fraction": 0.21536351165980797
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 4.234989899279917e-08,
+              "frob_normalized": 1.581007423521959e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 3.5100170521150497e-07,
+              "frob_normalized": 1.9576631742388603e-06,
+              "correctly_rounded_fraction": 0.09876543209876543
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.1771836330201803e-07,
+              "frob_normalized": 4.919655430344056e-07,
+              "correctly_rounded_fraction": 0.3950617283950617
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 5.412173532300097e-07,
+              "frob_normalized": 2.4838497741120576e-06,
+              "correctly_rounded_fraction": 0.06995884773662552
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.5100170521150497e-07,
+              "frob_normalized": 1.9576631742388603e-06,
+              "correctly_rounded_fraction": 0.09876543209876543
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.8734446842577262e-07,
+              "frob_normalized": 8.452756500153724e-07,
+              "correctly_rounded_fraction": 0.23182441700960219
+            }
+          }
+        },
+        {
+          "index": 4,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 9.147840037617522e-08,
+              "frob_normalized": 3.0267518862390993e-07,
+              "correctly_rounded_fraction": 0.289437585733882
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.169249340437528e-09,
+              "frob_normalized": 4.333113313195905e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 5.687276735715846e-08,
+              "frob_normalized": 2.493244051298222e-07,
+              "correctly_rounded_fraction": 0.25651577503429357
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 3.865420289867889e-08,
+              "frob_normalized": 1.6337244739279228e-07,
+              "correctly_rounded_fraction": 0.39231824417009603
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 1.531708937805505e-07,
+              "frob_normalized": 7.540272290871715e-07,
+              "correctly_rounded_fraction": 0.11248285322359397
+            },
+            "blind_cpu": {
+              "peak_normalized": 5.687276735715846e-08,
+              "frob_normalized": 2.493244051298222e-07,
+              "correctly_rounded_fraction": 0.25651577503429357
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.865420289867889e-08,
+              "frob_normalized": 2.2255131863300602e-07,
+              "correctly_rounded_fraction": 0.2496570644718793
+            }
+          }
+        },
+        {
+          "index": 5,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.6839220482659152e-07,
+              "frob_normalized": 8.011803674554766e-07,
+              "correctly_rounded_fraction": 0.20987654320987653
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.8867941641452497e-08,
+              "frob_normalized": 1.3916708319696663e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 2.0971800620941888e-07,
+              "frob_normalized": 1.192363697561208e-06,
+              "correctly_rounded_fraction": 0.18106995884773663
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 7.246625373796799e-08,
+              "frob_normalized": 3.77814916039706e-07,
+              "correctly_rounded_fraction": 0.4156378600823045
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.681921094038301e-07,
+              "frob_normalized": 2.9392786430001576e-06,
+              "correctly_rounded_fraction": 0.11248285322359397
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.0971800620941888e-07,
+              "frob_normalized": 1.192363697561208e-06,
+              "correctly_rounded_fraction": 0.18106995884773663
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.2497924175776277e-07,
+              "frob_normalized": 5.427710928391098e-07,
+              "correctly_rounded_fraction": 0.3388203017832647
+            }
+          }
+        },
+        {
+          "index": 6,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.2062660449172902e-07,
+              "frob_normalized": 7.41639009158309e-07,
+              "correctly_rounded_fraction": 0.019204389574759947
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.0438697384622366e-09,
+              "frob_normalized": 5.628392941495756e-09,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 4.039136783927348e-09,
+              "frob_normalized": 2.1222637804828135e-08,
+              "correctly_rounded_fraction": 0.2935528120713306
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 3.031482934350536e-09,
+              "frob_normalized": 1.789249068107511e-08,
+              "correctly_rounded_fraction": 0.34156378600823045
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 5.006037106776033e-07,
+              "frob_normalized": 3.0747631141243453e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "blind_cpu": {
+              "peak_normalized": 4.039136783927348e-09,
+              "frob_normalized": 2.1222637804828135e-08,
+              "correctly_rounded_fraction": 0.2935528120713306
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 4.039136783927348e-09,
+              "frob_normalized": 2.1222637804828135e-08,
+              "correctly_rounded_fraction": 0.2935528120713306
+            }
+          }
+        },
+        {
+          "index": 7,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 7.324457634702159e-08,
+              "frob_normalized": 5.523606198080906e-07,
+              "correctly_rounded_fraction": 0.07407407407407407
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.235450113465089e-09,
+              "frob_normalized": 4.192293569204435e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 3.787126468119227e-08,
+              "frob_normalized": 1.6658254040953522e-07,
+              "correctly_rounded_fraction": 0.3100137174211248
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.0931123542524004e-08,
+              "frob_normalized": 1.2384766789344752e-07,
+              "correctly_rounded_fraction": 0.36899862825788754
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.778183146741595e-07,
+              "frob_normalized": 1.770590092969517e-06,
+              "correctly_rounded_fraction": 0.03429355281207133
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.787126468119227e-08,
+              "frob_normalized": 1.6658254040953522e-07,
+              "correctly_rounded_fraction": 0.3100137174211248
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.787126468119227e-08,
+              "frob_normalized": 1.6658254040953522e-07,
+              "correctly_rounded_fraction": 0.3100137174211248
+            }
+          }
+        },
+        {
+          "index": 8,
+          "changed": false,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 5.8560246420938564e-08,
+              "frob_normalized": 3.356025587548392e-07,
+              "correctly_rounded_fraction": 0.04938271604938271
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.88184547056987e-07,
+              "frob_normalized": 2.386172533911757e-06,
+              "correctly_rounded_fraction": 0.006858710562414266
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 9,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.196034173938931e-07,
+              "frob_normalized": 1.0405417408654524e-06,
+              "correctly_rounded_fraction": 0.1467764060356653
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.264537721137662e-08,
+              "frob_normalized": 1.3131829110194919e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 5.54104721163012e-07,
+              "frob_normalized": 2.5481426048244284e-06,
+              "correctly_rounded_fraction": 0.06858710562414266
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 7.366877158319502e-08,
+              "frob_normalized": 4.294333354149651e-07,
+              "correctly_rounded_fraction": 0.36488340192043894
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 5.038366182003613e-07,
+              "frob_normalized": 3.560534899487057e-06,
+              "correctly_rounded_fraction": 0.053497942386831275
+            },
+            "blind_cpu": {
+              "peak_normalized": 5.54104721163012e-07,
+              "frob_normalized": 2.5481426048244284e-06,
+              "correctly_rounded_fraction": 0.06858710562414266
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.1526996024194044e-07,
+              "frob_normalized": 5.989349220200488e-07,
+              "correctly_rounded_fraction": 0.2729766803840878
+            }
+          }
+        },
+        {
+          "index": 10,
+          "changed": false,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 5.223203318904818e-08,
+              "frob_normalized": 3.7749837254354465e-07,
+              "correctly_rounded_fraction": 0.06995884773662552
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.2125254508169847e-07,
+              "frob_normalized": 1.5842384241024572e-06,
+              "correctly_rounded_fraction": 0.0027434842249657062
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 11,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.7115919402083438e-07,
+              "frob_normalized": 1.1467440153424311e-06,
+              "correctly_rounded_fraction": 0.04663923182441701
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.767786972993703e-09,
+              "frob_normalized": 4.943179887193636e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 3.611259217809607e-08,
+              "frob_normalized": 1.6073936806821326e-07,
+              "correctly_rounded_fraction": 0.38820301783264743
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.0692275985700297e-08,
+              "frob_normalized": 1.1917249738630823e-07,
+              "correctly_rounded_fraction": 0.50480109739369
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.5878016819186885e-07,
+              "frob_normalized": 3.504482261208931e-06,
+              "correctly_rounded_fraction": 0.0205761316872428
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.611259217809607e-08,
+              "frob_normalized": 1.6073936806821326e-07,
+              "correctly_rounded_fraction": 0.38820301783264743
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.611259217809607e-08,
+              "frob_normalized": 1.6073936806821326e-07,
+              "correctly_rounded_fraction": 0.38820301783264743
+            }
+          }
+        },
+        {
+          "index": 12,
+          "changed": false,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 6.50052317883472e-08,
+              "frob_normalized": 4.826750789708044e-07,
+              "correctly_rounded_fraction": 0.10973936899862825
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.0011146991991546e-07,
+              "frob_normalized": 1.7088184313490177e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 13,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.3715896530155955e-07,
+              "frob_normalized": 1.1055757977612376e-06,
+              "correctly_rounded_fraction": 0.15637860082304528
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.3555788788558803e-08,
+              "frob_normalized": 1.121996751697996e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.0033418473421476e-07,
+              "frob_normalized": 4.999472699236815e-07,
+              "correctly_rounded_fraction": 0.2935528120713306
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 3.202154831943024e-08,
+              "frob_normalized": 2.533953647556172e-07,
+              "correctly_rounded_fraction": 0.4842249657064472
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 6.087296335523689e-07,
+              "frob_normalized": 3.912470242322264e-06,
+              "correctly_rounded_fraction": 0.0438957475994513
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.0033418473421476e-07,
+              "frob_normalized": 4.999472699236815e-07,
+              "correctly_rounded_fraction": 0.2935528120713306
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 8.069430176496422e-08,
+              "frob_normalized": 4.2213596902376524e-07,
+              "correctly_rounded_fraction": 0.3319615912208505
+            }
+          }
+        },
+        {
+          "index": 14,
+          "changed": false,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 8.288599546624423e-08,
+              "frob_normalized": 4.7137877324641075e-07,
+              "correctly_rounded_fraction": 0.42661179698216734
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.0356905378736844e-07,
+              "frob_normalized": 2.21723213302245e-06,
+              "correctly_rounded_fraction": 0.40329218106995884
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 15,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.0590030588427395e-07,
+              "frob_normalized": 5.756887495953708e-07,
+              "correctly_rounded_fraction": 0.09602194787379972
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.32807246579599e-09,
+              "frob_normalized": 3.328549785710781e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.5860345344809013e-08,
+              "frob_normalized": 1.0144464998446301e-07,
+              "correctly_rounded_fraction": 0.4375857338820302
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 6.474140968618761e-09,
+              "frob_normalized": 5.0401934830966885e-08,
+              "correctly_rounded_fraction": 0.6255144032921811
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.9557443586850633e-07,
+              "frob_normalized": 2.021457382904565e-06,
+              "correctly_rounded_fraction": 0.019204389574759947
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.5860345344809013e-08,
+              "frob_normalized": 1.0144464998446301e-07,
+              "correctly_rounded_fraction": 0.4375857338820302
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.5860345344809013e-08,
+              "frob_normalized": 1.0144464998446301e-07,
+              "correctly_rounded_fraction": 0.4375857338820302
+            }
+          }
+        },
+        {
+          "index": 16,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.0013503353961554e-07,
+              "frob_normalized": 7.288989983915663e-07,
+              "correctly_rounded_fraction": 0.29766803840877915
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.1244477696285526e-08,
+              "frob_normalized": 1.823856868528726e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 2.6790879254617524e-07,
+              "frob_normalized": 1.5904358984743768e-06,
+              "correctly_rounded_fraction": 0.17832647462277093
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 7.374172243430265e-08,
+              "frob_normalized": 5.174710219862183e-07,
+              "correctly_rounded_fraction": 0.4444444444444444
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.350959755947445e-07,
+              "frob_normalized": 2.4688437253532857e-06,
+              "correctly_rounded_fraction": 0.14814814814814814
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.6790879254617524e-07,
+              "frob_normalized": 1.5904358984743768e-06,
+              "correctly_rounded_fraction": 0.17832647462277093
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.2012814919218808e-07,
+              "frob_normalized": 7.095990610693341e-07,
+              "correctly_rounded_fraction": 0.3347050754458162
+            }
+          }
+        },
+        {
+          "index": 17,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.1113094930490493e-07,
+              "frob_normalized": 8.324170570197516e-07,
+              "correctly_rounded_fraction": 0.1056241426611797
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.535102841638002e-08,
+              "frob_normalized": 6.7524764875986e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.7607760798958963e-07,
+              "frob_normalized": 1.0716119626123979e-06,
+              "correctly_rounded_fraction": 0.06721536351165981
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 3.5687860933806546e-08,
+              "frob_normalized": 2.118555619979478e-07,
+              "correctly_rounded_fraction": 0.3045267489711934
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.101479899966149e-07,
+              "frob_normalized": 3.090135749589437e-06,
+              "correctly_rounded_fraction": 0.019204389574759947
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.7607760798958963e-07,
+              "frob_normalized": 1.0716119626123979e-06,
+              "correctly_rounded_fraction": 0.06721536351165981
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 4.6053085249140063e-08,
+              "frob_normalized": 2.9463152802216253e-07,
+              "correctly_rounded_fraction": 0.24279835390946503
+            }
+          }
+        },
+        {
+          "index": 18,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 9.27437543969506e-08,
+              "frob_normalized": 4.297309802001134e-07,
+              "correctly_rounded_fraction": 0.17146776406035666
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 9.60996139310508e-09,
+              "frob_normalized": 5.903395025381336e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 8.519307044522518e-08,
+              "frob_normalized": 4.6030326141252806e-07,
+              "correctly_rounded_fraction": 0.16186556927297668
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.792334069348963e-08,
+              "frob_normalized": 1.0354931362060736e-07,
+              "correctly_rounded_fraction": 0.48559670781893005
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 1.9364834902455393e-07,
+              "frob_normalized": 1.1510505113538444e-06,
+              "correctly_rounded_fraction": 0.06172839506172839
+            },
+            "blind_cpu": {
+              "peak_normalized": 8.519307044522518e-08,
+              "frob_normalized": 4.6030326141252806e-07,
+              "correctly_rounded_fraction": 0.16186556927297668
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.7677150223761185e-08,
+              "frob_normalized": 1.9647471851459258e-07,
+              "correctly_rounded_fraction": 0.35802469135802467
+            }
+          }
+        },
+        {
+          "index": 19,
+          "changed": false,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 5.203375211133317e-08,
+              "frob_normalized": 2.047145240516395e-07,
+              "correctly_rounded_fraction": 0.19615912208504802
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.2953388900111844e-07,
+              "frob_normalized": 1.1536799804888088e-06,
+              "correctly_rounded_fraction": 0.0054869684499314125
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 20,
+          "changed": false,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 6.126599132773123e-08,
+              "frob_normalized": 3.417098998235172e-07,
+              "correctly_rounded_fraction": 0.30864197530864196
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.6048757151930484e-07,
+              "frob_normalized": 1.6883799521848661e-06,
+              "correctly_rounded_fraction": 0.010973936899862825
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 21,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 8.490650707097929e-08,
+              "frob_normalized": 2.8224110214409194e-07,
+              "correctly_rounded_fraction": 0.23182441700960219
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.5274443019622202e-09,
+              "frob_normalized": 5.5293157569792446e-09,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 7.334157164183676e-09,
+              "frob_normalized": 3.3765744568959684e-08,
+              "correctly_rounded_fraction": 0.27434842249657065
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.1880122348595047e-08,
+              "frob_normalized": 2.7406227916015453e-08,
+              "correctly_rounded_fraction": 0.41426611796982166
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.163394524826808e-07,
+              "frob_normalized": 7.310311495690073e-07,
+              "correctly_rounded_fraction": 0.03429355281207133
+            },
+            "blind_cpu": {
+              "peak_normalized": 7.334157164183676e-09,
+              "frob_normalized": 3.3765744568959684e-08,
+              "correctly_rounded_fraction": 0.27434842249657065
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 5.903693452822232e-09,
+              "frob_normalized": 2.6363147787194645e-08,
+              "correctly_rounded_fraction": 0.4279835390946502
+            }
+          }
+        },
+        {
+          "index": 22,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 8.954688031716539e-08,
+              "frob_normalized": 5.293605649106376e-07,
+              "correctly_rounded_fraction": 0.2812071330589849
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.3468204141092863e-08,
+              "frob_normalized": 1.3850302529321236e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 2.1683755439120364e-07,
+              "frob_normalized": 9.138565471492115e-07,
+              "correctly_rounded_fraction": 0.1906721536351166
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 5.1586789747932236e-08,
+              "frob_normalized": 3.636501213854614e-07,
+              "correctly_rounded_fraction": 0.3511659807956104
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.60637658894165e-07,
+              "frob_normalized": 1.5017461240856356e-06,
+              "correctly_rounded_fraction": 0.13854595336076816
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.1683755439120364e-07,
+              "frob_normalized": 9.138565471492115e-07,
+              "correctly_rounded_fraction": 0.1906721536351166
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.5497666605615702e-07,
+              "frob_normalized": 5.233845441206687e-07,
+              "correctly_rounded_fraction": 0.32373113854595337
+            }
+          }
+        },
+        {
+          "index": 23,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 2.9557506291337414e-07,
+              "frob_normalized": 1.4483713276292284e-06,
+              "correctly_rounded_fraction": 0.0205761316872428
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.3305095402221092e-09,
+              "frob_normalized": 1.785889051536899e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.5695505427916596e-08,
+              "frob_normalized": 6.077299427498602e-08,
+              "correctly_rounded_fraction": 0.3196159122085048
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 6.461761746119327e-09,
+              "frob_normalized": 4.1604445467560234e-08,
+              "correctly_rounded_fraction": 0.411522633744856
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 1.2125899050596137e-06,
+              "frob_normalized": 6.594991118144571e-06,
+              "correctly_rounded_fraction": 0.0054869684499314125
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.5695505427916596e-08,
+              "frob_normalized": 6.077299427498602e-08,
+              "correctly_rounded_fraction": 0.3196159122085048
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.5695505427916596e-08,
+              "frob_normalized": 6.077299427498602e-08,
+              "correctly_rounded_fraction": 0.3196159122085048
+            }
+          }
+        },
+        {
+          "index": 24,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 9.751934490625407e-08,
+              "frob_normalized": 7.440126669294271e-07,
+              "correctly_rounded_fraction": 0.1289437585733882
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.6079810206461205e-09,
+              "frob_normalized": 4.35927780081264e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 3.479515006183973e-08,
+              "frob_normalized": 2.3358425629419544e-07,
+              "correctly_rounded_fraction": 0.1467764060356653
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.101131465158571e-08,
+              "frob_normalized": 1.2338596603551037e-07,
+              "correctly_rounded_fraction": 0.3635116598079561
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.125858149765921e-07,
+              "frob_normalized": 2.880964988130675e-06,
+              "correctly_rounded_fraction": 0.00823045267489712
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.479515006183973e-08,
+              "frob_normalized": 2.3358425629419544e-07,
+              "correctly_rounded_fraction": 0.1467764060356653
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.825401512733418e-08,
+              "frob_normalized": 1.6278659118097887e-07,
+              "correctly_rounded_fraction": 0.3223593964334705
+            }
+          }
+        },
+        {
+          "index": 25,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.4580832974447643e-07,
+              "frob_normalized": 6.874648167122348e-07,
+              "correctly_rounded_fraction": 0.1522633744855967
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.967668292047892e-09,
+              "frob_normalized": 4.961620631339213e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 9.362010243156273e-08,
+              "frob_normalized": 4.440001503192278e-07,
+              "correctly_rounded_fraction": 0.15775034293552812
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 3.027713950978199e-08,
+              "frob_normalized": 1.4103171149211542e-07,
+              "correctly_rounded_fraction": 0.47599451303155005
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.5610497472771545e-07,
+              "frob_normalized": 2.5014388527285773e-06,
+              "correctly_rounded_fraction": 0.010973936899862825
+            },
+            "blind_cpu": {
+              "peak_normalized": 9.362010243156273e-08,
+              "frob_normalized": 4.440001503192278e-07,
+              "correctly_rounded_fraction": 0.15775034293552812
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.2916429631522854e-08,
+              "frob_normalized": 1.8536032601816997e-07,
+              "correctly_rounded_fraction": 0.43209876543209874
+            }
+          }
+        },
+        {
+          "index": 26,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 7.361206780973781e-08,
+              "frob_normalized": 3.643467961600916e-07,
+              "correctly_rounded_fraction": 0.06858710562414266
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.1825823932010997e-09,
+              "frob_normalized": 2.0507207899558634e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.7716792163330682e-08,
+              "frob_normalized": 8.35811870417535e-08,
+              "correctly_rounded_fraction": 0.2962962962962963
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.421845257787682e-08,
+              "frob_normalized": 6.75989695138993e-08,
+              "correctly_rounded_fraction": 0.3113854595336077
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.0683659246972963e-07,
+              "frob_normalized": 1.089216425011922e-06,
+              "correctly_rounded_fraction": 0.02194787379972565
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.7716792163330682e-08,
+              "frob_normalized": 8.35811870417535e-08,
+              "correctly_rounded_fraction": 0.2962962962962963
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.7716792163330682e-08,
+              "frob_normalized": 8.35811870417535e-08,
+              "correctly_rounded_fraction": 0.2962962962962963
+            }
+          }
+        },
+        {
+          "index": 27,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 8.6622519459245e-08,
+              "frob_normalized": 5.451104814748075e-07,
+              "correctly_rounded_fraction": 0.06584362139917696
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.5748931871435163e-09,
+              "frob_normalized": 1.0557002686070182e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.0766295667282832e-08,
+              "frob_normalized": 4.14726139220855e-08,
+              "correctly_rounded_fraction": 0.4430727023319616
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 8.00005009072687e-09,
+              "frob_normalized": 3.5552492391594215e-08,
+              "correctly_rounded_fraction": 0.4787379972565158
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.9732218406766756e-07,
+              "frob_normalized": 1.66385326542722e-06,
+              "correctly_rounded_fraction": 0.015089163237311385
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.0766295667282832e-08,
+              "frob_normalized": 4.14726139220855e-08,
+              "correctly_rounded_fraction": 0.4430727023319616
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.0766295667282832e-08,
+              "frob_normalized": 4.14726139220855e-08,
+              "correctly_rounded_fraction": 0.4430727023319616
+            }
+          }
+        },
+        {
+          "index": 28,
+          "changed": false,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 9.655451952861187e-08,
+              "frob_normalized": 5.928033584749502e-07,
+              "correctly_rounded_fraction": 0.08367626886145405
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.916492698379319e-07,
+              "frob_normalized": 3.236765534781492e-06,
+              "correctly_rounded_fraction": 0.013717421124828532
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 29,
+          "changed": false,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 6.029359078115486e-08,
+              "frob_normalized": 3.471588711011686e-07,
+              "correctly_rounded_fraction": 0.7901234567901234
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.8790446881469554e-07,
+              "frob_normalized": 3.2736111999831977e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 30,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.3760950070568394e-07,
+              "frob_normalized": 8.223645466178455e-07,
+              "correctly_rounded_fraction": 0.12482853223593965
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.506233589160288e-08,
+              "frob_normalized": 7.937763555668375e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 7.531167945801441e-08,
+              "frob_normalized": 4.2726775123849757e-07,
+              "correctly_rounded_fraction": 0.2757201646090535
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.831719147621342e-08,
+              "frob_normalized": 2.0706120780285834e-07,
+              "correctly_rounded_fraction": 0.44718792866941015
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.577606020973517e-07,
+              "frob_normalized": 2.497979554467283e-06,
+              "correctly_rounded_fraction": 0.04801097393689986
+            },
+            "blind_cpu": {
+              "peak_normalized": 7.531167945801441e-08,
+              "frob_normalized": 4.2726775123849757e-07,
+              "correctly_rounded_fraction": 0.2757201646090535
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 4.880196828879334e-08,
+              "frob_normalized": 2.744002495547636e-07,
+              "correctly_rounded_fraction": 0.3429355281207133
+            }
+          }
+        },
+        {
+          "index": 31,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.7944161389098038e-07,
+              "frob_normalized": 1.0628230418077724e-06,
+              "correctly_rounded_fraction": 0.07270233196159122
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 5.023755016273409e-09,
+              "frob_normalized": 4.1589501057786176e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 2.1223839512070053e-08,
+              "frob_normalized": 1.2801983274350808e-07,
+              "correctly_rounded_fraction": 0.42386831275720166
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 9.066148981797053e-09,
+              "frob_normalized": 8.015005503041075e-08,
+              "correctly_rounded_fraction": 0.6090534979423868
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 1.1441957983622548e-06,
+              "frob_normalized": 4.596412742614983e-06,
+              "correctly_rounded_fraction": 0.012345679012345678
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.1223839512070053e-08,
+              "frob_normalized": 1.2801983274350808e-07,
+              "correctly_rounded_fraction": 0.42386831275720166
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.1223839512070053e-08,
+              "frob_normalized": 1.2801983274350808e-07,
+              "correctly_rounded_fraction": 0.42386831275720166
+            }
+          }
+        },
+        {
+          "index": 32,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.67415894637104e-07,
+              "frob_normalized": 9.129636862973409e-07,
+              "correctly_rounded_fraction": 0.17146776406035666
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.8489417181664633e-08,
+              "frob_normalized": 1.3619430314681272e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 2.625352791224646e-07,
+              "frob_normalized": 1.3968316460876308e-06,
+              "correctly_rounded_fraction": 0.16049382716049382
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 4.2684552946733587e-08,
+              "frob_normalized": 2.961574345325497e-07,
+              "correctly_rounded_fraction": 0.4924554183813443
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 5.833555569386923e-07,
+              "frob_normalized": 2.9602989422199046e-06,
+              "correctly_rounded_fraction": 0.0850480109739369
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.625352791224646e-07,
+              "frob_normalized": 1.3968316460876308e-06,
+              "correctly_rounded_fraction": 0.16049382716049382
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 6.240178298811814e-08,
+              "frob_normalized": 3.9346886137199626e-07,
+              "correctly_rounded_fraction": 0.411522633744856
+            }
+          }
+        },
+        {
+          "index": 33,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 1.1389814747731602e-07,
+              "frob_normalized": 6.626030583375505e-07,
+              "correctly_rounded_fraction": 0.29766803840877915
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.0327431419464333e-08,
+              "frob_normalized": 7.995922492578614e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.6423273956360865e-07,
+              "frob_normalized": 1.096476027452711e-06,
+              "correctly_rounded_fraction": 0.07133058984910837
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.3261229068888635e-07,
+              "frob_normalized": 3.025014766722441e-07,
+              "correctly_rounded_fraction": 0.7421124828532236
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.965462415003439e-07,
+              "frob_normalized": 2.7131506176790837e-06,
+              "correctly_rounded_fraction": 0.03429355281207133
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.6423273956360865e-07,
+              "frob_normalized": 1.096476027452711e-06,
+              "correctly_rounded_fraction": 0.07133058984910837
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.3261229068888635e-07,
+              "frob_normalized": 3.5169164899950273e-07,
+              "correctly_rounded_fraction": 0.7064471879286695
+            }
+          }
+        },
+        {
+          "index": 34,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 9.253561099122554e-08,
+              "frob_normalized": 7.173188407507865e-07,
+              "correctly_rounded_fraction": 0.07681755829903979
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.592451071202334e-09,
+              "frob_normalized": 2.8871322495998685e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 1.5873128603406777e-08,
+              "frob_normalized": 1.0053803504739111e-07,
+              "correctly_rounded_fraction": 0.3278463648834019
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 8.292986264563345e-09,
+              "frob_normalized": 6.941517423430687e-08,
+              "correctly_rounded_fraction": 0.3991769547325103
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.3213409989576195e-07,
+              "frob_normalized": 1.8623075645276791e-06,
+              "correctly_rounded_fraction": 0.027434842249657063
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.5873128603406777e-08,
+              "frob_normalized": 1.0053803504739111e-07,
+              "correctly_rounded_fraction": 0.3278463648834019
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.5873128603406777e-08,
+              "frob_normalized": 1.0053803504739111e-07,
+              "correctly_rounded_fraction": 0.3278463648834019
+            }
+          }
+        },
+        {
+          "index": 35,
+          "changed": true,
+          "methods": {
+            "kahan_gpu": {
+              "peak_normalized": 9.16681192522265e-08,
+              "frob_normalized": 6.0605827208484e-07,
+              "correctly_rounded_fraction": 0.07544581618655692
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.201662040489805e-09,
+              "frob_normalized": 4.076489592669726e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "blind_gpu": {
+              "peak_normalized": 3.618324936132732e-08,
+              "frob_normalized": 2.05941098668309e-07,
+              "correctly_rounded_fraction": 0.2345679012345679
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.4534528450138331e-08,
+              "frob_normalized": 9.270058189670724e-08,
+              "correctly_rounded_fraction": 0.4279835390946502
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.417950740962832e-07,
+              "frob_normalized": 1.4976159860285328e-06,
+              "correctly_rounded_fraction": 0.039780521262002745
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.618324936132732e-08,
+              "frob_normalized": 2.05941098668309e-07,
+              "correctly_rounded_fraction": 0.2345679012345679
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 4.1489737180635595e-08,
+              "frob_normalized": 1.281851972381964e-07,
+              "correctly_rounded_fraction": 0.4074074074074074
+            }
+          }
+        }
+      ],
+      "summaries": {
+        "all": {
+          "count": 36,
+          "methods": {
+            "direct_gpu": {
+              "mean_peak_normalized": 4.0557798182225844e-07,
+              "max_peak_normalized": 1.2125899050596137e-06,
+              "mean_correctly_rounded_fraction": 0.04823959762231367,
+              "lower_vs_direct": 0,
+              "higher_vs_direct": 0
+            },
+            "midpoint_gpu": {
+              "mean_peak_normalized": 2.711468404287098e-08,
+              "max_peak_normalized": 1.3261229068888635e-07,
+              "mean_correctly_rounded_fraction": 0.5674820911446425,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            },
+            "kahan_gpu": {
+              "mean_peak_normalized": 1.0873036619043066e-07,
+              "max_peak_normalized": 2.9557506291337414e-07,
+              "mean_correctly_rounded_fraction": 0.16883859167809784,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            },
+            "known_pair_gpu": {
+              "mean_peak_normalized": 4.3821668498843173e-08,
+              "max_peak_normalized": 1.8734446842577262e-07,
+              "mean_correctly_rounded_fraction": 0.5043057460752934,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            },
+            "blind_gpu": {
+              "mean_peak_normalized": 8.967075738125931e-08,
+              "max_peak_normalized": 5.54104721163012e-07,
+              "mean_correctly_rounded_fraction": 0.41777168114616675,
+              "lower_vs_direct": 35,
+              "higher_vs_direct": 1
+            },
+            "blind_cpu": {
+              "mean_peak_normalized": 8.967075738125931e-08,
+              "max_peak_normalized": 5.54104721163012e-07,
+              "mean_correctly_rounded_fraction": 0.41777168114616675,
+              "lower_vs_direct": 35,
+              "higher_vs_direct": 1
+            },
+            "cpu_fp64": {
+              "mean_peak_normalized": 0.0,
+              "max_peak_normalized": 0.0,
+              "mean_correctly_rounded_fraction": 1.0,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            },
+            "cpu_fp64_round_fp32": {
+              "mean_peak_normalized": 8.816473118714938e-09,
+              "max_peak_normalized": 4.234989899279917e-08,
+              "mean_correctly_rounded_fraction": 1.0,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            }
+          }
+        },
+        "changed": {
+          "count": 28,
+          "methods": {
+            "direct_gpu": {
+              "mean_peak_normalized": 4.292183760922244e-07,
+              "max_peak_normalized": 1.2125899050596137e-06,
+              "mean_correctly_rounded_fraction": 0.046198314716833236,
+              "lower_vs_direct": 0,
+              "higher_vs_direct": 0
+            },
+            "midpoint_gpu": {
+              "mean_peak_normalized": 3.4861736626548405e-08,
+              "max_peak_normalized": 1.3261229068888635e-07,
+              "mean_correctly_rounded_fraction": 0.4439055457573976,
+              "lower_vs_direct": 28,
+              "higher_vs_direct": 0
+            },
+            "kahan_gpu": {
+              "mean_peak_normalized": 1.209093507943605e-07,
+              "max_peak_normalized": 2.9557506291337414e-07,
+              "mean_correctly_rounded_fraction": 0.14442484812855183,
+              "lower_vs_direct": 28,
+              "higher_vs_direct": 0
+            },
+            "known_pair_gpu": {
+              "mean_peak_normalized": 5.6342145212798366e-08,
+              "max_peak_normalized": 1.8734446842577262e-07,
+              "mean_correctly_rounded_fraction": 0.3626788163825201,
+              "lower_vs_direct": 28,
+              "higher_vs_direct": 0
+            },
+            "blind_gpu": {
+              "mean_peak_normalized": 1.1529097377590483e-07,
+              "max_peak_normalized": 5.54104721163012e-07,
+              "mean_correctly_rounded_fraction": 0.2514207329022144,
+              "lower_vs_direct": 27,
+              "higher_vs_direct": 1
+            },
+            "blind_cpu": {
+              "mean_peak_normalized": 1.1529097377590483e-07,
+              "max_peak_normalized": 5.54104721163012e-07,
+              "mean_correctly_rounded_fraction": 0.2514207329022144,
+              "lower_vs_direct": 27,
+              "higher_vs_direct": 1
+            },
+            "cpu_fp64": {
+              "mean_peak_normalized": 0.0,
+              "max_peak_normalized": 0.0,
+              "mean_correctly_rounded_fraction": 1.0,
+              "lower_vs_direct": 28,
+              "higher_vs_direct": 0
+            },
+            "cpu_fp64_round_fp32": {
+              "mean_peak_normalized": 1.1335465438347777e-08,
+              "max_peak_normalized": 4.234989899279917e-08,
+              "mean_correctly_rounded_fraction": 1.0,
+              "lower_vs_direct": 28,
+              "higher_vs_direct": 0
+            }
+          }
+        }
+      },
+      "timings_ms_36_case_batch": {
+        "direct_gpu": {
+          "median": 0.497833,
+          "samples": [
+            0.441334,
+            0.438875,
+            0.400083,
+            0.551916,
+            0.879916,
+            0.589583,
+            0.514292,
+            0.660333,
+            0.497833,
+            0.433292,
+            0.405083
+          ]
+        },
+        "midpoint_gpu": {
+          "median": 0.624875,
+          "samples": [
+            0.684667,
+            0.574875,
+            0.693958,
+            0.624875,
+            0.850208,
+            1.161458,
+            0.573833,
+            0.559083,
+            0.520708,
+            0.707666,
+            0.55425
+          ]
+        },
+        "kahan_gpu": {
+          "median": 1.398083,
+          "samples": [
+            1.615125,
+            1.110959,
+            1.366625,
+            1.303834,
+            1.210916,
+            1.398083,
+            1.204083,
+            1.884292,
+            1.522917,
+            2.112833,
+            2.558834
+          ]
+        },
+        "known_pair_gpu": {
+          "median": 0.670333,
+          "samples": [
+            0.701166,
+            0.531583,
+            0.786375,
+            0.778916,
+            0.670333,
+            1.922084,
+            0.583584,
+            0.636209,
+            0.590291,
+            0.835125,
+            0.521042
+          ]
+        },
+        "blind_gpu": {
+          "median": 8.886666,
+          "samples": [
+            6.840833,
+            12.053459,
+            6.50175,
+            10.632917,
+            7.03875,
+            10.535417,
+            8.886666,
+            10.883792,
+            8.108209,
+            9.283709,
+            8.054125
+          ]
+        },
+        "blind_cpu": {
+          "median": 85.689375,
+          "samples": [
+            83.719334,
+            82.285292,
+            86.931792,
+            85.636875,
+            85.689375,
+            84.549458,
+            86.106125,
+            86.680042,
+            87.877833,
+            85.60925,
+            86.206625
+          ]
+        },
+        "cpu_fp64": {
+          "median": 0.082084,
+          "samples": [
+            0.083375,
+            0.062792,
+            0.098375,
+            0.04575,
+            0.132791,
+            0.096833,
+            0.082084,
+            0.10275,
+            0.066791,
+            0.0755,
+            0.061125
+          ]
+        },
+        "cpu_fp64_round_fp32": {
+          "median": 0.082041,
+          "samples": [
+            0.11625,
+            0.09575,
+            0.074542,
+            0.078167,
+            0.088709,
+            0.112041,
+            0.0595,
+            0.066333,
+            0.082041,
+            0.06525,
+            0.106625
+          ]
+        }
+      }
+    },
+    "fresh": {
+      "cases": [
+        {
+          "index": 0,
+          "changed": false,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 7.031799284215154e-07,
+              "frob_normalized": 4.430036027386317e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.3038732123942457e-07,
+              "frob_normalized": 8.603265718535896e-07,
+              "correctly_rounded_fraction": 0.06035665294924554
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 2.205948028206297e-08,
+              "frob_normalized": 6.15715540986455e-08,
+              "correctly_rounded_fraction": 0.40329218106995884
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.205948028206297e-08,
+              "frob_normalized": 6.15715540986455e-08,
+              "correctly_rounded_fraction": 0.40329218106995884
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.3852492592988437e-07,
+              "frob_normalized": 4.024931958843273e-06,
+              "correctly_rounded_fraction": 0.00411522633744856
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.172474962567993e-07,
+              "frob_normalized": 9.754419101763876e-07,
+              "correctly_rounded_fraction": 0.0205761316872428
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.205948028206297e-08,
+              "frob_normalized": 6.15715540986455e-08,
+              "correctly_rounded_fraction": 0.40329218106995884
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.980882014633014e-09,
+              "frob_normalized": 1.7891000606205242e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 6.7991439981954515e-09,
+              "frob_normalized": 3.95988841375806e-08,
+              "correctly_rounded_fraction": 0.5541838134430727
+            }
+          }
+        },
+        {
+          "index": 2,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 6.669297966255451e-09,
+              "frob_normalized": 1.6528816926680037e-08,
+              "correctly_rounded_fraction": 0.7297668038408779
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 6.669297966255451e-09,
+              "frob_normalized": 1.6528816926680037e-08,
+              "correctly_rounded_fraction": 0.7297668038408779
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.157843584770115e-07,
+              "frob_normalized": 1.7572039467742502e-06,
+              "correctly_rounded_fraction": 0.0027434842249657062
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.852943976562298e-08,
+              "frob_normalized": 8.651963917226161e-07,
+              "correctly_rounded_fraction": 0.1934156378600823
+            },
+            "blind_cpu": {
+              "peak_normalized": 6.669297966255451e-09,
+              "frob_normalized": 1.6528816926680037e-08,
+              "correctly_rounded_fraction": 0.7297668038408779
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 9.271138404811268e-10,
+              "frob_normalized": 7.013838917206369e-09,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.3564360181091137e-09,
+              "frob_normalized": 9.918648890866538e-09,
+              "correctly_rounded_fraction": 0.766803840877915
+            }
+          }
+        },
+        {
+          "index": 3,
+          "changed": false,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.4439263294229477e-07,
+              "frob_normalized": 1.8618028542074404e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 5.513058930671189e-08,
+              "frob_normalized": 3.528887410583048e-07,
+              "correctly_rounded_fraction": 0.3950617283950617
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 4.21260671771975e-08,
+              "frob_normalized": 2.1108436311248868e-07,
+              "correctly_rounded_fraction": 0.32098765432098764
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 4.583667975121118e-08,
+              "frob_normalized": 2.1261663188135378e-07,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "direct_gpu": {
+              "peak_normalized": 6.299333703287466e-07,
+              "frob_normalized": 6.0728794623519195e-06,
+              "correctly_rounded_fraction": 0.019204389574759947
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 2.1960241658053651e-07,
+              "frob_normalized": 1.7973087575689413e-06,
+              "correctly_rounded_fraction": 0.023319615912208505
+            },
+            "blind_cpu": {
+              "peak_normalized": 4.21260671771975e-08,
+              "frob_normalized": 2.1108436311248868e-07,
+              "correctly_rounded_fraction": 0.32098765432098764
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 8.749621907138126e-09,
+              "frob_normalized": 5.1636746344090525e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 3.6919260358711695e-08,
+              "frob_normalized": 1.8549959048955885e-07,
+              "correctly_rounded_fraction": 0.34156378600823045
+            }
+          }
+        },
+        {
+          "index": 5,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 1.840198239941269e-08,
+              "frob_normalized": 6.240055690066103e-08,
+              "correctly_rounded_fraction": 0.50480109739369
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.840198239941269e-08,
+              "frob_normalized": 6.240055690066103e-08,
+              "correctly_rounded_fraction": 0.50480109739369
+            },
+            "direct_gpu": {
+              "peak_normalized": 5.281734550930769e-07,
+              "frob_normalized": 2.4614510453338096e-06,
+              "correctly_rounded_fraction": 0.024691358024691357
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.325905318642757e-08,
+              "frob_normalized": 4.651879941023455e-07,
+              "correctly_rounded_fraction": 0.06310013717421124
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.840198239941269e-08,
+              "frob_normalized": 6.240055690066103e-08,
+              "correctly_rounded_fraction": 0.50480109739369
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.8029509614999463e-09,
+              "frob_normalized": 1.3307836856269876e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 8.606887463301467e-09,
+              "frob_normalized": 4.819382957688436e-08,
+              "correctly_rounded_fraction": 0.5171467764060357
+            }
+          }
+        },
+        {
+          "index": 6,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 3.218925334892526e-08,
+              "frob_normalized": 1.1604679390419977e-07,
+              "correctly_rounded_fraction": 0.7530864197530864
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.218925334892526e-08,
+              "frob_normalized": 1.1604679390419977e-07,
+              "correctly_rounded_fraction": 0.7530864197530864
+            },
+            "direct_gpu": {
+              "peak_normalized": 7.292895085167557e-07,
+              "frob_normalized": 4.356942116152732e-06,
+              "correctly_rounded_fraction": 0.0027434842249657062
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.7206517981852104e-07,
+              "frob_normalized": 9.789916823741037e-07,
+              "correctly_rounded_fraction": 0.299039780521262
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.218925334892526e-08,
+              "frob_normalized": 1.1604679390419977e-07,
+              "correctly_rounded_fraction": 0.7530864197530864
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.3175911992565263e-08,
+              "frob_normalized": 5.056615298926162e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.3175911992565263e-08,
+              "frob_normalized": 7.618762077903793e-08,
+              "correctly_rounded_fraction": 0.7846364883401921
+            }
+          }
+        },
+        {
+          "index": 7,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 1.4543625813245275e-08,
+              "frob_normalized": 5.355053586223939e-08,
+              "correctly_rounded_fraction": 0.345679012345679
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.4543625813245275e-08,
+              "frob_normalized": 5.355053586223939e-08,
+              "correctly_rounded_fraction": 0.345679012345679
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.7506816005108374e-07,
+              "frob_normalized": 2.521215260706404e-06,
+              "correctly_rounded_fraction": 0.0027434842249657062
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.263847883797647e-07,
+              "frob_normalized": 9.454057818201114e-07,
+              "correctly_rounded_fraction": 0.006858710562414266
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.4543625813245275e-08,
+              "frob_normalized": 5.355053586223939e-08,
+              "correctly_rounded_fraction": 0.345679012345679
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.913274868119704e-09,
+              "frob_normalized": 1.845196378053357e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.0700300247634166e-08,
+              "frob_normalized": 4.595816391211484e-08,
+              "correctly_rounded_fraction": 0.4224965706447188
+            }
+          }
+        },
+        {
+          "index": 8,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 3.862427834591607e-08,
+              "frob_normalized": 1.702422749365641e-07,
+              "correctly_rounded_fraction": 0.2880658436213992
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.6024914821312437e-08,
+              "frob_normalized": 9.776530021644192e-08,
+              "correctly_rounded_fraction": 0.5006858710562414
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.1413016650596864e-07,
+              "frob_normalized": 1.1983137817106403e-06,
+              "correctly_rounded_fraction": 0.06858710562414266
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.03200275147816e-08,
+              "frob_normalized": 3.928552110308568e-07,
+              "correctly_rounded_fraction": 0.1111111111111111
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.862427834591607e-08,
+              "frob_normalized": 1.702422749365641e-07,
+              "correctly_rounded_fraction": 0.2880658436213992
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 4.189952272819009e-09,
+              "frob_normalized": 3.193432710532069e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.2776403761483315e-08,
+              "frob_normalized": 6.706938564712294e-08,
+              "correctly_rounded_fraction": 0.5349794238683128
+            }
+          }
+        },
+        {
+          "index": 9,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 1.7167842882104902e-07,
+              "frob_normalized": 7.460232951428497e-07,
+              "correctly_rounded_fraction": 0.12208504801097393
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 5.475458194957045e-08,
+              "frob_normalized": 1.627457924843845e-07,
+              "correctly_rounded_fraction": 0.7352537722908093
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.876168113846675e-07,
+              "frob_normalized": 2.2489165701806454e-06,
+              "correctly_rounded_fraction": 0.07407407407407407
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 7.038245221434369e-08,
+              "frob_normalized": 5.727046329547333e-07,
+              "correctly_rounded_fraction": 0.26337448559670784
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.7167842882104902e-07,
+              "frob_normalized": 7.460232951428497e-07,
+              "correctly_rounded_fraction": 0.12208504801097393
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.403086162457743e-08,
+              "frob_normalized": 6.520242783538223e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.2015904825556453e-08,
+              "frob_normalized": 1.2378309795957533e-07,
+              "correctly_rounded_fraction": 0.7503429355281207
+            }
+          }
+        },
+        {
+          "index": 10,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 3.480660470210213e-08,
+              "frob_normalized": 1.6532808011391496e-07,
+              "correctly_rounded_fraction": 0.37997256515775035
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.480660470210213e-08,
+              "frob_normalized": 1.615636234450758e-07,
+              "correctly_rounded_fraction": 0.40054869684499317
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.6242145434746183e-07,
+              "frob_normalized": 2.2733489057813084e-06,
+              "correctly_rounded_fraction": 0.03429355281207133
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.0690447238952691e-07,
+              "frob_normalized": 1.0067555719895498e-06,
+              "correctly_rounded_fraction": 0.05212620027434842
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.480660470210213e-08,
+              "frob_normalized": 1.6532808011391496e-07,
+              "correctly_rounded_fraction": 0.37997256515775035
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.150967741951749e-09,
+              "frob_normalized": 5.222382801130964e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.3842077638085064e-08,
+              "frob_normalized": 1.1486294649092697e-07,
+              "correctly_rounded_fraction": 0.45267489711934156
+            }
+          }
+        },
+        {
+          "index": 11,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 5.204668887725198e-07,
+              "frob_normalized": 2.572755102254681e-06,
+              "correctly_rounded_fraction": 0.05761316872427984
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.2804457230647385e-07,
+              "frob_normalized": 5.905297911356664e-07,
+              "correctly_rounded_fraction": 0.3388203017832647
+            },
+            "direct_gpu": {
+              "peak_normalized": 6.250747313264695e-07,
+              "frob_normalized": 3.2186175962156007e-06,
+              "correctly_rounded_fraction": 0.05486968449931413
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.339037547446049e-07,
+              "frob_normalized": 8.372613224218371e-07,
+              "correctly_rounded_fraction": 0.1550068587105624
+            },
+            "blind_cpu": {
+              "peak_normalized": 5.204668887725198e-07,
+              "frob_normalized": 2.572755102254681e-06,
+              "correctly_rounded_fraction": 0.05761316872427984
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.143951552167885e-08,
+              "frob_normalized": 1.5252607619853474e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 9.138895534597101e-08,
+              "frob_normalized": 4.2390331439181545e-07,
+              "correctly_rounded_fraction": 0.3868312757201646
+            }
+          }
+        },
+        {
+          "index": 12,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 2.764260158674816e-07,
+              "frob_normalized": 1.3397445414293665e-06,
+              "correctly_rounded_fraction": 0.16323731138545952
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.1479725072515743e-07,
+              "frob_normalized": 5.714827615541521e-07,
+              "correctly_rounded_fraction": 0.3388203017832647
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.07073933010757e-07,
+              "frob_normalized": 3.093275377149578e-06,
+              "correctly_rounded_fraction": 0.09739368998628258
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.8708589605627118e-07,
+              "frob_normalized": 9.941867556477158e-07,
+              "correctly_rounded_fraction": 0.1934156378600823
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.764260158674816e-07,
+              "frob_normalized": 1.3397445414293665e-06,
+              "correctly_rounded_fraction": 0.16323731138545952
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.0740686386653034e-08,
+              "frob_normalized": 1.7128524196921175e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 6.244201922288898e-08,
+              "frob_normalized": 3.909248304673646e-07,
+              "correctly_rounded_fraction": 0.4513031550068587
+            }
+          }
+        },
+        {
+          "index": 13,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 2.958590798586629e-07,
+              "frob_normalized": 2.0336854488194195e-06,
+              "correctly_rounded_fraction": 0.12208504801097393
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.5569501466128817e-07,
+              "frob_normalized": 6.002384410276321e-07,
+              "correctly_rounded_fraction": 0.47462277091906724
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.039550003238944e-07,
+              "frob_normalized": 2.165178282705261e-06,
+              "correctly_rounded_fraction": 0.12757201646090535
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.4506567690761693e-07,
+              "frob_normalized": 7.286259565114815e-07,
+              "correctly_rounded_fraction": 0.23868312757201646
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.958590798586629e-07,
+              "frob_normalized": 2.0336854488194195e-06,
+              "correctly_rounded_fraction": 0.12208504801097393
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.5719692906551672e-08,
+              "frob_normalized": 1.8268462898902351e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 9.56089654941621e-08,
+              "frob_normalized": 4.783514320244277e-07,
+              "correctly_rounded_fraction": 0.522633744855967
+            }
+          }
+        },
+        {
+          "index": 14,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 2.949273564742666e-07,
+              "frob_normalized": 1.92334353315366e-06,
+              "correctly_rounded_fraction": 0.2085048010973937
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.432165477997818e-07,
+              "frob_normalized": 9.034268091518581e-07,
+              "correctly_rounded_fraction": 0.31275720164609055
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.949273564742666e-07,
+              "frob_normalized": 1.92334353315366e-06,
+              "correctly_rounded_fraction": 0.2085048010973937
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 7.777212878786533e-08,
+              "frob_normalized": 7.03393063952809e-07,
+              "correctly_rounded_fraction": 0.3429355281207133
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.949273564742666e-07,
+              "frob_normalized": 1.92334353315366e-06,
+              "correctly_rounded_fraction": 0.2085048010973937
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.74795471711734e-08,
+              "frob_normalized": 2.6890107680522967e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.1483799442293307e-07,
+              "frob_normalized": 6.869592372209429e-07,
+              "correctly_rounded_fraction": 0.40054869684499317
+            }
+          }
+        },
+        {
+          "index": 15,
+          "changed": false,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.9145002515887586e-07,
+              "frob_normalized": 2.6920443897847487e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 7.614833316160502e-08,
+              "frob_normalized": 6.54917284428507e-07,
+              "correctly_rounded_fraction": 0.1083676268861454
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 16,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 3.158396289205953e-08,
+              "frob_normalized": 1.7066321464428315e-07,
+              "correctly_rounded_fraction": 0.2812071330589849
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.158396289205953e-08,
+              "frob_normalized": 1.7066321464428315e-07,
+              "correctly_rounded_fraction": 0.2812071330589849
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.1781731867203613e-07,
+              "frob_normalized": 2.8980144808819905e-06,
+              "correctly_rounded_fraction": 0.03155006858710562
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.0673365486594957e-07,
+              "frob_normalized": 1.0234972682309288e-06,
+              "correctly_rounded_fraction": 0.05761316872427984
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.158396289205953e-08,
+              "frob_normalized": 1.7066321464428315e-07,
+              "correctly_rounded_fraction": 0.2812071330589849
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.722308344970879e-09,
+              "frob_normalized": 4.5320160385664255e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.262315308403661e-08,
+              "frob_normalized": 1.2548098902551753e-07,
+              "correctly_rounded_fraction": 0.3813443072702332
+            }
+          }
+        },
+        {
+          "index": 17,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 6.366740072315288e-08,
+              "frob_normalized": 2.8953478361709835e-07,
+              "correctly_rounded_fraction": 0.2962962962962963
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.88701370506911e-08,
+              "frob_normalized": 1.837773786249819e-07,
+              "correctly_rounded_fraction": 0.3950617283950617
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.201785376434146e-07,
+              "frob_normalized": 1.644459101377506e-06,
+              "correctly_rounded_fraction": 0.03566529492455418
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 6.55264625786898e-08,
+              "frob_normalized": 5.304140890301129e-07,
+              "correctly_rounded_fraction": 0.13031550068587106
+            },
+            "blind_cpu": {
+              "peak_normalized": 6.366740072315288e-08,
+              "frob_normalized": 2.8953478361709835e-07,
+              "correctly_rounded_fraction": 0.2962962962962963
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 8.376714007889918e-09,
+              "frob_normalized": 5.736965826138754e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.4058447542242583e-08,
+              "frob_normalized": 1.2766964373220326e-07,
+              "correctly_rounded_fraction": 0.4924554183813443
+            }
+          }
+        },
+        {
+          "index": 18,
+          "changed": false,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.685665190633921e-07,
+              "frob_normalized": 1.0144541965875978e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 8.472175613405888e-08,
+              "frob_normalized": 2.692948225896404e-07,
+              "correctly_rounded_fraction": 0.18655692729766804
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 19,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 3.061378689639781e-07,
+              "frob_normalized": 1.6025400126267821e-06,
+              "correctly_rounded_fraction": 0.2222222222222222
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.3931185023521314e-07,
+              "frob_normalized": 6.371923366616692e-07,
+              "correctly_rounded_fraction": 0.39094650205761317
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.8081128063383737e-07,
+              "frob_normalized": 1.7598215798950154e-06,
+              "correctly_rounded_fraction": 0.19478737997256515
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.0344396734176907e-07,
+              "frob_normalized": 7.080048940140616e-07,
+              "correctly_rounded_fraction": 0.2935528120713306
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.061378689639781e-07,
+              "frob_normalized": 1.6025400126267821e-06,
+              "correctly_rounded_fraction": 0.2222222222222222
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.3283696476281145e-08,
+              "frob_normalized": 1.9815267781462516e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 4.893402908004197e-08,
+              "frob_normalized": 3.075172946510674e-07,
+              "correctly_rounded_fraction": 0.5912208504801097
+            }
+          }
+        },
+        {
+          "index": 20,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 2.4159203467795134e-08,
+              "frob_normalized": 1.1213880846143183e-07,
+              "correctly_rounded_fraction": 0.29766803840877915
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.4159203467795134e-08,
+              "frob_normalized": 1.1213880846143183e-07,
+              "correctly_rounded_fraction": 0.29766803840877915
+            },
+            "direct_gpu": {
+              "peak_normalized": 1.1027092498365e-06,
+              "frob_normalized": 6.915648891632199e-06,
+              "correctly_rounded_fraction": 0.0054869684499314125
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 2.3467692911750127e-07,
+              "frob_normalized": 1.5634291295230175e-06,
+              "correctly_rounded_fraction": 0.01783264746227709
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.4159203467795134e-08,
+              "frob_normalized": 1.1213880846143183e-07,
+              "correctly_rounded_fraction": 0.29766803840877915
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.89957523840163e-09,
+              "frob_normalized": 2.9079764762121617e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.98799360773444e-08,
+              "frob_normalized": 9.746218574555843e-08,
+              "correctly_rounded_fraction": 0.35665294924554186
+            }
+          }
+        },
+        {
+          "index": 21,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 2.3914989332697577e-08,
+              "frob_normalized": 1.3912406764494425e-07,
+              "correctly_rounded_fraction": 0.35939643347050754
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.3914989332697577e-08,
+              "frob_normalized": 1.3912406764494425e-07,
+              "correctly_rounded_fraction": 0.35939643347050754
+            },
+            "direct_gpu": {
+              "peak_normalized": 1.0613211268420087e-06,
+              "frob_normalized": 5.324972970092526e-06,
+              "correctly_rounded_fraction": 0.023319615912208505
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 2.2994166935338037e-07,
+              "frob_normalized": 1.0531960393196942e-06,
+              "correctly_rounded_fraction": 0.06858710562414266
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.3914989332697577e-08,
+              "frob_normalized": 1.3912406764494425e-07,
+              "correctly_rounded_fraction": 0.35939643347050754
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 8.440871975795772e-09,
+              "frob_normalized": 4.3904185099790404e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.4051827985184044e-08,
+              "frob_normalized": 9.922430199174831e-08,
+              "correctly_rounded_fraction": 0.438957475994513
+            }
+          }
+        },
+        {
+          "index": 22,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 8.234506226066683e-09,
+              "frob_normalized": 4.0885235007603905e-08,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 8.234506226066683e-09,
+              "frob_normalized": 4.0885235007603905e-08,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.931556795276372e-07,
+              "frob_normalized": 1.8535810630704968e-06,
+              "correctly_rounded_fraction": 0.05212620027434842
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 2.461589110251134e-07,
+              "frob_normalized": 6.980274691833795e-07,
+              "correctly_rounded_fraction": 0.07133058984910837
+            },
+            "blind_cpu": {
+              "peak_normalized": 8.234506226066683e-09,
+              "frob_normalized": 4.0885235007603905e-08,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.1542433083948016e-09,
+              "frob_normalized": 8.979808981951849e-09,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 4.964432672963838e-09,
+              "frob_normalized": 3.444159020716687e-08,
+              "correctly_rounded_fraction": 0.3676268861454047
+            }
+          }
+        },
+        {
+          "index": 23,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 3.449283758564288e-08,
+              "frob_normalized": 1.6633354063128268e-07,
+              "correctly_rounded_fraction": 0.33607681755829905
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 3.449283758564288e-08,
+              "frob_normalized": 1.6633354063128268e-07,
+              "correctly_rounded_fraction": 0.33607681755829905
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.093639945656289e-07,
+              "frob_normalized": 2.3039751379639872e-06,
+              "correctly_rounded_fraction": 0.0438957475994513
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.58892066941992e-08,
+              "frob_normalized": 6.156370979791197e-07,
+              "correctly_rounded_fraction": 0.10013717421124829
+            },
+            "blind_cpu": {
+              "peak_normalized": 3.449283758564288e-08,
+              "frob_normalized": 1.6633354063128268e-07,
+              "correctly_rounded_fraction": 0.33607681755829905
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 5.940351492167385e-09,
+              "frob_normalized": 4.3834419413214077e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.7811779227554574e-08,
+              "frob_normalized": 1.3043363270628495e-07,
+              "correctly_rounded_fraction": 0.37448559670781895
+            }
+          }
+        },
+        {
+          "index": 24,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 1.238278408316166e-07,
+              "frob_normalized": 3.8559472250256135e-07,
+              "correctly_rounded_fraction": 0.2194787379972565
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 6.361268550316021e-08,
+              "frob_normalized": 1.6794707652436392e-07,
+              "correctly_rounded_fraction": 0.5898491083676269
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.9352233902173493e-07,
+              "frob_normalized": 2.5215466574626956e-06,
+              "correctly_rounded_fraction": 0.01646090534979424
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.707229070582388e-08,
+              "frob_normalized": 8.123738857658303e-07,
+              "correctly_rounded_fraction": 0.0823045267489712
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.238278408316166e-07,
+              "frob_normalized": 3.8559472250256135e-07,
+              "correctly_rounded_fraction": 0.2194787379972565
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.2862078518521664e-08,
+              "frob_normalized": 3.857882993475973e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 2.6907225580020557e-08,
+              "frob_normalized": 8.800099011835861e-08,
+              "correctly_rounded_fraction": 0.6063100137174211
+            }
+          }
+        },
+        {
+          "index": 25,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 2.8168320461607152e-08,
+              "frob_normalized": 8.988669297709214e-08,
+              "correctly_rounded_fraction": 0.6310013717421125
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.8168320461607152e-08,
+              "frob_normalized": 8.988669297709214e-08,
+              "correctly_rounded_fraction": 0.6310013717421125
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.7830846666630025e-07,
+              "frob_normalized": 1.4391231552491545e-06,
+              "correctly_rounded_fraction": 0.00823045267489712
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 8.971382495312582e-08,
+              "frob_normalized": 3.737743051239092e-07,
+              "correctly_rounded_fraction": 0.16872427983539096
+            },
+            "blind_cpu": {
+              "peak_normalized": 2.8168320461607152e-08,
+              "frob_normalized": 8.988669297709214e-08,
+              "correctly_rounded_fraction": 0.6310013717421125
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 5.394292368470549e-09,
+              "frob_normalized": 1.9041030077154148e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.618287710541165e-08,
+              "frob_normalized": 7.06550273285517e-08,
+              "correctly_rounded_fraction": 0.6296296296296297
+            }
+          }
+        },
+        {
+          "index": 26,
+          "changed": false,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.3315091425017776e-07,
+              "frob_normalized": 2.1435632846386424e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 5.9202687692496266e-08,
+              "frob_normalized": 3.253019047239919e-07,
+              "correctly_rounded_fraction": 0.4773662551440329
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 27,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 5.040376642749474e-07,
+              "frob_normalized": 2.654009547981659e-06,
+              "correctly_rounded_fraction": 0.11385459533607682
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.414692066061376e-07,
+              "frob_normalized": 1.2985772158863941e-06,
+              "correctly_rounded_fraction": 0.2345679012345679
+            },
+            "direct_gpu": {
+              "peak_normalized": 6.456370825177699e-07,
+              "frob_normalized": 3.880906731246479e-06,
+              "correctly_rounded_fraction": 0.07544581618655692
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.861422815973527e-07,
+              "frob_normalized": 1.1762607665930137e-06,
+              "correctly_rounded_fraction": 0.21262002743484226
+            },
+            "blind_cpu": {
+              "peak_normalized": 5.040376642749474e-07,
+              "frob_normalized": 2.654009547981659e-06,
+              "correctly_rounded_fraction": 0.11385459533607682
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.9070079241903948e-08,
+              "frob_normalized": 2.49779559823767e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.233134006551732e-07,
+              "frob_normalized": 8.902717246753296e-07,
+              "correctly_rounded_fraction": 0.35665294924554186
+            }
+          }
+        },
+        {
+          "index": 28,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 1.948706054224545e-08,
+              "frob_normalized": 5.4314623026453305e-08,
+              "correctly_rounded_fraction": 0.6899862825788752
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.948706054224545e-08,
+              "frob_normalized": 5.4314623026453305e-08,
+              "correctly_rounded_fraction": 0.6899862825788752
+            },
+            "direct_gpu": {
+              "peak_normalized": 1.2859228364556175e-07,
+              "frob_normalized": 3.7506965023422847e-07,
+              "correctly_rounded_fraction": 0.06584362139917696
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 5.7161606689934533e-08,
+              "frob_normalized": 1.5899771923925527e-07,
+              "correctly_rounded_fraction": 0.09739368998628258
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.948706054224545e-08,
+              "frob_normalized": 5.4314623026453305e-08,
+              "correctly_rounded_fraction": 0.6899862825788752
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.044992509063004e-09,
+              "frob_normalized": 1.868790647370483e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 6.044992509063004e-09,
+              "frob_normalized": 2.3562338271659885e-08,
+              "correctly_rounded_fraction": 0.7242798353909465
+            }
+          }
+        },
+        {
+          "index": 29,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 1.3504722989325392e-08,
+              "frob_normalized": 7.305321782343533e-08,
+              "correctly_rounded_fraction": 0.3717421124828532
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.3504722989325392e-08,
+              "frob_normalized": 7.305321782343533e-08,
+              "correctly_rounded_fraction": 0.3717421124828532
+            },
+            "direct_gpu": {
+              "peak_normalized": 1.9451899898835334e-07,
+              "frob_normalized": 8.753718865765751e-07,
+              "correctly_rounded_fraction": 0.05761316872427984
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.669296680453533e-08,
+              "frob_normalized": 4.511617639541278e-07,
+              "correctly_rounded_fraction": 0.07818930041152264
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.3504722989325392e-08,
+              "frob_normalized": 7.305321782343533e-08,
+              "correctly_rounded_fraction": 0.3717421124828532
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.583319261981462e-09,
+              "frob_normalized": 2.3602716676976665e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 8.582970248066268e-09,
+              "frob_normalized": 4.7441806501603515e-08,
+              "correctly_rounded_fraction": 0.4567901234567901
+            }
+          }
+        },
+        {
+          "index": 30,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 7.420993823027959e-08,
+              "frob_normalized": 3.11773794013813e-07,
+              "correctly_rounded_fraction": 0.4458161865569273
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 7.420993823027959e-08,
+              "frob_normalized": 3.11773794013813e-07,
+              "correctly_rounded_fraction": 0.4458161865569273
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.3036960941314246e-07,
+              "frob_normalized": 1.6307848796852626e-06,
+              "correctly_rounded_fraction": 0.07544581618655692
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.018068545459542e-08,
+              "frob_normalized": 5.327839192195521e-07,
+              "correctly_rounded_fraction": 0.17421124828532236
+            },
+            "blind_cpu": {
+              "peak_normalized": 7.420993823027959e-08,
+              "frob_normalized": 3.11773794013813e-07,
+              "correctly_rounded_fraction": 0.4458161865569273
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.519022198402972e-08,
+              "frob_normalized": 8.423893221859822e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 4.629115078927635e-08,
+              "frob_normalized": 2.6997569667348293e-07,
+              "correctly_rounded_fraction": 0.4444444444444444
+            }
+          }
+        },
+        {
+          "index": 31,
+          "changed": false,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 5.936728695021429e-07,
+              "frob_normalized": 3.649494235554762e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 8.883955789765301e-08,
+              "frob_normalized": 6.669576245210839e-07,
+              "correctly_rounded_fraction": 0.1289437585733882
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 32,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 5.111296443881809e-08,
+              "frob_normalized": 3.436971162924869e-07,
+              "correctly_rounded_fraction": 0.3196159122085048
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 6.085573972299121e-08,
+              "frob_normalized": 3.7861673721730043e-07,
+              "correctly_rounded_fraction": 0.28532235939643347
+            },
+            "direct_gpu": {
+              "peak_normalized": 2.929590579668705e-07,
+              "frob_normalized": 1.0912220797216062e-06,
+              "correctly_rounded_fraction": 0.1550068587105624
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.0054769359747224e-07,
+              "frob_normalized": 4.7048152190968737e-07,
+              "correctly_rounded_fraction": 0.31275720164609055
+            },
+            "blind_cpu": {
+              "peak_normalized": 5.111296443881809e-08,
+              "frob_normalized": 3.436971162924869e-07,
+              "correctly_rounded_fraction": 0.3196159122085048
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.1522380480588564e-08,
+              "frob_normalized": 8.627589968884015e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 4.025512007587833e-08,
+              "frob_normalized": 2.852107737475917e-07,
+              "correctly_rounded_fraction": 0.35665294924554186
+            }
+          }
+        },
+        {
+          "index": 33,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 1.348090103861336e-08,
+              "frob_normalized": 6.952931805347507e-08,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 1.348090103861336e-08,
+              "frob_normalized": 6.952931805347507e-08,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.9973940004281545e-07,
+              "frob_normalized": 1.913528592049233e-06,
+              "correctly_rounded_fraction": 0.02880658436213992
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.608923499439927e-08,
+              "frob_normalized": 4.989855782195127e-07,
+              "correctly_rounded_fraction": 0.06858710562414266
+            },
+            "blind_cpu": {
+              "peak_normalized": 1.348090103861336e-08,
+              "frob_normalized": 6.952931805347507e-08,
+              "correctly_rounded_fraction": 0.3223593964334705
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.915723840794341e-09,
+              "frob_normalized": 1.9177810063864035e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.171907778896342e-08,
+              "frob_normalized": 5.2251300125099546e-08,
+              "correctly_rounded_fraction": 0.36488340192043894
+            }
+          }
+        },
+        {
+          "index": 34,
+          "changed": false,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "direct_gpu": {
+              "peak_normalized": 3.519751209250688e-07,
+              "frob_normalized": 1.995881245115554e-06,
+              "correctly_rounded_fraction": 0.0
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 1.0477398948467164e-07,
+              "frob_normalized": 3.9901923450078563e-07,
+              "correctly_rounded_fraction": 0.35939643347050754
+            },
+            "blind_cpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 35,
+          "changed": true,
+          "methods": {
+            "blind_gpu": {
+              "peak_normalized": 6.525489405184462e-08,
+              "frob_normalized": 3.791015243623971e-07,
+              "correctly_rounded_fraction": 0.1646090534979424
+            },
+            "known_pair_gpu": {
+              "peak_normalized": 2.95700498920247e-08,
+              "frob_normalized": 1.4041223766659348e-07,
+              "correctly_rounded_fraction": 0.4074074074074074
+            },
+            "direct_gpu": {
+              "peak_normalized": 4.567842583629124e-07,
+              "frob_normalized": 1.717439541888813e-06,
+              "correctly_rounded_fraction": 0.03566529492455418
+            },
+            "cpu_fp64": {
+              "peak_normalized": 0.0,
+              "frob_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "kahan_gpu": {
+              "peak_normalized": 9.788234107776694e-08,
+              "frob_normalized": 5.683971903184013e-07,
+              "correctly_rounded_fraction": 0.13031550068587106
+            },
+            "blind_cpu": {
+              "peak_normalized": 6.525489405184462e-08,
+              "frob_normalized": 3.791015243623971e-07,
+              "correctly_rounded_fraction": 0.1646090534979424
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 5.749731923449247e-09,
+              "frob_normalized": 3.618994092296935e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "midpoint_gpu": {
+              "peak_normalized": 1.4465595394709613e-08,
+              "frob_normalized": 9.930408753004593e-08,
+              "correctly_rounded_fraction": 0.46776406035665297
+            }
+          }
+        }
+      ],
+      "summaries": {
+        "all": {
+          "count": 36,
+          "methods": {
+            "direct_gpu": {
+              "mean_peak_normalized": 4.362263868438899e-07,
+              "max_peak_normalized": 1.1027092498365e-06,
+              "mean_correctly_rounded_fraction": 0.04519128181679622,
+              "lower_vs_direct": 0,
+              "higher_vs_direct": 0
+            },
+            "midpoint_gpu": {
+              "mean_peak_normalized": 2.62932299057091e-08,
+              "max_peak_normalized": 1.233134006551732e-07,
+              "mean_correctly_rounded_fraction": 0.5915637860082305,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            },
+            "kahan_gpu": {
+              "mean_peak_normalized": 1.1754390956585869e-07,
+              "max_peak_normalized": 2.461589110251134e-07,
+              "mean_correctly_rounded_fraction": 0.1595412284712696,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            },
+            "known_pair_gpu": {
+              "mean_peak_normalized": 4.5332386619537496e-08,
+              "max_peak_normalized": 2.414692066061376e-07,
+              "mean_correctly_rounded_fraction": 0.5422572778539857,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            },
+            "blind_gpu": {
+              "mean_peak_normalized": 8.761259544110521e-08,
+              "max_peak_normalized": 5.204668887725198e-07,
+              "mean_correctly_rounded_fraction": 0.466468526139308,
+              "lower_vs_direct": 34,
+              "higher_vs_direct": 1
+            },
+            "blind_cpu": {
+              "mean_peak_normalized": 8.761259544110521e-08,
+              "max_peak_normalized": 5.204668887725198e-07,
+              "mean_correctly_rounded_fraction": 0.466468526139308,
+              "lower_vs_direct": 34,
+              "higher_vs_direct": 1
+            },
+            "cpu_fp64": {
+              "mean_peak_normalized": 0.0,
+              "max_peak_normalized": 0.0,
+              "mean_correctly_rounded_fraction": 1.0,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            },
+            "cpu_fp64_round_fp32": {
+              "mean_peak_normalized": 9.651432227292954e-09,
+              "max_peak_normalized": 3.74795471711734e-08,
+              "mean_correctly_rounded_fraction": 1.0,
+              "lower_vs_direct": 36,
+              "higher_vs_direct": 0
+            }
+          }
+        },
+        "changed": {
+          "count": 29,
+          "methods": {
+            "direct_gpu": {
+              "mean_peak_normalized": 4.385435143488472e-07,
+              "max_peak_normalized": 1.1027092498365e-06,
+              "mean_correctly_rounded_fraction": 0.05609952225533324,
+              "lower_vs_direct": 0,
+              "higher_vs_direct": 0
+            },
+            "midpoint_gpu": {
+              "mean_peak_normalized": 3.2639871607087156e-08,
+              "max_peak_normalized": 1.233134006551732e-07,
+              "mean_correctly_rounded_fraction": 0.4929757343550447,
+              "lower_vs_direct": 29,
+              "higher_vs_direct": 0
+            },
+            "kahan_gpu": {
+              "mean_peak_normalized": 1.2525436239497557e-07,
+              "max_peak_normalized": 2.461589110251134e-07,
+              "mean_correctly_rounded_fraction": 0.13887706352585025,
+              "lower_vs_direct": 29,
+              "higher_vs_direct": 0
+            },
+            "known_pair_gpu": {
+              "mean_peak_normalized": 5.627468683804655e-08,
+              "max_peak_normalized": 2.414692066061376e-07,
+              "mean_correctly_rounded_fraction": 0.4317676552670167,
+              "lower_vs_direct": 29,
+              "higher_vs_direct": 0
+            },
+            "blind_gpu": {
+              "mean_peak_normalized": 1.0876046330619958e-07,
+              "max_peak_normalized": 5.204668887725198e-07,
+              "mean_correctly_rounded_fraction": 0.3376850669315548,
+              "lower_vs_direct": 27,
+              "higher_vs_direct": 1
+            },
+            "blind_cpu": {
+              "mean_peak_normalized": 1.0876046330619958e-07,
+              "max_peak_normalized": 5.204668887725198e-07,
+              "mean_correctly_rounded_fraction": 0.3376850669315548,
+              "lower_vs_direct": 27,
+              "higher_vs_direct": 1
+            },
+            "cpu_fp64": {
+              "mean_peak_normalized": 0.0,
+              "max_peak_normalized": 0.0,
+              "mean_correctly_rounded_fraction": 1.0,
+              "lower_vs_direct": 29,
+              "higher_vs_direct": 0
+            },
+            "cpu_fp64_round_fp32": {
+              "mean_peak_normalized": 1.1981088282156771e-08,
+              "max_peak_normalized": 3.74795471711734e-08,
+              "mean_correctly_rounded_fraction": 1.0,
+              "lower_vs_direct": 29,
+              "higher_vs_direct": 0
+            }
+          }
+        }
+      },
+      "timings_ms_36_case_batch": {
+        "direct_gpu": {
+          "median": 0.509417,
+          "samples": [
+            0.407709,
+            1.546458,
+            0.481,
+            0.516291,
+            1.758292,
+            0.51025,
+            0.513958,
+            0.48,
+            0.427791,
+            0.4385,
+            0.509417
+          ]
+        },
+        "midpoint_gpu": {
+          "median": 0.58525,
+          "samples": [
+            0.536333,
+            0.493292,
+            0.489334,
+            0.558625,
+            0.490083,
+            0.612916,
+            0.58525,
+            0.6055,
+            0.995291,
+            0.666875,
+            0.603458
+          ]
+        },
+        "kahan_gpu": {
+          "median": 1.761792,
+          "samples": [
+            1.156958,
+            2.823041,
+            1.020666,
+            1.798416,
+            2.478333,
+            1.15425,
+            1.761792,
+            1.767792,
+            1.051125,
+            1.11425,
+            2.491791
+          ]
+        },
+        "known_pair_gpu": {
+          "median": 0.597958,
+          "samples": [
+            0.507458,
+            0.577583,
+            0.503708,
+            0.530125,
+            0.5295,
+            0.662375,
+            0.60825,
+            0.597958,
+            0.602208,
+            0.679375,
+            0.698416
+          ]
+        },
+        "blind_gpu": {
+          "median": 10.129666,
+          "samples": [
+            6.127083,
+            11.910959,
+            7.315958,
+            10.129666,
+            7.156083,
+            10.646167,
+            10.522209,
+            11.218667,
+            10.292417,
+            7.29825,
+            10.056875
+          ]
+        },
+        "blind_cpu": {
+          "median": 85.755084,
+          "samples": [
+            85.449166,
+            84.016459,
+            85.6995,
+            85.980167,
+            85.755084,
+            85.181958,
+            86.254125,
+            84.869625,
+            93.221459,
+            90.140334,
+            91.235416
+          ]
+        },
+        "cpu_fp64": {
+          "median": 0.068709,
+          "samples": [
+            0.072625,
+            0.067708,
+            0.049583,
+            0.066417,
+            0.12125,
+            0.09975,
+            0.089167,
+            0.065834,
+            0.093375,
+            0.061958,
+            0.068709
+          ]
+        },
+        "cpu_fp64_round_fp32": {
+          "median": 0.074458,
+          "samples": [
+            0.074959,
+            0.073083,
+            0.046208,
+            0.133833,
+            0.074375,
+            0.062958,
+            0.122792,
+            0.074458,
+            0.079833,
+            0.052708,
+            0.090792
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1020 @@
+{
+ "_meta": {
+  "title": "Exact distance certificates & falsifications for published qLDPC codes",
+  "instrument": "CP-SAT exact min-weight logical (OPTIMAL=proof) + independent brute force; ISD triage",
+  "n_falsified": 0,
+  "n_confirmed": 19
+ },
+ "codes": [
+  {
+   "name": "CP[[108,12,6]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 108,
+   "published_k": 12,
+   "published_d": 6,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 108,
+   "built_k": 12,
+   "css_valid": true,
+   "l": 54,
+   "a": [
+    2,
+    5,
+    44
+   ],
+   "b": [
+    8,
+    14,
+    47
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 6,
+   "proven_optimal": true,
+   "dX": 6,
+   "dZ": 6
+  },
+  {
+   "name": "CP[[112,6,12]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 112,
+   "published_k": 6,
+   "published_d": 12,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 112,
+   "built_k": 6,
+   "css_valid": true,
+   "l": 56,
+   "a": [
+    0,
+    1,
+    3
+   ],
+   "b": [
+    0,
+    5,
+    25
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    9,
+    10
+   ],
+   "best_witness_weight": 12,
+   "dX": 12,
+   "dZ": 12
+  },
+  {
+   "name": "CP[[126,12,10]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 126,
+   "published_k": 12,
+   "published_d": 10,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 126,
+   "built_k": 12,
+   "css_valid": true,
+   "l": 63,
+   "a": [
+    0,
+    1,
+    58
+   ],
+   "b": [
+    3,
+    16,
+    44
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    9,
+    10
+   ],
+   "best_witness_weight": 10,
+   "dX": 10,
+   "dZ": 10
+  },
+  {
+   "name": "CP[[126,6,14]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 126,
+   "published_k": 6,
+   "published_d": 14,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 126,
+   "built_k": 6,
+   "css_valid": true,
+   "l": 63,
+   "a": [
+    0,
+    4,
+    19
+   ],
+   "b": [
+    0,
+    6,
+    16
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    9,
+    9
+   ],
+   "best_witness_weight": 14,
+   "dX": 14,
+   "dZ": 14
+  },
+  {
+   "name": "CP[[126,8,10]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 126,
+   "published_k": 8,
+   "published_d": 10,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 126,
+   "built_k": 8,
+   "css_valid": true,
+   "l": 3,
+   "m": 21,
+   "A_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     10
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    9,
+    9
+   ],
+   "best_witness_weight": 10,
+   "dX": 10,
+   "dZ": 10
+  },
+  {
+   "name": "CP[[132,4,14]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 132,
+   "published_k": 4,
+   "published_d": 14,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 132,
+   "built_k": 4,
+   "css_valid": true,
+   "l": 66,
+   "a": [
+    0,
+    1,
+    2
+   ],
+   "b": [
+    0,
+    11,
+    28
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    9,
+    10
+   ],
+   "best_witness_weight": 14,
+   "dX": 14,
+   "dZ": 14
+  },
+  {
+   "name": "CP[[150,16,8]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 150,
+   "published_k": 16,
+   "published_d": 8,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 150,
+   "built_k": 16,
+   "css_valid": true,
+   "l": 5,
+   "m": 15,
+   "A_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     8
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 8,
+   "proven_optimal": true,
+   "dX": 8,
+   "dZ": 8
+  },
+  {
+   "name": "CP[[162,8,14]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 162,
+   "published_k": 8,
+   "published_d": 14,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 162,
+   "built_k": 8,
+   "css_valid": true,
+   "l": 3,
+   "m": 27,
+   "A_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     14
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     12
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    8,
+    9
+   ],
+   "best_witness_weight": 14,
+   "dX": 14,
+   "dZ": 14
+  },
+  {
+   "name": "CP[[18,4,4]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 18,
+   "published_k": 4,
+   "published_d": 4,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 18,
+   "built_k": 4,
+   "css_valid": true,
+   "l": 3,
+   "m": 3,
+   "A_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 4,
+   "proven_optimal": true,
+   "dX": 4,
+   "dZ": 4
+  },
+  {
+   "name": "CP[[180,8,16]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 180,
+   "published_k": 8,
+   "published_d": 16,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 180,
+   "built_k": 8,
+   "css_valid": true,
+   "l": 6,
+   "m": 15,
+   "A_terms": [
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     6
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    8,
+    9
+   ],
+   "best_witness_weight": 16,
+   "dX": 16,
+   "dZ": 16
+  },
+  {
+   "name": "CP[[180b,8,16]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 180,
+   "published_k": 8,
+   "published_d": 16,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 180,
+   "built_k": 8,
+   "css_valid": true,
+   "l": 90,
+   "a": [
+    0,
+    1,
+    4
+   ],
+   "b": [
+    0,
+    23,
+    62
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    8,
+    9
+   ],
+   "best_witness_weight": 16,
+   "dX": 16,
+   "dZ": 16
+  },
+  {
+   "name": "CP[[196,18,8]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 196,
+   "published_k": 18,
+   "published_d": 8,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 196,
+   "built_k": 18,
+   "css_valid": true,
+   "l": 7,
+   "m": 14,
+   "A_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 8,
+   "proven_optimal": true,
+   "dX": 8,
+   "dZ": 8
+  },
+  {
+   "name": "CP[[28,6,4]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 28,
+   "published_k": 6,
+   "published_d": 4,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 28,
+   "built_k": 6,
+   "css_valid": true,
+   "l": 14,
+   "a": [
+    0,
+    1,
+    3
+   ],
+   "b": [
+    0,
+    1,
+    10
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 4,
+   "proven_optimal": true,
+   "dX": 4,
+   "dZ": 4
+  },
+  {
+   "name": "CP[[30,4,6]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 30,
+   "published_k": 4,
+   "published_d": 6,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 30,
+   "built_k": 4,
+   "css_valid": true,
+   "l": 15,
+   "a": [
+    0,
+    1,
+    2
+   ],
+   "b": [
+    1,
+    3,
+    8
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 6,
+   "proven_optimal": true,
+   "dX": 6,
+   "dZ": 6
+  },
+  {
+   "name": "CP[[36,4,6]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 36,
+   "published_k": 4,
+   "published_d": 6,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 36,
+   "built_k": 4,
+   "css_valid": true,
+   "l": 3,
+   "m": 6,
+   "A_terms": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 6,
+   "proven_optimal": true,
+   "dX": 6,
+   "dZ": 6
+  },
+  {
+   "name": "CP[[36,8,4]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 36,
+   "published_k": 8,
+   "published_d": 4,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 36,
+   "built_k": 8,
+   "css_valid": true,
+   "l": 18,
+   "a": [
+    0,
+    2,
+    10
+   ],
+   "b": [
+    0,
+    4,
+    8
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 4,
+   "proven_optimal": true,
+   "dX": 4,
+   "dZ": 4
+  },
+  {
+   "name": "CP[[42,10,4]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 42,
+   "published_k": 10,
+   "published_d": 4,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 42,
+   "built_k": 10,
+   "css_valid": true,
+   "l": 21,
+   "a": [
+    0,
+    1,
+    5
+   ],
+   "b": [
+    0,
+    2,
+    10
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 4,
+   "proven_optimal": true,
+   "dX": 4,
+   "dZ": 4
+  },
+  {
+   "name": "CP[[42,6,6]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 42,
+   "published_k": 6,
+   "published_d": 6,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 42,
+   "built_k": 6,
+   "css_valid": true,
+   "l": 21,
+   "a": [
+    0,
+    2,
+    3
+   ],
+   "b": [
+    1,
+    3,
+    11
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 6,
+   "proven_optimal": true,
+   "dX": 6,
+   "dZ": 6
+  },
+  {
+   "name": "CP[[48,4,8]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 48,
+   "published_k": 4,
+   "published_d": 8,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 48,
+   "built_k": 4,
+   "css_valid": true,
+   "l": 24,
+   "a": [
+    0,
+    1,
+    2
+   ],
+   "b": [
+    0,
+    2,
+    10
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 8,
+   "proven_optimal": true,
+   "dX": 8,
+   "dZ": 8
+  },
+  {
+   "name": "CP[[54,4,8]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 54,
+   "published_k": 4,
+   "published_d": 8,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 54,
+   "built_k": 4,
+   "css_valid": true,
+   "l": 3,
+   "m": 9,
+   "A_terms": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 8,
+   "proven_optimal": true,
+   "dX": 8,
+   "dZ": 8
+  },
+  {
+   "name": "CP[[54,8,6]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 54,
+   "published_k": 8,
+   "published_d": 6,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 54,
+   "built_k": 8,
+   "css_valid": true,
+   "l": 3,
+   "m": 9,
+   "A_terms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 6,
+   "proven_optimal": true,
+   "dX": 6,
+   "dZ": 6
+  },
+  {
+   "name": "CP[[56,6,8]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 56,
+   "published_k": 6,
+   "published_d": 8,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 56,
+   "built_k": 6,
+   "css_valid": true,
+   "l": 28,
+   "a": [
+    0,
+    1,
+    3
+   ],
+   "b": [
+    0,
+    5,
+    11
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 8,
+   "proven_optimal": true,
+   "dX": 8,
+   "dZ": 8
+  },
+  {
+   "name": "CP[[60,16,4]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 60,
+   "published_k": 16,
+   "published_d": 4,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 60,
+   "built_k": 16,
+   "css_valid": true,
+   "l": 30,
+   "a": [
+    0,
+    2,
+    8
+   ],
+   "b": [
+    0,
+    4,
+    16
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 4,
+   "proven_optimal": true,
+   "dX": 4,
+   "dZ": 4
+  },
+  {
+   "name": "CP[[66,4,10]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 66,
+   "published_k": 4,
+   "published_d": 10,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 66,
+   "built_k": 4,
+   "css_valid": true,
+   "l": 33,
+   "a": [
+    0,
+    1,
+    5
+   ],
+   "b": [
+    0,
+    1,
+    23
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 10,
+   "proven_optimal": true,
+   "dX": 10,
+   "dZ": 10
+  },
+  {
+   "name": "CP[[70,6,8]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 70,
+   "published_k": 6,
+   "published_d": 8,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 70,
+   "built_k": 6,
+   "css_valid": true,
+   "l": 35,
+   "a": [
+    0,
+    1,
+    5
+   ],
+   "b": [
+    0,
+    1,
+    12
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 8,
+   "proven_optimal": true,
+   "dX": 8,
+   "dZ": 8
+  },
+  {
+   "name": "CP[[84,6,10]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 84,
+   "published_k": 6,
+   "published_d": 10,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 84,
+   "built_k": 6,
+   "css_valid": true,
+   "l": 42,
+   "a": [
+    0,
+    1,
+    3
+   ],
+   "b": [
+    0,
+    8,
+    31
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 10,
+   "proven_optimal": true,
+   "dX": 10,
+   "dZ": 10
+  },
+  {
+   "name": "CP[[90,8,8]]",
+   "family": "GB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 90,
+   "published_k": 8,
+   "published_d": 8,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 90,
+   "built_k": 8,
+   "css_valid": true,
+   "l": 45,
+   "a": [
+    0,
+    1,
+    12
+   ],
+   "b": [
+    0,
+    2,
+    9
+   ],
+   "status": "CONFIRMED",
+   "exact_d": 8,
+   "proven_optimal": true,
+   "dX": 8,
+   "dZ": 8
+  },
+  {
+   "name": "CP[[98,6,12]]",
+   "family": "BB",
+   "source": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "published_n": 98,
+   "published_k": 6,
+   "published_d": 12,
+   "d_pub_method": "BP-OSD estimate (1000 iters), arXiv:2408.10001 (Wang-Mueller, Quantum 2026)",
+   "built_n": 98,
+   "built_k": 6,
+   "css_valid": true,
+   "l": 7,
+   "m": 7,
+   "A_terms": [
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "B_terms": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "status": "uncertified-timeout",
+   "exact_d": null,
+   "lower_bound": [
+    9,
+    9
+   ],
+   "best_witness_weight": 12,
+   "dX": 12,
+   "dZ": 12
+  }
+ ]
+}

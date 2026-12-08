@@ -1,0 +1,1291 @@
+{
+  "metadata": {
+    "mps_fp64_probe": {
+      "fallback": "0",
+      "supported": false,
+      "error": "TypeError: Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead."
+    },
+    "scope": "36-case batch, CPU FP32 input converted to FP64 in timed scope, CPU FP64 BLAS, FP64 native output or FP32 output conversion included",
+    "timing": "separate run from GPU timings, two warmups and seven shuffled interleaved samples across two CPU output types, no GPU synchronization",
+    "threads": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1",
+    "numpy": "2.2.6"
+  },
+  "panels": {
+    "original": {
+      "cases": [
+        {
+          "index": 0,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 4.782579754692348e-09,
+              "frobenius_normalized": 2.4765534898464098e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.74050129298682e-09,
+              "frobenius_normalized": 2.0295434602754085e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 2,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.434471295793312e-08,
+              "frobenius_normalized": 1.3748004297967794e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 3,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 4.234989899279917e-08,
+              "frobenius_normalized": 1.581007423521959e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.169249340437528e-09,
+              "frobenius_normalized": 4.333113313195905e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 5,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.8867941641452497e-08,
+              "frobenius_normalized": 1.3916708319696663e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 6,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.0438697384622366e-09,
+              "frobenius_normalized": 5.628392941495756e-09,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 7,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.235450113465089e-09,
+              "frobenius_normalized": 4.192293569204435e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 8,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 9,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.264537721137662e-08,
+              "frobenius_normalized": 1.3131829110194919e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 10,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 11,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.767786972993703e-09,
+              "frobenius_normalized": 4.943179887193636e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 12,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 13,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.3555788788558803e-08,
+              "frobenius_normalized": 1.121996751697996e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 14,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 15,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.32807246579599e-09,
+              "frobenius_normalized": 3.328549785710781e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 16,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.1244477696285526e-08,
+              "frobenius_normalized": 1.823856868528726e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 17,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.535102841638002e-08,
+              "frobenius_normalized": 6.7524764875986e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 18,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 9.60996139310508e-09,
+              "frobenius_normalized": 5.903395025381336e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 19,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 20,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 21,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.5274443019622202e-09,
+              "frobenius_normalized": 5.5293157569792446e-09,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 22,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.3468204141092863e-08,
+              "frobenius_normalized": 1.3850302529321236e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 23,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.3305095402221092e-09,
+              "frobenius_normalized": 1.785889051536899e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 24,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.6079810206461205e-09,
+              "frobenius_normalized": 4.35927780081264e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 25,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.967668292047892e-09,
+              "frobenius_normalized": 4.961620631339213e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 26,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.1825823932010997e-09,
+              "frobenius_normalized": 2.0507207899558634e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 27,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.5748931871435163e-09,
+              "frobenius_normalized": 1.0557002686070182e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 28,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 29,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 30,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.506233589160288e-08,
+              "frobenius_normalized": 7.937763555668375e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 31,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 5.023755016273409e-09,
+              "frobenius_normalized": 4.1589501057786176e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 32,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.8489417181664633e-08,
+              "frobenius_normalized": 1.3619430314681272e-07,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 33,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.0327431419464333e-08,
+              "frobenius_normalized": 7.995922492578614e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 34,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.592451071202334e-09,
+              "frobenius_normalized": 2.8871322495998685e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 35,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.201662040489805e-09,
+              "frobenius_normalized": 4.076489592669726e-08,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        }
+      ],
+      "summaries": {
+        "all": {
+          "count": 36,
+          "methods": {
+            "cpu_fp64_native": {
+              "mean_peak_normalized": 0.0,
+              "max_peak_normalized": 0.0,
+              "mean_correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "mean_peak_normalized": 8.816473118714938e-09,
+              "max_peak_normalized": 4.234989899279917e-08,
+              "mean_correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        "changed": {
+          "count": 28,
+          "methods": {
+            "cpu_fp64_native": {
+              "mean_peak_normalized": 0.0,
+              "max_peak_normalized": 0.0,
+              "mean_correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "mean_peak_normalized": 1.1335465438347777e-08,
+              "max_peak_normalized": 4.234989899279917e-08,
+              "mean_correctly_rounded_fraction": 1.0
+            }
+          }
+        }
+      },
+      "timings_ms_36_case_batch": {
+        "cpu_fp64_native": {
+          "median": 0.035917,
+          "samples": [
+            0.035625,
+            0.035917,
+            0.034958,
+            0.035083,
+            0.038917,
+            0.039667,
+            0.039375
+          ]
+        },
+        "cpu_fp64_round_fp32": {
+          "median": 0.043209,
+          "samples": [
+            0.043209,
+            0.042667,
+            0.045375,
+            0.04275,
+            0.04525,
+            0.0485,
+            0.043167
+          ]
+        }
+      }
+    },
+    "fresh": {
+      "cases": [
+        {
+          "index": 0,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.980882014633014e-09,
+              "frobenius_normalized": 1.7891000606205242e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 2,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 9.271138404811268e-10,
+              "frobenius_normalized": 7.013838917206369e-09,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 3,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 8.749621907138126e-09,
+              "frobenius_normalized": 5.1636746344090525e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 5,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.8029509614999463e-09,
+              "frobenius_normalized": 1.3307836856269876e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 6,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.3175911992565263e-08,
+              "frobenius_normalized": 5.056615298926162e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 7,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.913274868119704e-09,
+              "frobenius_normalized": 1.845196378053357e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 8,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 4.189952272819009e-09,
+              "frobenius_normalized": 3.193432710532069e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 9,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.403086162457743e-08,
+              "frobenius_normalized": 6.520242783538223e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 10,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.150967741951749e-09,
+              "frobenius_normalized": 5.222382801130964e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 11,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.143951552167885e-08,
+              "frobenius_normalized": 1.5252607619853474e-07,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 12,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.0740686386653034e-08,
+              "frobenius_normalized": 1.7128524196921175e-07,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 13,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.5719692906551672e-08,
+              "frobenius_normalized": 1.8268462898902351e-07,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 14,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.74795471711734e-08,
+              "frobenius_normalized": 2.6890107680522967e-07,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 15,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 16,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.722308344970879e-09,
+              "frobenius_normalized": 4.5320160385664255e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 17,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 8.376714007889918e-09,
+              "frobenius_normalized": 5.736965826138754e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 18,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 19,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.3283696476281145e-08,
+              "frobenius_normalized": 1.9815267781462516e-07,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 20,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 7.89957523840163e-09,
+              "frobenius_normalized": 2.9079764762121617e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 21,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 8.440871975795772e-09,
+              "frobenius_normalized": 4.3904185099790404e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 22,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.1542433083948016e-09,
+              "frobenius_normalized": 8.979808981951849e-09,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 23,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 5.940351492167385e-09,
+              "frobenius_normalized": 4.3834419413214077e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 24,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.2862078518521664e-08,
+              "frobenius_normalized": 3.857882993475973e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 25,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 5.394292368470549e-09,
+              "frobenius_normalized": 1.9041030077154148e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 26,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 27,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.9070079241903948e-08,
+              "frobenius_normalized": 2.49779559823767e-07,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 28,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 6.044992509063004e-09,
+              "frobenius_normalized": 1.868790647370483e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 29,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 3.583319261981462e-09,
+              "frobenius_normalized": 2.3602716676976665e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 30,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.519022198402972e-08,
+              "frobenius_normalized": 8.423893221859822e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 31,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 32,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 1.1522380480588564e-08,
+              "frobenius_normalized": 8.627589968884015e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 33,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 2.915723840794341e-09,
+              "frobenius_normalized": 1.9177810063864035e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 34,
+          "changed": false,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        {
+          "index": 35,
+          "changed": true,
+          "methods": {
+            "cpu_fp64_native": {
+              "peak_normalized": 0.0,
+              "frobenius_normalized": 0.0,
+              "correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "peak_normalized": 5.749731923449247e-09,
+              "frobenius_normalized": 3.618994092296935e-08,
+              "correctly_rounded_fraction": 1.0
+            }
+          }
+        }
+      ],
+      "summaries": {
+        "all": {
+          "count": 36,
+          "methods": {
+            "cpu_fp64_native": {
+              "mean_peak_normalized": 0.0,
+              "max_peak_normalized": 0.0,
+              "mean_correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "mean_peak_normalized": 9.651432227292954e-09,
+              "max_peak_normalized": 3.74795471711734e-08,
+              "mean_correctly_rounded_fraction": 1.0
+            }
+          }
+        },
+        "changed": {
+          "count": 29,
+          "methods": {
+            "cpu_fp64_native": {
+              "mean_peak_normalized": 0.0,
+              "max_peak_normalized": 0.0,
+              "mean_correctly_rounded_fraction": 1.0
+            },
+            "cpu_fp64_round_fp32": {
+              "mean_peak_normalized": 1.1981088282156771e-08,
+              "max_peak_normalized": 3.74795471711734e-08,
+              "mean_correctly_rounded_fraction": 1.0
+            }
+          }
+        }
+      },
+      "timings_ms_36_case_batch": {
+        "cpu_fp64_native": {
+          "median": 0.034916,
+          "samples": [
+            0.0355,
+            0.038375,
+            0.039834,
+            0.034458,
+            0.034916,
+            0.0345,
+            0.034417
+          ]
+        },
+        "cpu_fp64_round_fp32": {
+          "median": 0.042667,
+          "samples": [
+            0.045917,
+            0.048125,
+            0.049042,
+            0.042667,
+            0.042166,
+            0.041958,
+            0.042042
+          ]
+        }
+      }
+    }
+  }
+}
