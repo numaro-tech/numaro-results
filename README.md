@@ -4,6 +4,7 @@ Code, witnesses and checks for the [Numaro research reports](https://numaro.tech
 
 | Report | Materials | Start here |
 |---|---|---|
+| Length-four ternary subnormal covering code | [ternary-subnormal-covering-code](ternary-subnormal-covering-code/) | `python3 verify_subnormal.py campaign-20261208/subnormal-diagonal-12.txt` |
 | [Ternary single-edit code](https://numaro.tech/research/ternary-single-edit-code-2026/) | [ternary-single-edit-code](ternary-single-edit-code/) | `python3 verify.py code35.txt` |
 | [Antimicrobial peptide design](https://numaro.tech/research/antimicrobial-peptide-library-2026/) | [antimicrobial-peptide-library](antimicrobial-peptide-library/) | [Source notes](antimicrobial-peptide-library/README.md) |
 | [Relax-and-Gate](https://numaro.tech/research/macro-placement-relax-and-gate-2026/) | [macro-placement-relax-and-gate](macro-placement-relax-and-gate/) | [Source notes](macro-placement-relax-and-gate/README.md) |

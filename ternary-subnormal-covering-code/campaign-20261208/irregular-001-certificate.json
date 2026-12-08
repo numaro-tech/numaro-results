@@ -1,0 +1,7 @@
+{
+  "exception": "0000001",
+  "clauses": 10065,
+  "cnf_sha256": "7840677258bf23f8431a6e1931cda523cfc0389b97987bcd94422e2fe66084e9",
+  "proof_sha256": "7d8a72e8eed36b1393113210b0f117cf02ddb723559d93c9d2e0d17a0bf86725",
+  "status": "verified"
+}

@@ -1,0 +1,22 @@
+{
+  "campaign-20261208/anneal-11.txt": {
+    "holes": 6,
+    "hole_isometry_found": true,
+    "core_overlap": 8
+  },
+  "campaign-20261208/anneal-22.txt": {
+    "holes": 6,
+    "hole_isometry_found": true,
+    "core_overlap": 8
+  },
+  "campaign-20261208/anneal-33.txt": {
+    "holes": 6,
+    "hole_isometry_found": true,
+    "core_overlap": 8
+  },
+  "campaign-20261208/anneal-44.txt": {
+    "holes": 6,
+    "hole_isometry_found": true,
+    "core_overlap": 8
+  }
+}

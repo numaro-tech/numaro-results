@@ -1,0 +1,14 @@
+[
+  {
+    "exception": "001",
+    "uncovered_by_exception": 1808,
+    "distinct_coverage_clauses": 744,
+    "agrees": true
+  },
+  {
+    "exception": "012",
+    "uncovered_by_exception": 1808,
+    "distinct_coverage_clauses": 776,
+    "agrees": true
+  }
+]

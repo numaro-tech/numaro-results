@@ -1,0 +1,332 @@
+[
+  {
+    "zero_columns": 5,
+    "counts": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "holes": 1008,
+    "tried": 0
+  },
+  {
+    "zero_columns": 4,
+    "counts": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "holes": 1008,
+    "tried": 0
+  },
+  {
+    "zero_columns": 3,
+    "counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "holes": 576,
+    "tried": 0
+  },
+  {
+    "zero_columns": 4,
+    "counts": [
+      2,
+      1,
+      0,
+      0
+    ],
+    "holes": 1008,
+    "tried": 0
+  },
+  {
+    "zero_columns": 3,
+    "counts": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "holes": 792,
+    "tried": 0
+  },
+  {
+    "zero_columns": 2,
+    "counts": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "holes": 576,
+    "tried": 0
+  },
+  {
+    "zero_columns": 3,
+    "counts": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "holes": 1008,
+    "tried": 0
+  },
+  {
+    "zero_columns": 2,
+    "counts": [
+      2,
+      2,
+      1,
+      0
+    ],
+    "holes": 576,
+    "tried": 0
+  },
+  {
+    "zero_columns": 1,
+    "counts": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "holes": 360,
+    "tried": 0
+  },
+  {
+    "zero_columns": 1,
+    "counts": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "holes": 432,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "holes": 144,
+    "tried": 0
+  },
+  {
+    "zero_columns": 3,
+    "counts": [
+      3,
+      1,
+      0,
+      0
+    ],
+    "holes": 792,
+    "tried": 0
+  },
+  {
+    "zero_columns": 2,
+    "counts": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "holes": 648,
+    "tried": 0
+  },
+  {
+    "zero_columns": 1,
+    "counts": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "holes": 324,
+    "tried": 0
+  },
+  {
+    "zero_columns": 2,
+    "counts": [
+      3,
+      2,
+      0,
+      0
+    ],
+    "holes": 792,
+    "tried": 0
+  },
+  {
+    "zero_columns": 1,
+    "counts": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "holes": 432,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      3,
+      2,
+      1,
+      1
+    ],
+    "holes": 108,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      3,
+      2,
+      2,
+      0
+    ],
+    "holes": 216,
+    "tried": 0
+  },
+  {
+    "zero_columns": 1,
+    "counts": [
+      3,
+      3,
+      0,
+      0
+    ],
+    "holes": 540,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      3,
+      3,
+      1,
+      0
+    ],
+    "holes": 108,
+    "tried": 0
+  },
+  {
+    "zero_columns": 2,
+    "counts": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "holes": 648,
+    "tried": 0
+  },
+  {
+    "zero_columns": 1,
+    "counts": [
+      4,
+      1,
+      1,
+      0
+    ],
+    "holes": 540,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "holes": 54,
+    "tried": 0
+  },
+  {
+    "zero_columns": 1,
+    "counts": [
+      4,
+      2,
+      0,
+      0
+    ],
+    "holes": 648,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      4,
+      2,
+      1,
+      0
+    ],
+    "holes": 216,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      4,
+      3,
+      0,
+      0
+    ],
+    "holes": 324,
+    "tried": 0
+  },
+  {
+    "zero_columns": 1,
+    "counts": [
+      5,
+      1,
+      0,
+      0
+    ],
+    "holes": 540,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      5,
+      1,
+      1,
+      0
+    ],
+    "holes": 270,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "holes": 540,
+    "tried": 0
+  },
+  {
+    "zero_columns": 0,
+    "counts": [
+      6,
+      1,
+      0,
+      0
+    ],
+    "holes": 270,
+    "tried": 0
+  }
+]
