@@ -7,6 +7,7 @@ Code, witnesses and checks for the [Numaro research reports](https://numaro.tech
 
 | Report | Materials | Start here |
 |---|---|---|
+| 197,439 dots with no three in a line | [no-three-in-line](no-three-in-line/) | [Reproduce the board and the 1,110 independent moves](no-three-in-line/README.md) |
 | AES and SHA-256 gate counts | [aes-sha256-circuits](aes-sha256-circuits/) | [Reproduction package and checker instructions](aes-sha256-circuits/README.md) |
 | Four affine dimensions for a 12-word ternary cover | [ternary-affine-covering-code](ternary-affine-covering-code/) | [Proof and reproduction](ternary-affine-covering-code/AFFINE-RESULT.md) |
 | Length-four ternary subnormal covering code | [ternary-subnormal-covering-code](ternary-subnormal-covering-code/) | `python3 verify_subnormal.py campaign-20261208/subnormal-diagonal-12.txt` |

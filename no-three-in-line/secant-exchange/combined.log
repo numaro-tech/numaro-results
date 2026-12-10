@@ -1,0 +1,19 @@
+net 246; take 735, release 489
+net 289; take 785, release 496
+net 292; take 798, release 506
+net 316; take 823, release 507
+net 324; take 831, release 507
+net 330; take 837, release 507
+net 344; take 881, release 537
+net 345; take 882, release 537
+net 356; take 895, release 539
+net 363; take 925, release 562
+net 391; take 985, release 594
+net 393; take 985, release 592
+net 394; take 995, release 601
+net 395; take 1000, release 605
+net 396; take 1010, release 614
+net 397; take 1020, release 623
+net 398; take 1040, release 642
+net 399; take 1024, release 625
+OPTIMAL 399.0 399.0

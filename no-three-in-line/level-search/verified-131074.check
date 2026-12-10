@@ -1,0 +1,4 @@
+VERIFIED n=131074 p=65537 retained=196608 removed=0 additions=432 total=197040 exact_anchor_directions=85120848
+Published witness is a subset: all 42 published additions retained.
+Starting witness is a subset: all 162 starting additions retained.
+Compact witness SHA-256: 439d9ac0da85c25bb2c35b2ea4f1c5979f978051c375b884e412fbd622e7d4f7
