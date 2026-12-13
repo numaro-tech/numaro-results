@@ -1,0 +1,56 @@
+{
+  "statement": "N(11/10) <= 14463",
+  "scope": "Open disk centred at the origin. Upper bound on witness size only. No claim of optimality or of a graph below unit radius.",
+  "open_radius": "11/10",
+  "upper_radius_billionths": 1099287963,
+  "vertices": 14463,
+  "edges": 84539,
+  "pairs": 104581953,
+  "chromatic_number": 5,
+  "colour_class_sizes": [
+    1,
+    3504,
+    3526,
+    3532,
+    3900
+  ],
+  "comparison_vertices": 31171,
+  "improvement_vertices": 16708,
+  "literature_checked": "2026-12-13",
+  "comparison_sources": [
+    "https://arxiv.org/abs/2611.06269",
+    "https://dustingmixon.wordpress.com/2021/02/01/polymath16-seventeenth-thread-declaring-victory/"
+  ],
+  "field_generators": [
+    3,
+    7,
+    11
+  ],
+  "denominator": 4608,
+  "legacy_file_format": "Incompatible. The original CLI is restricted to (3,5,11)/96. An additional audit uses unmodified field_bounds, sqrt_bounds and sq_norm in the common subfield.",
+  "reference_ancillary_sha256": "eca089120eea60ecd6e0e96975d804bb2aa82359fc34b21e97f131ff5df2d156",
+  "triangle_zero_based": [
+    0,
+    2,
+    9
+  ],
+  "bridge_zero_based": [
+    1,
+    7232
+  ],
+  "proof": {
+    "checker": "drat-trim 2e3b2dc0ecf938addbd779d42877b6ed69d9a985",
+    "solver": "Kissat 4.0.4",
+    "checked": "s VERIFIED",
+    "steps": 46130453,
+    "origin": "Trim and relocate the checked 17041 proof (Kissat 4.0.4 seed 8314, unsat configuration), then export and recheck binary core lemmas."
+  },
+  "sha256": {
+    "graph.txt": "aa60b0b523d03df008a716a9442ad16a568e8c5ac9ba85b0621cc28829a6e29d",
+    "five.txt": "e64410d9e83bcc652f7ba1537956780404e72d1fb0ddf64a0927424d9a06aca2",
+    "verify.py": "1f2c5e2d83f2d168fef63391d147ded187c152132fc701009d2cff31d246b70a",
+    "checked-sym.cnf": "27e44930d2ae5ccd10e41247bbcc7413dc4228f81b24abe47c2df3c8fb0de6de",
+    "checked.cnf": "fee04e21e7d20ae190f09e8535face126ca2c58b8c08a8e7ef9908dcfbb5e43f",
+    "sym.drat": "3fac90409757532c371a138569aae7ba06f5ed70939dc6a3315e98e078aa382e"
+  }
+}

@@ -7,6 +7,7 @@ Code, witnesses and checks for the [Numaro research reports](https://numaro.tech
 
 | Report | Materials | Start here |
 |---|---|---|
+| Five colors in a disk of radius 1.10 | [chromatic-plane-radius-110](chromatic-plane-radius-110/) | [Four bounds, three graphs and two new proof archives](chromatic-plane-radius-110/README.md) |
 | Five colors in a disk of radius 1.12 | [chromatic-plane-disks](chromatic-plane-disks/) | [Verify the two graphs and replay the four-color proofs](chromatic-plane-disks/README.md) |
 | 197,439 dots with no three in a line | [no-three-in-line](no-three-in-line/) | [Reproduce the board and the 1,110 independent moves](no-three-in-line/README.md) |
 | AES and SHA-256 gate counts | [aes-sha256-circuits](aes-sha256-circuits/) | [Reproduction package and checker instructions](aes-sha256-circuits/README.md) |

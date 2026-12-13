@@ -1,0 +1,92 @@
+{
+  "metric": "N(28/25)",
+  "claim": "N(28/25) <= 6399",
+  "vertices": 6399,
+  "edges": 33135,
+  "pairs_checked": 20470401,
+  "chromatic_number": 5,
+  "scope": "Upper bound for a disk-constrained graph. Minimality and the chromatic number of the entire plane remain open.",
+  "previous_published_witness": {
+    "vertices": 31171,
+    "source": "https://arxiv.org/abs/2611.06269",
+    "checked": "2026-12-13",
+    "note": "Polymath16 at radius 1. Shukla reports that G8168 requires a disk of radius approximately 1.14962."
+  },
+  "previous_local_witness": "g6431_r112.txt",
+  "omitted_zero_based": [
+    198,
+    259,
+    1646,
+    1865,
+    1956,
+    2233,
+    2421,
+    2765,
+    2767,
+    2801,
+    3090,
+    3988,
+    4201,
+    4401,
+    4576,
+    4860,
+    4874,
+    4882,
+    4923,
+    5024,
+    5050,
+    5070,
+    5162,
+    5469,
+    5666,
+    5794,
+    6160,
+    6171,
+    6213,
+    6231,
+    6245,
+    6403
+  ],
+  "center": [
+    "437715884/1000000000",
+    "-338925574/1000000000"
+  ],
+  "strict_radius": "1119691/1000000",
+  "construction": "Kept vertices whose positive colour clause survived drat-trim core extraction on 6431 vertices, plus the fixed triangle. Recomputed all edges and tested the induced subgraph from scratch.",
+  "sha256": {
+    "g6399_r112.txt": "7fa7a16bac132e5d12133adbebae9a2e8816255f95b424bb6e545dc0cc5fbf1b",
+    "g6399_r112_5colouring.txt": "d2759ba68b7e772e01a0406b0b40976bd6c3eafdd8086551c3ff1b772ac5e74c",
+    "verify.py": "76b19b124c1db1c7e14cd6cffa64aa534fff9487ca0c54ad9c4b2a0de5435d0b",
+    "Shukla anc/verify.py": "eca089120eea60ecd6e0e96975d804bb2aa82359fc34b21e97f131ff5df2d156",
+    "certified.cnf": "05547dd8be7ea9ca1d0675eba7dfc9ffc321993e2d31511967ebaedea3fe23d6",
+    "replay.drat": "ef9069dcf7e5158d4d1ffe110e5976d31c71ddbd9f624351990111de2e8e5d25"
+  },
+  "geometry": "Both verifiers accepted the coordinates and the five-colouring. Shukla’s floating candidate filter emitted NumPy warnings. Its four-colour formula was byte-identical to the complete all-pairs integer check.",
+  "formula": {
+    "variables": 25596,
+    "clauses": 138942,
+    "triangle_zero_based": [
+      0,
+      1,
+      20
+    ],
+    "rule": "Every vertex has a nonempty colour set. Adjacent sets are disjoint. A triangle can be fixed up to permutation."
+  },
+  "solver": "Kissat 4.0.4 (8af8e56f174b778aef3aa45af9f739b2a5f492c2)",
+  "solver_status": "UNSATISFIABLE",
+  "proof_bytes": 1186180184,
+  "drat_trim": [
+    "c turning on binary mode checking",
+    "c parsing input formula with 25596 variables and 138942 clauses",
+    "c finished parsing, read 1186180184 bytes from proof file",
+    "c detected empty clause; start verification via backward checking",
+    "c 114900 of 138942 clauses in core",
+    "c 3629022 of 7964506 lemmas in core using 508927237 resolution steps",
+    "c 20 RAT lemmas in core; 6021481 redundant literals in core lemmas",
+    "s VERIFIED",
+    "c verification time: 508.573 seconds"
+  ],
+  "reference_checker_archive": "https://arxiv.org/src/2611.06269",
+  "proof_origin": "Fresh Kissat run returned UNSATISFIABLE. Independently, the supplied certificate reuses the 6431 proof by variable renaming. It is checked against the exact 6399-vertex CNF. No requirement to colour an omitted vertex is introduced. Negative edges incident on a removed vertex are added first with a negative auxiliary pivot, which has no positive occurrences at that point. All other inferences are checked by drat-trim.",
+  "checker_notes": "The checker ignored 32 deletion requests. They correspond exactly to the 32 omitted four-literal colour requirements, one per removed vertex. The original attempt at naive assignment projection failed verification and was discarded."
+}

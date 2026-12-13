@@ -1,0 +1,41 @@
+c turning on binary mode checking
+c parsing input formula with 25596 variables and 138942 clauses
+c WARNING: deleted clause on proof line 161321 does not occur: [26841128] 25601 25602 25603 25604 0
+c WARNING: deleted clause on proof line 161528 does not occur: [26841128] 25605 25606 25607 25608 0
+c WARNING: deleted clause on proof line 161834 does not occur: [32738148] 25629 25630 25631 25632 0
+c WARNING: deleted clause on proof line 161861 does not occur: [32738148] 25633 25634 25635 25636 0
+c WARNING: deleted clause on proof line 162833 does not occur: [511843976] 25717 25718 25719 25720 0
+c WARNING: deleted clause on proof line 163706 does not occur: [-1764006912] 25609 25610 25611 25612 0
+c WARNING: deleted clause on proof line 163915 does not occur: [-1764006912] 25617 25618 25619 25620 0
+c WARNING: deleted clause on proof line 165202 does not occur: [1677722104] 25641 25642 25643 25644 0
+c WARNING: deleted clause on proof line 165312 does not occur: [1677722104] 25645 25646 25647 25648 0
+c WARNING: deleted clause on proof line 165411 does not occur: [1677722104] 25649 25650 25651 25652 0
+c WARNING: deleted clause on proof line 166005 does not occur: [-1107116861] 25657 25658 25659 25660 0
+c WARNING: deleted clause on proof line 166016 does not occur: [-1107116861] 25661 25662 25663 25664 0
+c WARNING: deleted clause on proof line 166082 does not occur: [-1107116861] 25669 25670 25671 25672 0
+c WARNING: deleted clause on proof line 166236 does not occur: [-1107116861] 25681 25682 25683 25684 0
+c WARNING: deleted clause on proof line 166357 does not occur: [-1164746496] 25685 25686 25687 25688 0
+c WARNING: deleted clause on proof line 167435 does not occur: [-1576956508] 25721 25722 25723 25724 0
+c WARNING: deleted clause on proof line 168091 does not occur: [344457691] 25597 25598 25599 25600 0
+c WARNING: deleted clause on proof line 169287 does not occur: [99256] 25613 25614 25615 25616 0
+c WARNING: deleted clause on proof line 169833 does not occur: [26859009] 25621 25622 25623 25624 0
+c WARNING: deleted clause on proof line 170509 does not occur: [28293121] 25625 25626 25627 25628 0
+c WARNING: deleted clause on proof line 172290 does not occur: [44218881] 25653 25654 25655 25656 0
+c WARNING: deleted clause on proof line 172797 does not occur: [-1158978560] 25665 25666 25667 25668 0
+c WARNING: deleted clause on proof line 173083 does not occur: [-1158978560] 25673 25674 25675 25676 0
+c WARNING: deleted clause on proof line 174097 does not occur: [1677722349] 25697 25698 25699 25700 0
+c WARNING: deleted clause on proof line 174565 does not occur: [-1964244086] 25701 25702 25703 25704 0
+c WARNING: deleted clause on proof line 174591 does not occur: [-1964244086] 25705 25706 25707 25708 0
+c WARNING: deleted clause on proof line 174734 does not occur: [-1964244086] 25709 25710 25711 25712 0
+c WARNING: deleted clause on proof line 175046 does not occur: [-1981586432] 25689 25690 25691 25692 0
+c WARNING: deleted clause on proof line 182687 does not occur: [-1141701955] 25677 25678 25679 25680 0
+c WARNING: deleted clause on proof line 183437 does not occur: [1627390688] 25693 25694 25695 25696 0
+c WARNING: deleted clause on proof line 190265 does not occur: [1627390410] 25637 25638 25639 25640 0
+c WARNING: deleted clause on proof line 194498 does not occur: [-2080504958] 25713 25714 25715 25716 0
+c finished parsing, read 1186180184 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 114900 of 138942 clauses in core                            
+c 3629022 of 7964506 lemmas in core using 508927237 resolution steps
+c 20 RAT lemmas in core; 6021481 redundant literals in core lemmas
+s VERIFIED
+c verification time: 508.573 seconds

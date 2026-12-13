@@ -1,0 +1,8 @@
+vertices 6399
+all vertices distinct: OK
+all vertices strictly inside the open disk centre (109428971/250000000,-169462787/500000000) radius 1119691/1000000: OK
+edges at distance exactly 1: 33135
+proper colouring with 5 colours: OK  => chi <= 5
+wrote certified.cnf (138942 clauses, triangle (0, 1, 20) fixed to colours 1,2,3)
+UNSAT of this formula certifies chi >= 5.
+ALL CHECKS PASSED

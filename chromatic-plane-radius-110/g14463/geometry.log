@@ -1,0 +1,4 @@
+strict radius 11/10 verified, upper radius in billionths 1099287963
+Independent interval projection and reference norm audit passed
+vertices 14463 edges 84539 pairs 104581953 triangle (0, 2, 9) proper five-colouring, optional reference check True
+Geometry and colouring passed. A lower bound requires the proof check.
