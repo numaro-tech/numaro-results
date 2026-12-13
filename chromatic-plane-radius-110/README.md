@@ -24,7 +24,7 @@ shasum -a 256 -c SHA256SUMS
 python3 -I verify.py --drat-trim drat-trim
 ```
 
-[check_tips.py](check_tips.py) reproduces the illustration in the report. From this repository folder, run `python3 check_tips.py /path/to/extracted-directory` after verification. Repeating the four colors from the first half on the second creates just one conflict, between vertices 1 and 7232 (zero-based). The fifth color goes on vertex 7232 alone. Ruling out **every** four-color assignment requires the refutation above.
+[check_tips.py](check_tips.py) reproduces the illustration in the report. From this repository folder, run `python3 check_tips.py /path/to/extracted-directory` after verification. The script first checks every coordinate of the rotation with integer arithmetic. Repeating the four colors from the first half on the second creates just one conflict, between vertices 1 and 7232 (zero-based). The fifth color goes on vertex 7232 alone. Ruling out **every** four-color assignment requires the refutation above.
 
 **Radius 1.12** · [Download the 6,399-point ZIP from GitHub Releases](https://github.com/numaro-tech/numaro-results/releases/download/chromatic-plane-2026-12-13/g6399_r112_verified.zip) · [Verification notes](g6399/VERIFY.md)
 
@@ -38,6 +38,8 @@ drat-trim rebuilt.cnf replay.drat
 ```
 
 Both replays should end with a checker verdict of `s VERIFIED`. The 6,399-point proof reuses a larger proof. The checker ignores deletion requests for 32 absent clauses. The [certificate](g6399/g6399_r112_certificate.json) explains those warnings.
+
+To check the concentric crop discussed in the article, run `python3 g6399/check_clip.py /path/to/rebuilt.cnf` from this repository folder. The script uses the exact center of this example, removes points outside the open disk of radius 1.10 and counts the remaining edges. It reports 6,228 vertices and 31,487 edges. This count alone gives no certificate of the cropped graph’s chromatic number.
 
 **Radii 1.15 and 1.25** · [3,930-point graph, coloring and replay instructions](../chromatic-plane-disks/README.md)
 

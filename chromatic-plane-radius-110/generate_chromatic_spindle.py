@@ -62,18 +62,18 @@ def draw(xy, colors, b, mode, path):
     assignment = colors.copy()
     if mode == "conflict":
         assignment[b] = assignment[1]
-    ax.scatter(*xy[:stop].T, c=COLORS[assignment[:stop]], s=1.7 if stop == b else 1.25,
-               alpha=0.80, linewidths=0)
+    ax.scatter(*xy[:stop].T, c=COLORS[assignment[:stop]], s=2.1 if stop == b else 1.65,
+               alpha=0.87, linewidths=0)
     tips = [0, 1] if stop == b else [0, 1, b]
     for i in tips[1:]:
-        ax.plot(*xy[[0, i]].T, color=PAPER, lw=1.1, ls=(0, (3, 4)), alpha=.92)
+        ax.plot(*xy[[0, i]].T, color=PAPER, lw=1.5, ls=(0, (4, 4)), alpha=.96)
     if stop > b:
         for color, lw in [(BG, 4.2), (PAPER, 1.8)]:
             ax.plot(*xy[[1, b]].T, color=color, lw=lw)
     for i, label in zip(tips, "OAB"):
-        ax.scatter(*xy[i], s=170, color=COLORS[assignment[i]], edgecolor=BG, lw=2.2, zorder=4)
-        ax.annotate(label, xy[i], xytext=(-16 if i == 0 else 17, 0),
-                    textcoords="offset points", ha="center", va="center", fontsize=13,
+        ax.scatter(*xy[i], s=205, color=COLORS[assignment[i]], edgecolor=BG, lw=2.2, zorder=4)
+        ax.annotate(label, xy[i], xytext=(-21 if i == 0 else 22, 0),
+                    textcoords="offset points", ha="center", va="center", fontsize=19,
                     bbox=dict(facecolor=BG, edgecolor="none", pad=1.8))
     save(fig, path)
 
