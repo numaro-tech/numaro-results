@@ -1,0 +1,29 @@
+=== 1. our standalone exact verifier
+vertices 3930
+all vertices distinct: OK
+all vertices strictly inside the open disk centre (7/16,-1693/5000) radius 23/20: OK
+edges at distance exactly 1: 19875
+proper colouring with 5 colours: OK  => chi <= 5
+wrote ./g3930_4.cnf (83433 clauses, triangle (0, 1, 18) fixed to colours 1,2,3)
+UNSAT of this formula certifies chi >= 5.
+ALL CHECKS PASSED
+=== 2. independent verifier from arXiv:2611.06269
+vertices 3930
+edges 19875
+min/max degree 4 62
+max |p-c|^2 < 1.321077960  (R^2 = 1.322500000)
+colouring with 5 colours is proper
+=== 3. kissat on the 4-colouring formula (must be UNSAT)
+kissat rc=20 in 442.1s (20 = UNSATISFIABLE)
+=== 4. drat-trim checks the proof
+c turning on binary mode checking
+c parsing input formula with 15720 variables and 83433 clauses
+c finished parsing, read 748923448 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 75138 of 83433 clauses in core
+c 2378081 of 5172956 lemmas in core using 341991644 resolution steps
+c 0 RAT lemmas in core; 4517443 redundant literals in core lemmas
+s VERIFIED
+c verification time: 836.547 seconds
+proof checked in 836.6s
+=== ALL FOUR STEPS PASSED (proof was 0.75 GB, deleted)
