@@ -1,0 +1,6 @@
+'Erdos1052.Chains.definition_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052.Chains.three_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052.Chains.no_exactly_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052.Chains.four_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052.Chains.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Erdos1052.Chains

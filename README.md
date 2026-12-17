@@ -7,6 +7,7 @@ Code, witnesses and checks for the [Numaro research reports](https://numaro.tech
 
 | Report | Materials | Start here |
 |---|---|---|
+| [Unitary perfect numbers with at most three chains](unitary-perfect-chains/unitary-chains.pdf) | [unitary-perfect-chains](unitary-perfect-chains/) | [Partial result on Erdős 1052, Lean proof and arithmetic checks](unitary-perfect-chains/README.md) |
 | Five colors in a disk of radius 1.10 | [chromatic-plane-radius-110](chromatic-plane-radius-110/) | [Four bounds, three graphs and two new proof archives](chromatic-plane-radius-110/README.md) |
 | Five colors in a disk of radius 1.12 | [chromatic-plane-disks](chromatic-plane-disks/) | [Verify the two graphs and replay the four-color proofs](chromatic-plane-disks/README.md) |
 | 197,439 dots with no three in a line | [no-three-in-line](no-three-in-line/) | [Reproduce the board and the 1,110 independent moves](no-three-in-line/README.md) |

@@ -1,0 +1,230 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=26mm,bottom=26mm,headheight=15pt,headsep=11mm,footskip=14mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref}
+\definecolor{pine}{HTML}{075D4B}
+\definecolor{slate}{HTML}{455660}
+\definecolor{ink}{HTML}{192B32}
+\hypersetup{colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={Unitary perfect numbers with at most three chains},pdfauthor={unnir},pdfsubject={A partial result on Erdos problem 1052}}
+\pagestyle{myheadings}
+\makeatletter
+\def\@oddhead{\small\sffamily\color{pine}\textbf{NUMARO}\enspace\color{slate} Research note\hfil Number theory\enspace/\enspace Erd\H{o}s 1052}
+\def\@oddfoot{\small\sffamily\color{slate}unnir\enspace/\enspace 17 December 2026\hfil\thepage}
+\makeatother
+\newcommand{\sect}[2]{\par{\color{pine}\sffamily\bfseries\Large #1\quad #2\par}\vspace{4pt}}
+\newcommand{\point}[1]{\par\textbf{#1}\enspace}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\addr}{https://github.com/numaro-tech/numaro-results/tree/main/unitary-perfect-chains}
+\newcommand{\refn}[2]{\par\noindent\hangindent=1.6em\hangafter=1\makebox[1.6em][l]{[#1]}#2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.3pt plus 1pt minus .4pt}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\arraystretch}{1.16}
+\raggedbottom
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 1pt}
+{\sffamily\bfseries\fontsize{24}{28}\selectfont
+Unitary perfect numbers with\\ at most three chains\par}
+{\sffamily\color{slate}unnir\quad\textbar\quad \href{\addr}{Numaro Results}\quad\textbar\quad 17 December 2026\par}
+\vspace{2pt}
+{\color{pine}\hrule height .9pt}
+\vspace{4pt}
+\point{Abstract.} For each odd prime dividing a unitary perfect number, take the full power of that prime. We classify the numbers for which these components can be covered by at most three increasing chains, where each entry divides one plus the next entry. The only solutions are \(6,60,90,87360\). None requires exactly three chains. A minimum of four is attained, and we give necessary conditions in that case. The proof combines a counting identity with finite searches verified in Lean 4. We impose no a priori bound on the number of components, the lengths of the chains or the exponent of two.
+
+\sect{1}{The gap at three}
+A divisor \(d\) of \(n\) is \emph{unitary} when \(\gcd(d,n/d)=1\). A positive integer \(n\) is \emph{unitary perfect} when its proper unitary divisors sum to \(n\). Erd\H{o}s problem 1052 asks whether only finitely many such integers exist [1]. This question remains open.
+
+Put \(a=v_2(n)\) and \(S=\{p^{v_p(n)}: p\mid n,\ p\text{ an odd prime}\}\). A \emph{chain} in \(S\) is an increasing sequence with \(x\mid y+1\) for each consecutive pair \(x,y\). Let \(T\) be the minimum number of chains whose union is \(S\). Singletons are allowed.
+
+\point{Theorem 1.} An integer \(n\ge1\) is unitary perfect with \(T\le3\) if and only if
+\[
+ n\in\{6,60,90,87360\}.
+\]
+\point{Theorem 2.} If \(n\) is unitary perfect with \(T=4\), then \(a\) is even, \(v_3(n)=1\), and at least two of \(v_5(n),v_7(n),v_{13}(n)\) equal one.
+
+The five known examples [2] illustrate the distinction. The last line has \(625=5^4\) as a single component. In particular \(313\mid625+1\).
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcrl@{}}
+\toprule
+\(n\)&\(a\)&\(T\)&One minimum cover\\
+\midrule
+\(6\)&1&1&\(3\)\\
+\(60\)&2&1&\(3\to5\)\\
+\(90\)&1&1&\(5\to9\)\\
+\(87360\)&6&2&\(3\to5,\quad7\to13\)\\
+\(146361946186458562560000\)&18&4&\(3\to11\to109,\quad7\to13,\quad19\to37,\)\\[-2pt]
+&&&\(79\to157\to313\to625\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For example, the last number needs all four chains because \(3,7,19,79\) cannot have a predecessor in \(S\). The first four examples need at most two chains. Together with Theorem 1 this rules out \(T=3\) altogether.
+
+\point{Related work.} Graham [3] classifies solutions with squarefree odd part. Maciejewski [4] studies a dependency graph of components, and Hargrave [5] treats restrictions on repeated odd prime powers. Here a link requires the \emph{entire} earlier component to divide the next row. We impose no separate condition on repetitions. We make no claim of priority.
+
+\newpage
+\sect{2}{Counting chains and bounding the next term}
+The unitary divisors are precisely the products of subsets of the full prime powers. For a solution, summing over these subsets gives the product of their successors, which equals \(2n\). A solution is even. Indeed, \(1\) fails the definition, two or more odd components alone give a product divisible by four, and one odd component would give \(n+1=2n\). With \(N=2^a+1\), we have
+\begin{equation}
+ N\prod_{x\in S}(x+1)=2^{a+1}\prod_{x\in S}x.
+\end{equation}
+Call \(N\) and each \(x+1\) the \emph{rows}. Let \(D\) consist of all primes dividing \(N\) and all odd primes dividing at least two distinct rows. For \(x\in S\), write \(b_x\) for the number of odd primes outside \(D\) dividing \(x+1\). Call \(x\) a \emph{start} if no \(y\in S\) divides \(x+1\).
+
+\point{Lemma 1.} The number of starts equals \(T\), and
+\begin{equation}
+ T=|D|+\sum_{x\in S}\max(0,b_x-1).
+\end{equation}
+\emph{Proof.} If \(y\mid x+1\) for \(x,y\in S\), then \(2y\mid x+1\) and \(y<x\). By (1) the prime underlying \(y\) has spent its entire exponent in that one row. Conversely each prime counted by \(b_x\) contributes its whole component to \(x+1\). Thus starts are precisely the \(x\) with \(b_x=0\).
+
+Each start needs its own chain. Choose one predecessor for each other component. No component is chosen twice, and the resulting arrows strictly increase. They partition \(S\) into chains. Finally \( |S|=|D|+\sum b_x\), by counting the odd primes dividing \(n\) in (1). Subtracting the number of positive \(b_x\) proves (2). \(\square\)
+
+\point{Lemma 2.} Suppose \(T\le K\). For a prefix of \(S\) in increasing order write \(W=\prod x\), \(A=\prod(x+1)\), and let \(l\) be its last entry. Initially \(W=A=l=1\). Take \(1\le M\le 2^a\). If \(\Delta=(2W-A)M-A>0\), there is a next component \(x\). Its row \(z=x+1\) satisfies
+\begin{equation}
+ 1+\max\left(l,\left\lfloor\frac A{2W-A}\right\rfloor\right)<z
+ \le 2+\left\lfloor\frac{4KWM}{\Delta}\right\rfloor .
+\end{equation}
+\emph{Proof.} The product \(P\) of \(y/(y+1)\) over the remaining components is \(A(1+2^{-a})/(2W)\le1-\Delta/(2WM)<1\). Hence a term remains. Applying (1) after including \(x\) gives \(A(x+1)<2Wx\), the lower bound.
+
+In each remaining chain, successive values of \(y-1\) at least double. Thus
+\[
+ \frac{\Delta}{2WM}\le 1-P\le\sum_{\text{remaining }y}\frac1{y+1}
+ \le\frac{2K}{x-1}.
+\]
+The upper bound in (3) follows. This argument bounds the next row even when the number of remaining rows is unknown. \(\square\)
+
+\point{Example.} For \(90\) the rows are \(3,6,10\). The prime \(3\) occurs twice, so \(D=\{3\}\). The row \(6\) contains no whole odd component, while \(10\) contains \(5\). Thus \(b_5=0,\ b_9=1\) and (2) gives \(T=1\). Replacing the component \(9\) by its prime base would change the predecessor test.
+
+\newpage
+\sect{3}{Finite exclusions for three chains}
+Assume \(T\le3\). We describe the finite statements used in the proof. A \emph{certificate} here records enough information for Lean to prove an exclusion by checking arithmetic and coverage of the possible next rows. The independent Python checks use the same bounds and reconstruct the searches directly.
+
+\point{How to extend a prefix.} Try an even \(z\) in (3), writing \(x=z-1\). Keep only odd prime powers \(x\) coprime to \(W\). A necessary condition at every prefix, including the extended one, is
+\begin{equation}
+ \gcd(HA,W^2)\mid W \qquad\text{for any known divisor }H\mid N .
+\end{equation}
+Indeed, for each prime of \(W\), the exponent on the left of (1) cannot exceed its full exponent in \(W\). The test with \(W^2\) detects even one excess factor. A prefix with \(A\ge 2W\) or more than three starts is impossible. A start stays a start, since a future component is too large to divide its row.
+
+Let \(d\) be the product of the earlier components dividing \(z\). They must be coprime to \(A\). Every odd prime in \(z/d\) belongs to \(D\) by (1). Once three starts occur, \(d>1\), so some available earlier component \(u\) divides \(d\). Before that use \(u=1\). If \(U\) is the upper bound in (3), the odd primes left in \(z/d\) are at most \(\lfloor U/(2u)\rfloor\). A large \(U\) can therefore still give a small bound for the primes we need to consider.
+
+\point{Finite check A.} Put \(B=1814036481\), \(C=210000000\) and let \(\mathcal F\) be the nine primes in the table on page 4. In each row below, if \(2^a\ge M\) and \(H\mid N\), then the members of \(D\) at most \(R\) cannot all lie in \(\{f,q\}\) for any odd prime \(q\). Membership of \(f\) in \(D\) is optional.
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Fixed \(f\) & \(M\)& \(H\)& \(R\)\\
+\midrule
+3 & \(2^{20}\)&3&21\\
+17 & \(2^{92}\)&1&\(B\)\\
+\(257,65537,6700417,274177\) or a member of \(\mathcal F\)&\(2^{92}\)&1&\(C\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For each \(f\), strip the powers of two and of \(f\) from \(z/d\). A nontrivial remainder must be a power of the same prime \(q\) throughout. Each search checks \(\lfloor U/(2u)\rfloor\le R\) whenever it needs to extend a prefix. The check with \(65537\) in particular forces at least two distinct members of \(D\) at most \(C\) when \(a\ge92\).
+
+\point{Finite check B.} At \(a\ge200\) it is impossible that every \(b_x\le1\) and all members of \(D\) at most \(2^{94}\) lie in a pair of odd primes. Now \(d\) is \(1\) or a single available component. Use \(M=2^{200}\), checking that \(U\le 2^{94}\) at every extension. The search records each of the two primes when it first appears in a residual.
+
+Consequently, if \(a\ge200\), then \(\max D\le2^{94}\). Indeed, a larger prime and the two small primes forced by A exhaust \(D\) by (2). All \(b_x\le1\), contradicting B.
+
+\point{Tracing the exclusions.} The files \code{CoveSound.lean} and \code{FjordSound.lean} justify the respective searches. One way to audit the logic is to assume a solution and follow its prefixes. Before both primes are known, enumerate even multiples of the required \(u\) in (3) and inspect the residual. Once they are known, enumerate \(z=2^i d f^j q^k\) with \(i\ge1\) and \(j,k\ge0\), for each permitted product \(d\). Coprimality, (4) and the start count retain the actual next row. Each search certifies that no such path can end in a solution.
+
+\newpage
+\sect{4}{Eliminating large exponents}
+We continue the proof of Theorem 1. Equation (2) implies that \(N=2^a+1\) has at most three distinct prime factors. For each such prime \(p\),
+\begin{equation}
+ v_p(N)=v_p(2^{p-1}-1)+v_p(a).
+\end{equation}
+To see this, evaluate \(v_p(2^{2a(p-1)}-1)\) by lifting the exponent from \(2^{2a}\) and from \(2^{p-1}\). The prime \(p\) divides neither \(2^a-1\) nor \(2(p-1)\). In particular, if every \(p\mid N\) is at most \(R\) and fails \(2^{p-1}\equiv1\pmod{p^2}\), then \(N\mid a\prod_{p\mid N}p\) and \(N\le aR^3\).
+
+\point{Odd \(a\ge20\).} No odd prime up to 21 satisfies the congruence, and \(21^3a<2^a+1\) from \(a=20\) onward. A prime of \(N\) thus exceeds 21. Since \(3\mid N\), at most one other prime besides 3 can occur in \(D\) up to 21. Check A with \(f=3\) excludes this case.
+
+\point{\(a=4k+2\ge200\).} Write \(L=2^k\). Then
+\[
+ N=(2L(L-1)+1)(2L(L+1)+1).
+\]
+The two odd factors are coprime since their difference is \(4L\). One is a prime power, say \(p^e\). Each factor is \(1\bmod 2L\) and lies strictly between \((L+1)^2\) and \((2L-1)^2\). For even \(e\), its square root is congruent to \(\pm1\bmod L\), since one of the two neighboring even integers has valuation one. No such root lies between \(L+1\) and \(2L-1\). For odd \(e\), \(p\equiv1\bmod 2L\) because the group of units modulo \(2L\) has order a power of two. Thus \(e=1\) by size. This gives a prime exceeding \(2^{2k}>2^{94}\), contrary to page 3.
+
+\point{\(4\mid a,\ a\ge100\).} Write \(a=2^t m\) with \(m\) odd. For \(p\mid N\), the order of 2 modulo \(p\) has two-adic valuation \(t+1\), so \(p\equiv1\bmod8\). Consequently 2 is a quadratic residue and \(2^{t+2}\mid p-1\). In particular \(p\equiv1\bmod16\). The checked scan finds no prime in this progression up to \(B\) with \(2^{p-1}\equiv1\pmod{p^2}\). As \(aB^3<2^a+1\), some \(p\mid N\) exceeds \(B\).
+
+Now \(F_t=2^{2^t}+1\mid N\). For \(t=2,3,4,5,6\) take the divisors \(17\), \(257\), \(65537\), \(6700417\), \(274177\), respectively. For \(t\ge7\), \(F_t\) must have a prime divisor at most \(C\). Otherwise the two small primes from A leave only \(p\), so \(F_t=p^e\). An even \(e\) is impossible between consecutive squares. For odd \(e>1\), \((p^e-1)/(p-1)\) would be odd, greater than one, and divide a power of two. Thus \(F_t=p\). This fails for \(F_7\), divisible by \(59649589127497217\). For \(t\ge8\), \(a\ge256\) and \(F_t>2^{94}\), contradicting the bound on \(D\).
+
+For \(t\ge7\) a small divisor has the form \(1+j2^{t+2}\), hence \(t\le25\). Testing this progression for divisibility into \(F_t\) gives the complete list through \(C\).
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrl@{}}
+\toprule
+\(t\)&Prime divisors&\(t\)&Prime divisors\\
+\midrule
+9&2424833&12&114689, 26017793, 63766529\\
+10&45592577&18&13631489\\
+11&319489, 974849&23&167772161\\
+\bottomrule
+\end{tabular*}
+\end{center}
+In every case check A applies to the selected divisor \(f\), since \(p>B\) leaves space for at most one further prime in \(D\) up to the corresponding bound.
+
+\newpage
+\sect{5}{The finite remainder and the case of four}
+\point{Completing Theorem 1.} We have excluded odd \(a\ge20\), multiples of four at least 100, and all \(a\equiv2\bmod4\) at least 200. This leaves 65 even exponents in \([20,199]\). For 49, the file \code{cert/gale.json} gives four pairwise coprime divisors greater than one of \(N\). They force \(|D|\ge4\). For \(a=92\), the prime divisors \(17\) and \(291280009243618888211558641>B\) give check A with \(f=17\). The remaining fifteen exponents are
+\[
+ 20,\ 22,\ 24,\ 28,\ 32,\ 40,\ 44,\ 48,\ 52,\ 56,\ 58,\ 64,\ 68,\ 80,\ 96 .
+\]
+For each of these take \(M=2^a\), \(H=N\). Start with two or three certified prime divisors of \(N\) in \(D\). Each new odd residual prime must join \(D\). An extension that forces a fourth such prime is impossible. Use (3) and (4), now with the exact constraint \(AN\le 2WM\). Equality is necessary and sufficient for completion of a prefix of pairwise coprime full prime powers. If the inequality is strict and \(2M\mid A\), another even row would exceed the available power of two. The fifteen finite searches exclude every completion.
+
+For \(1\le a\le19\), the Lean proof \code{through\_nineteen} classifies all solutions before imposing a cover restriction. The only solutions are the five in Section 1. The last has \(2^{18}+1=5\cdot13\cdot37\cdot109\), so (2) excludes it. The first four satisfy (1) directly and have the displayed covers. This proves Theorem 1. \(\square\)
+
+\point{A short alternative check at small exponents.} The script \code{small.py} uses just \(T\le3\). Take \(M=2^a\) and \(b=a+1-v_2(A)\). At most \(b\) rows remain, so \(1-P\le b/(x+1)\) in Lemma 2. Thus in (3) we may replace \(2K\) by \(\min(b,6)\) in the expression \(2K\cdot 2WM\). For the exact lower bound we also require \(x\ge AN/(2WM-AN)\), with equality allowed. Track all prime divisors of \(N\) and the residual odd primes of previous rows. Each tracked prime absent from \(W\) requires a separate remaining component. Once three primes are tracked, (2) gives \(b_x\le1\) for every row. The script enumerates just 107,629 candidate rows over these nineteen exponents.
+
+\point{Proof of Theorem 2.} The classification through \(a=19\) and the table on page 1 give \(a\ge10\) for \(T=4\). Use (3) with \(K=4\), \(M=1024\). For odd \(a\), take \(H=3\) in (4). The finite search then excludes all completions. For arbitrary \(a\), take \(H=1\) and stop at the first prefix satisfying one of the conditions below. Each condition forces 3 and two of \(5,7,13\). Each line requires all entries in the left column and the indicated choices on the right.
+\begin{center}\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Required components & Additional components\\
+\midrule
+\(3,5,7\)&One of \(13,19,31,37\)\\
+\(3,5,13,19\)&One of \(31,37\)\\
+\(3,7,11,13\)&One of \(19,25,31\)\\
+\(3,7,13,19\)&One of \(23,25,29\) and one of \(31,37\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Every admissible solution reaches at least one line. These entries are full components, so membership of a prime means its exponent is exactly one. \(\square\)
+
+\point{What remains.} These conditions still allow the largest known solution, through the third line with \(19\). They also allow other patterns of components. A proof of general finiteness would have to address the possibility that solutions occur with arbitrarily many starts.
+
+\newpage
+\sect{6}{Verification and scope}
+\point{Formal statement.} The \href{\addr}{public archive} includes the proof, the finite witnesses and four Python cross-checks. The file \code{Erdos1052/Chains.lean} spells out the cover predicate, expands the divisor definition from [6] by definitional equality and states both theorems. In the formalization the starts are called \emph{terminals}. Reversing the direction of the arrows exchanges the two conventions.
+
+\point{What the finite checks prove.} At a prefix the verifier bounds every possible next row and checks all subintervals or arithmetic progressions used to cover them. Each surviving extension must have its own verified continuation or reach a permitted stopping condition. If the inequality \(\Delta>0\) needed for (3) cannot be established at an unresolved prefix, that branch cannot be certified by the window argument. An arbitrary depth cutoff cannot prove an exclusion.
+
+In check B the second unknown prime can range over a long interval. The Lean certificates compact many congruence tests into bit masks. Each elimination checks the relevant divisibility and accounts for possible prime powers. The independent computation uses a different sieve and enumerates the surviving progressions directly. In the scan on page 4 the Python program sieves the indices \(j\) in \(16j+1\), then tests modular powers. It finds \(11\,189\,522\) primes among \(113\,377\,280\) candidates.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+Python file in \code{cert/} & Computation & Prefixes & Trial rows\\
+\midrule
+\code{small.py} & Exponents 1 to 19 &5,002&107,629\\
+\code{gale.py} & Check A and fifteen exact cases&275,270&7,217,359\\
+\code{fjord.py} & Check B &5,958,805&108,963,783\\
+\code{quartet.py} & Four chains, odd \(a\)&1,583&8,091\\
+ & Four chains, unrestricted \(a\)&11,276&93,131\\
+\bottomrule
+\end{tabular*}
+\end{center}
+These counts describe runs of the separate Python programs. They count visits and may include repeated candidates. The Lean proof relies on none of their output.
+
+\point{Replay.} Extract \code{unitary-chains.zip}. From its root run \code{python3 -I verify\_lean.py --plan} to check the file hashes and dependency graph. Run \code{bash check.sh --replay} to build the 3,018 local modules and replay them with \code{leanchecker}. The archive pins Lean 4.33.1 and Mathlib. The entry point reports only \code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+
+\point{Scope and disclosure.} We obtain no uniform upper bound for \(T\). The case \(T=4\) remains unclassified. AI assistance was used for the search, formalization, arithmetic checks and writing. This is a research note awaiting external review.
+
+\vspace{3pt}
+{\color{pine}\sffamily\bfseries References\par}
+{\small\setlength{\parskip}{3pt}
+\refn{1}{T. F. Bloom, \href{https://www.erdosproblems.com/1052}{Erd\H{o}s problem 1052}, \emph{Erd\H{o}s Problems}.}
+\refn{2}{E. W. Weisstein, \href{https://mathworld.wolfram.com/UnitaryPerfectNumber.html}{Unitary Perfect Number}, \emph{MathWorld}. See also \href{https://oeis.org/A002827}{OEIS A002827}.}
+\refn{3}{S. W. Graham, \href{https://www.mathstat.dal.ca/FQ/Scanned/27-4/graham.pdf}{Unitary perfect numbers with squarefree odd part}, \emph{Fibonacci Quarterly} \textbf{27} (1989), 317--322.}
+\refn{4}{T. Maciejewski, \href{https://arxiv.org/abs/2605.20475v2}{Bounded-box reductions in the Subbarao--Warren problem for unitary perfect numbers}, arXiv:2605.20475v2 (2026).}
+\refn{5}{M. Hargrave, \href{https://doi.org/10.5281/zenodo.24713536}{Unitary perfect numbers with nearly squarefree odd part}, manuscript v1, Zenodo record 24713536 (2026).}
+\refn{6}{The Formal Conjectures Authors, \href{https://github.com/google-deepmind/formal-conjectures/blob/f38734212fbfaf2eb2fdfc0f8cee4e0d889fce30/FormalConjectures/ErdosProblems/1052.lean}{Formal Conjectures, Erd\H{o}s 1052}, revision \code{f387342}.}
+}
+\end{document}
