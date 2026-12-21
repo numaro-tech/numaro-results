@@ -31,7 +31,7 @@ Code, witnesses and checks for the [Numaro research reports](https://numaro.tech
 | [Faster ML kernels](https://numaro.tech/research/faster-ml-kernels-2026/) | [faster-ml-kernels](faster-ml-kernels/) | `python3 quantized/verify.py` |
 | [Circle packing](https://numaro.tech/research/circle-packing-unit-square-2026/) | [circle-packing-unit-square](circle-packing-unit-square/) | `python3 verify_records.py` |
 | [Friedman packing](https://numaro.tech/research/friedman-packing-center-2026/) | [friedman-packing-center](friedman-packing-center/) | `python3 verify.py` |
-| [Covering designs](https://numaro.tech/research/covering-designs-la-jolla-2026/) | [covering-designs-la-jolla](covering-designs-la-jolla/) | `python3 audit.py` |
+| [Covering designs](https://numaro.tech/research/covering-designs-la-jolla-2026/) | [December 2026](covering-designs-la-jolla/dec2026/) · [July archive](covering-designs-la-jolla/) | `python3 dec2026/verify.py` |
 | [Covering arrays](https://numaro.tech/research/covering-arrays-colbourn-2026/) | [covering-arrays-colbourn](covering-arrays-colbourn/) | `python3 verify.py` |
 | [Zarankiewicz](https://numaro.tech/research/zarankiewicz-2026/) | [zarankiewicz](zarankiewicz/) | `python3 verify.py` |
 | [No 5 on sphere](https://numaro.tech/research/no-5-on-sphere-2026/) | [no-5-on-sphere](no-5-on-sphere/) | `python3 verify_sph_modular.py` |
