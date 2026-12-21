@@ -1,5 +1,6 @@
 # December 2026 covering designs
 
+[Download 51 designs and checker](downloads/coverings.zip) · [Download six test suites and checker](downloads/matrices.zip)
 [Numaro report](https://numaro.tech/research/covering-designs-la-jolla-2026/#december) · [Results and induction recipes](results.json) · [Saved comparison table](baseline.json)
 
 Run these commands from this directory with Python 3.8 or later. No third-party packages are needed.
